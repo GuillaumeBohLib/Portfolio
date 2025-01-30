@@ -4,24 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Bienvenu</h1>
-    </header>
-    
-    <body>
-        <section>
-            <p>Section 1</p>
-        </section>
 
-        <section>
-            <p>Section 2</p>
-        </section>
-    </body>
+    <header>
+        <h1>Space, Adventure & Knowledge</h1>
+        <p>Exploring culture and new code through dynamic interaction</p>
+    </header>
+
+    <section class="sound-control">
+        <button id="toggle-sound">Toggle Sound</button>
+    </section>
+
+    <section class="main-content">
+        <div class="projects">
+            <h2>Projects</h2>
+            <div class="project" data-level="1">
+                <h3>Project 1</h3>
+                <p>Space exploration using sound.</p>
+            </div>
+            <div class="project" data-level="2">
+                <h3>Project 2</h3>
+                <p>Journey through culture and knowledge.</p>
+            </div>
+        </div>
+
+        <div class="dynamic-scroll">
+            <div class="overlap-content">
+                <h2>Dynamic Overlap & Scroll Reveal</h2>
+                <p>This section dynamically updates based on scrolling. New elements appear as you move through.</p>
+            </div>
+        </div>
+    </section>
 
     <footer>
-        <h2>Bas de page</h2>
+        <p>&copy; 2025 Space, Adventure & Knowledge</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
