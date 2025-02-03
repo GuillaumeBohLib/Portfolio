@@ -9,6 +9,10 @@ body {
     background-color: #000;
     color: #fff;
     overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
 header {
@@ -48,12 +52,19 @@ button:hover {
 .main-content {
     position: relative;
     padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    overflow-x: scroll; /* Enables horizontal scrolling */
 }
 
 .projects {
     display: flex;
-    flex-direction: column;
     gap: 20px;
+    scroll-snap-type: x mandatory; /* Ensures smooth horizontal scrolling */
+    padding-bottom: 20px; /* Prevents last project from being cut off */
+    scroll-behavior: smooth; /* Smooth scrolling */
 }
 
 .project {
@@ -61,6 +72,9 @@ button:hover {
     padding: 20px;
     border-radius: 8px;
     transition: transform 0.3s ease;
+    flex-shrink: 0; /* Prevents projects from shrinking */
+    width: 300px; /* Set a fixed width to each project */
+    scroll-snap-align: start; /* Snap to the start of each project */
 }
 
 .project:hover {
