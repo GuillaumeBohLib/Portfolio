@@ -206,11 +206,18 @@
       <button class="level-btn" data-section="about"></button>
     </div>
 
+    <div class="about-section" style="display: none;">
+        <h1>About Us</h1>
+        <p>This is the About section content.</p>
+    </div>
+
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         const buttons = document.querySelectorAll(".level-btn");
         const scroller = document.querySelector(".scroller");
         const sections = document.querySelectorAll(".section");
+
+        const aboutSection = document.querySelector(".about-section");
 
         // Store original content
         const originalImages = Array.from(sections).map(
@@ -226,9 +233,12 @@
 
             const section = button.dataset.section;
 
+            aboutSection.style.display = "none";
+
             switch (section) {
               case "main":
                 scroller.style.display = "flex";
+                aboutSection.style.display = "none";
                 // Restore original images
                 sections.forEach((section, index) => {
                   const videoElement = section.querySelector("video");
@@ -240,10 +250,12 @@
 
               case "about":
                 scroller.style.display = "none";
+                aboutSection.style.display = "block";
                 break;
 
               case "videos":
                 scroller.style.display = "flex";
+                aboutSection.style.display = "none";
                 // Replace images with videos
                 sections.forEach((section, index) => {
                   const imgElement = section.querySelector("img");
