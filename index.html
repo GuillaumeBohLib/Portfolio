@@ -309,9 +309,21 @@
     </div>
 
     <div class="nav-levels">
-      <button class="level-btn active" data-section="main" style="cursor:default; cursor: none;"></button>
-      <button class="level-btn" data-section="videos" style="cursor:default; cursor: none;"></button>
-      <button class="level-btn" data-section="about" style="cursor:default; cursor: none;"></button>
+      <button
+        class="level-btn active"
+        data-section="main"
+        style="cursor: default; cursor: none"
+      ></button>
+      <button
+        class="level-btn"
+        data-section="videos"
+        style="cursor: default; cursor: none"
+      ></button>
+      <button
+        class="level-btn"
+        data-section="about"
+        style="cursor: default; cursor: none"
+      ></button>
     </div>
     <div class="cursor"></div>
 
@@ -407,64 +419,116 @@
           }, 3000); // Changes every 3 seconds
         });
       }
+
+      /*
+
+      Switching imgs, videos, about script
+
+      */
+
+      let fadeIntervals = new Map();
+
+      function setupImageFader() {
+        const faders = document.querySelectorAll(".image-fader");
+
+        // Clear any existing intervals
+        fadeIntervals.forEach((interval) => clearInterval(interval));
+        fadeIntervals.clear();
+
+        faders.forEach((fader, faderIndex) => {
+          const images = fader.getElementsByTagName("img");
+          let currentIndex = 0;
+
+          // Create new interval for this fader
+          const interval = setInterval(() => {
+            // Fade out current image
+            images[currentIndex].style.opacity = "0";
+
+            // Update index
+            currentIndex = (currentIndex + 1) % images.length;
+
+            // Fade in next image
+            images[currentIndex].style.opacity = "1";
+          }, 3000); // Changes every 3 seconds
+
+          // Store the interval
+          fadeIntervals.set(faderIndex, interval);
+        });
+      }
+
       document.addEventListener("DOMContentLoaded", function () {
         const buttons = document.querySelectorAll(".level-btn");
         const scroller = document.querySelector(".scroller");
         const sections = document.querySelectorAll(".section");
-
         const aboutSection = document.querySelector(".about-section");
 
         // Store original content
-        const originalImages = Array.from(sections).map(
-          (section) => section.querySelector("img").outerHTML
-        );
+        const originalContent = Array.from(sections).map((section) => ({
+          image: section.querySelector(".image-fader")
+            ? section.querySelector(".image-fader").outerHTML
+            : section.querySelector("img")
+            ? section.querySelector("img").outerHTML
+            : null,
+          video: `<video src="videos/TestSwitch.mp4" controls 
+            width="600" height="400" 
+            style="border-radius: 20px; object-fit: cover;">
+            </video>`,
+        }));
 
         buttons.forEach((button) => {
           button.addEventListener("click", () => {
-            // Remove active class from all buttons
             buttons.forEach((btn) => btn.classList.remove("active"));
-            // Add active class to clicked button
             button.classList.add("active");
 
             const section = button.dataset.section;
-
-            aboutSection.style.display = "none";
 
             switch (section) {
               case "main":
                 scroller.style.display = "flex";
                 aboutSection.style.display = "none";
-                // Restore original images
                 sections.forEach((section, index) => {
-                  const videoElement = section.querySelector("video");
-                  if (videoElement) {
-                    videoElement.outerHTML = originalImages[index];
+                  const contentContainer =
+                    section.querySelector(".image-fader") ||
+                    section.querySelector("video") ||
+                    section.querySelector("img");
+                  if (contentContainer && originalContent[index].image) {
+                    contentContainer.outerHTML = originalContent[index].image;
                   }
                 });
+                // Reinitialize the image faders
+                setupImageFader();
                 break;
 
               case "about":
                 scroller.style.display = "none";
                 aboutSection.style.display = "block";
+                // Clear fading intervals when switching away from images
+                fadeIntervals.forEach((interval) => clearInterval(interval));
+                fadeIntervals.clear();
                 break;
 
               case "videos":
                 scroller.style.display = "flex";
                 aboutSection.style.display = "none";
-                // Replace images with videos
+                // Clear fading intervals when switching to videos
+                fadeIntervals.forEach((interval) => clearInterval(interval));
+                fadeIntervals.clear();
                 sections.forEach((section, index) => {
-                  const imgElement = section.querySelector("img");
-                  if (imgElement) {
-                    imgElement.outerHTML = `<video src="videos/TestSwitch.mp4" controls 
-                                width="600" height="400" 
-                                style="border-radius: 20px; object-fit: cover;">
-                            </video>`;
+                  const contentContainer =
+                    section.querySelector(".image-fader") ||
+                    section.querySelector("img") ||
+                    section.querySelector("video");
+                  if (contentContainer && originalContent[index].video) {
+                    contentContainer.outerHTML = originalContent[index].video;
                   }
                 });
                 break;
             }
           });
         });
+
+        // Initial setup of image faders
+        setupImageFader();
 
         if (!scroller) {
           console.error("Scroller element not found!");
