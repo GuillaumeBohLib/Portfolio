@@ -1,58 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+     <!-- SHIFT ALT F for format -->
+     <style>
+        html, body {
+          margin: 0;
+          padding: 0;
+          overflow: hidden;
+          height: 100%;
+        }
+        body {
+          font-family: Arial, sans-serif;
+          background: #fff;
+        }
+        .scroller {
+          height: 100vh;
+          display: flex;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          scroll-behavior: smooth;
+        }
+        .scroller::-webkit-scrollbar {
+          display: none;
+        }
+        .section {
+          scroll-snap-align: center;
+          flex: 0 0 100vw;
+          width: 100vw;
+          height: 100vh;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          padding: 2rem;
+          box-sizing: border-box;
+          opacity: 0; /* Start nearly transparent */
+          transition: opacity 0.5s ease; /* Smooth transition for opacity */
+        }
+        .section img {
+          width: 80%;
+          max-width: 600px;
+          height: auto;
+        }
+        .section.visible {
+          opacity: 1; /* Fully visible */
+        }
+      </style>
+  </head>
+  <body>
+    <div class="scroller">
+      <section class="section">
+        <h1>Section 1</h1>
+        <img src="images/rabbit1.png" alt="Rabbit" />
+        <p>Lorem ipsum dolor sit amet.</p>
+      </section>
+      <section class="section">
+        <h1>Section 2</h1>
+        <img src="images/rabbit1.png" alt="Rabbit" />
+        <p>Consectetur adipiscing elit.</p>
+      </section>
+      <section class="section">
+        <h1>Section 3</h1>
+        <img src="images/rabbit1.png" alt="Rabbit" />
+        <p>Sed do eiusmod tempor incididunt.</p>
+      </section>
+    </div>
 
-    <header>
-        <h1>Space, Adventure & Knowledge</h1>
-        <p>Exploring culture and new code through dynamic interaction</p>
-    </header>
-
-    <section class="sound-control">
-        <button id="toggle-sound">Toggle Sound</button>
-    </section>
-
-    <section class="main-content">
-        <div class="projects">
-            <h2>Projects</h2>
-            <div class="project" data-level="1">
-                <h3>Project 1</h3>
-                <img src="images/rabbit1.png" alt="Rabbit">
-                <p>Space exploration using sound.</p>
-            </div>
-            <div class="project" data-level="2">
-                <h3>Project 2</h3>
-                <img src="images/rabbit1.png" alt="Rabbit">
-                <p>Journey through culture and knowledge.</p>
-            </div>
-        </div>
-
-        <div class="dynamic-scroll">
-            <div class="overlap-content">
-                <h2>Projects</h2>
-            <div class="project" data-level="1">
-                <h3>Project 1</h3>
-                <img src="images/rabbit1.png" alt="Rabbit">
-                <p>Space exploration using sound.</p>
-            </div>
-            <div class="project" data-level="2">
-                <h3>Project 2</h3>
-                <img src="images/rabbit1.png" alt="Rabbit">
-                <p>Journey through culture and knowledge.</p>
-            </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Space, Adventure & Knowledge</p>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          const scroller = document.querySelector('.scroller');
+          const sections = document.querySelectorAll('.section');
+          
+          if (!scroller) {
+            console.error('Scroller element not found!');
+            return;
+          }
+  
+          // Initially show the first section
+          sections[0].classList.add('visible');
+  
+          function handleWheel(e) {
+            e.preventDefault();
+            const scrollAmount = e.deltaY;
+            scroller.scrollBy({
+              left: scrollAmount,
+              behavior: 'smooth'
+            });
+          }
+  
+          function updateSectionVisibility() {
+            const scrollLeft = scroller.scrollLeft;
+            const viewportWidth = window.innerWidth;
+  
+            sections.forEach((section, index) => {
+              // Calculate the section's position relative to the viewport
+              const sectionLeft = section.offsetLeft;
+              const sectionCenter = sectionLeft + (section.offsetWidth / 2);
+              const distanceFromCenter = Math.abs(scrollLeft + (viewportWidth / 2) - sectionCenter);
+              
+              // Calculate opacity based on distance from center
+              const maxDistance = viewportWidth;
+              const opacity = 1 - (distanceFromCenter / maxDistance);
+              
+              // Apply visibility class based on opacity threshold
+              if (opacity > 0.5) {
+                section.classList.add('visible');
+              } else {
+                section.classList.remove('visible');
+              }
+            });
+          }
+  
+          // Add scroll event listener for fade effect
+          scroller.addEventListener('scroll', updateSectionVisibility);
+          
+          // Add wheel event listener for horizontal scrolling
+          scroller.addEventListener('wheel', handleWheel, { passive: false });
+          
+          // Update visibility on load
+          updateSectionVisibility();
+        });
+      </script>
+  </body>
 </html>

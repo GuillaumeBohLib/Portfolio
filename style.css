@@ -108,3 +108,41 @@ footer p {
     font-size: 1rem;
     color: #ccc;
 }
+
+/*
+
+NEW SECTION
+
+*/
+
+.media-scroller {
+    display: grid;
+    gap: 10rem;
+    grid-auto-flow: column;
+    grid-auto-columns: 80%;
+    
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Hide scrollbar for Firefox */
+}
+.media-scroller::-webkit-scrollbar {
+    display: none; /* Hide scrollbar for Chrome, Safari, and Edge */
+}
+.media-element {
+    scroll-snap-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.media-element img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.content {
+    margin-top: 1rem;
+}

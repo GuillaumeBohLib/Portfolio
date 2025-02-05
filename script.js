@@ -14,19 +14,3 @@ toggleSoundButton.addEventListener('click', () => {
         console.log("Sound Off");
     }
 });
-
-// Scroll Reveal for Dynamic Content
-const overlapContent = document.querySelector('.overlap-content');
-
-// Scroll event listener to reveal content
-window.addEventListener('scroll', () => {
-    const revealPoint = overlapContent.offsetTop - window.innerHeight + 150;
-    if (window.scrollY > revealPoint) {
-        overlapContent.classList.remove('hidden');
-    } else {
-        overlapContent.classList.add('hidden');
-    }
-});
-
-// Initially hide overlap content
-overlapContent.classList.add('hidden');
