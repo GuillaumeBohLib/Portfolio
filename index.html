@@ -27,14 +27,14 @@
         width: 100%;
         background: #222222; /* Raisin black */
         display: flex;
-        flex: 0 0 200px;
+        flex: 0 0 110px;
         align-items: center;
         padding: 20px;
         box-sizing: border-box;
       }
       .intro-image {
-        height: 150px; /* Smaller than the intro section */
-        width: 150px;
+        height: 110px; /* Smaller than the intro section */
+        width: 110px;
         border-radius: 15px; /* Rounded corners */
         object-fit: cover; /* This will maintain aspect ratio while covering the area */
         margin-right: 20px;
@@ -57,13 +57,15 @@
         scroll-snap-align: center;
         flex: 0 0 100vw;
         width: 100vw;
-        height: 69vh;
+        height: 75vh;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         text-align: center;
         padding: 2rem;
+        padding-bottom: 0;
+
         box-sizing: border-box;
         opacity: 0; /* Start nearly transparent */
         transition: opacity 0.5s ease; /* Smooth transition for opacity */
@@ -157,13 +159,13 @@
   <body>
     <div class="intro">
       <img
-        src="images/rabbit1.png"
+        src="images/MyselfProfil.jpg"
         alt="Picture of myself"
         class="intro-image"
       />
       <div style="color: white">
-        <h2 style="margin: 0">Guillaume, encore humain, est ici</h2>
-        <p style="margin: 5px 0">Description Description Description</p>
+        <h2 style="margin: 0">Guillaume Bohémier Liboiron</h2>
+        <p style="margin: 5px 0">Concepteur de jeux, directeur artistique, intégrateur, artiste 3D et programmeur en génération procédurale</p>
       </div>
     </div>
 
@@ -179,23 +181,39 @@
         </p>
       </section>
       <section class="section">
-        <h1>Section 2</h1>
-        <img src="images/rabbit1.png" alt="Rabbit" />
-        <p>
-          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
-          dolor sit amet.<br />
-          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
-          dolor sit amet.
+        <h1>SnapSwitch — projet de Game Jam</h1>
+        <img src="images/SnapSwitch.png" alt="Screenshot jeu SnapSwitch" />
+        <p style="text-align: justify; font-size: 18px">
+          Voici, en vue du thème « Renaissance », un « runner » dans lequel
+          <br />
+          nous sommes dotés de la réincarnation afin de jouer deux héros <br />
+          dans le but d'esquiver les obstacles et de fuir un mur meutrier <br />
+          <br />
+          Rôle: programmeur de niveaux et de leur génération procédurale et
+          <br />
+          intégrateur de scripts, sons et UI afin d'assembler le jeu
+        </p>
+        <p style="text-align: justify; font-size: 10px; margin-bottom: 0">
+          En lien avec le concours intercollégial de création de jeux vidéo de
+          Valley Field,<br />
+          En partenariat avec Adrien Corbeil, Briand Ngoy, Emmanuel Socarras,<br />
+          Félix Larose, Youcef Boubekri et William Bourdua
         </p>
       </section>
       <section class="section">
-        <h1>Section 3</h1>
-        <img src="images/rabbit1.png" alt="Rabbit" />
-        <p>
-          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
-          dolor sit amet.<br />
-          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
-          dolor sit amet.
+        <h1>Vaisseau spatial — Blender</h1>
+        <img
+          src="images/VaisseauSideToSideLighted.png"
+          alt="Vaisseau spatial 3D blocking et fini"
+        />
+        <p style="text-align: justify; font-size: 18px">
+          Voici un travail d'utilisation de « blocking » et sa <br />
+          transformation en une version finale ainsi que la version <br />
+          non éclairée
+        </p>
+        <p style="text-align: justify; font-size: 10px; margin-bottom: 0">
+            En lien avec le cours d'introduction 3D de Bois-de-Boulogne<br />
+            Avec le logiciel de modélisation 3D: Blender
         </p>
       </section>
     </div>
@@ -206,9 +224,9 @@
       <button class="level-btn" data-section="about"></button>
     </div>
 
-    <div class="about-section" style="display: none;">
-        <h1>About Us</h1>
-        <p>This is the About section content.</p>
+    <div class="about-section" style="display: none">
+      <h1>About Us</h1>
+      <p>This is the About section content.</p>
     </div>
 
     <script>
