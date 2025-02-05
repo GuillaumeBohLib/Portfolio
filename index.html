@@ -8,6 +8,9 @@
     <!-- SHIFT ALT F for format -->
     <style>
       html,
+      * {
+        user-select: none;
+      }
       body {
         font-family: Arial, sans-serif;
         background: #fff;
@@ -18,10 +21,9 @@
         margin: 0;
         padding: 0;
         overflow: hidden;
-      }
-      body {
-        font-family: Arial, sans-serif;
-        background: #fff;
+
+        cursor: none;
+        user-select: none;
       }
       .intro {
         width: 100%;
@@ -147,12 +149,66 @@
       /* Active state */
       .level-btn.active {
         background: #444444;
-        box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+        box-shadow: 0 0 10px rgba(201, 218, 248, 0.2);
       }
 
       /* Hover effect */
       .level-btn:hover {
         transform: scale(1.1);
+      }
+
+      .cursor {
+        width: 20px;
+        height: 20px;
+        border: 4px solid rgba(34, 34, 34);
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        transform-origin: center;
+        animation: wobble 2s infinite;
+        z-index: 9999;
+        transition: transform 0.3s ease;
+
+        animation: none;
+        transition: transform 0.3s ease, border-color 0.3s ease; /* Added transition for smooth effect */
+      }
+
+      .cursor:not(:hover) {
+        animation: wobble 2s infinite;
+      }
+
+      /*.cursor-trail {
+        width: 20px;
+        height: 20px;
+        border: 4px solid var(--cursor-trail-color, rgba(34, 34, 34, 0.3));
+        border-radius: 50%;
+        position: fixed;
+        pointer-events: none;
+        animation: fadeOut 0.25s forwards;
+
+        z-index: 9999;
+      }*/
+
+      /* Fix: Change cursor color when hovering over buttons */
+      .level-btn:hover ~ .cursor {
+        border-color: rgb(255, 255, 255);
+      }
+
+      @keyframes wobble {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+      }
+
+      @keyframes fadeOut {
+        to {
+          opacity: 0;
+          transform: scale(0.25);
+        }
       }
     </style>
   </head>
@@ -165,7 +221,10 @@
       />
       <div style="color: white">
         <h2 style="margin: 0">Guillaume Bohémier Liboiron</h2>
-        <p style="margin: 5px 0">Concepteur de jeux, directeur artistique, intégrateur, artiste 3D et programmeur en génération procédurale</p>
+        <p style="margin: 5px 0">
+          Concepteur de jeux, directeur artistique, intégrateur, généraliste 3D
+          et programmeur en génération procédurale
+        </p>
       </div>
     </div>
 
@@ -181,8 +240,25 @@
         </p>
       </section>
       <section class="section">
-        <h1>SnapSwitch — projet de Game Jam</h1>
-        <img src="images/SnapSwitch.png" alt="Screenshot jeu SnapSwitch" />
+        <h1>SnapSwitch — Unity (projet de Game Jam)</h1>
+        <div class="image-fader" style="position: relative">
+          <img
+            src="images/SnapSwitch.png"
+            alt="Jeu runner SnapSwitch image 1"
+            style="opacity: 1; transition: opacity 1s ease"
+          />
+          <img
+            src="images/SnapSwitch2.png"
+            alt="Jeu runner SnapSwitch image 2"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              opacity: 0;
+              transition: opacity 1s ease;
+            "
+          />
+        </div>
         <p style="text-align: justify; font-size: 18px">
           Voici, en vue du thème « Renaissance », un « runner » dans lequel
           <br />
@@ -202,27 +278,42 @@
       </section>
       <section class="section">
         <h1>Vaisseau spatial — Blender</h1>
-        <img
-          src="images/VaisseauSideToSideLighted.png"
-          alt="Vaisseau spatial 3D blocking et fini"
-        />
+        <div class="image-fader" style="position: relative">
+          <img
+            src="images/VaisseauSideToSideLighted.png"
+            alt="Vaisseau spatial 3D blocking et fini éclairés"
+            style="opacity: 1; transition: opacity 1s ease"
+          />
+          <img
+            src="images/VaisseauSideToSide.png"
+            alt="Vaisseau spatial 3D blocking et fini non éclairés"
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              opacity: 0;
+              transition: opacity 1s ease;
+            "
+          />
+        </div>
         <p style="text-align: justify; font-size: 18px">
           Voici un travail d'utilisation de « blocking » et sa <br />
           transformation en une version finale ainsi que la version <br />
           non éclairée
         </p>
         <p style="text-align: justify; font-size: 10px; margin-bottom: 0">
-            En lien avec le cours d'introduction 3D de Bois-de-Boulogne<br />
-            Avec le logiciel de modélisation 3D: Blender
+          En lien avec le cours d'introduction 3D de Bois-de-Boulogne<br />
+          Avec le logiciel de modélisation 3D: Blender
         </p>
       </section>
     </div>
 
     <div class="nav-levels">
-      <button class="level-btn active" data-section="main"></button>
-      <button class="level-btn" data-section="videos"></button>
-      <button class="level-btn" data-section="about"></button>
+      <button class="level-btn active" data-section="main" style="cursor:default; cursor: none;"></button>
+      <button class="level-btn" data-section="videos" style="cursor:default; cursor: none;"></button>
+      <button class="level-btn" data-section="about" style="cursor:default; cursor: none;"></button>
     </div>
+    <div class="cursor"></div>
 
     <div class="about-section" style="display: none">
       <h1>About Us</h1>
@@ -230,6 +321,92 @@
     </div>
 
     <script>
+      /* COLOUR */
+      document.addEventListener("DOMContentLoaded", function () {
+        const cursor = document.querySelector(".cursor");
+        const buttons = document.querySelectorAll(".level-btn, .intro");
+
+        buttons.forEach((button) => {
+          button.addEventListener("mouseenter", () => {
+            cursor.style.borderColor = "white";
+            document.documentElement.style.setProperty(
+              "--cursor-trail-color",
+              "white"
+            );
+          });
+
+          button.addEventListener("mouseleave", () => {
+            cursor.style.borderColor = "rgba(34, 34, 34)";
+            document.documentElement.style.setProperty(
+              "--cursor-trail-color",
+              "rgba(34, 34, 34, 0.3)"
+            );
+          });
+        });
+      });
+
+      /* CURSOR */
+      const cursor = document.querySelector(".cursor");
+      let trails = [];
+
+      document.addEventListener("mousemove", (e) => {
+        requestAnimationFrame(() => {
+          cursor.style.left = e.clientX - 10 + "px";
+          cursor.style.top = e.clientY - 10 + "px";
+          createTrail(e.clientX, e.clientY);
+        });
+      });
+
+      // Detect hover on elements and change cursor border color dynamically
+      document.addEventListener("mouseover", (e) => {
+        const hoveredElement = e.target;
+        const bgColor = window.getComputedStyle(hoveredElement).backgroundColor;
+
+        if (bgColor !== "rgba(0, 0, 0, 0)" && bgColor !== "transparent") {
+          // Set cursor border to contrast against the background color
+          cursor.style.borderColor = getContrastColor(bgColor);
+        }
+      });
+
+      // Restore default color when not hovering
+      document.addEventListener("mouseout", () => {
+        cursor.style.borderColor = "rgba(34, 34, 34)"; // Default color
+      });
+
+      // Function to determine contrast color
+      function getContrastColor(bgColor) {
+        const rgb = bgColor.match(/\d+/g).map(Number); // Extract RGB values
+        const brightness = rgb[0] * 0.299 + rgb[1] * 0.587 + rgb[2] * 0.114;
+
+        return brightness > 128 ? "black" : "white"; // Light background → black border, dark background → white border
+      }
+      /*
+      function createTrail(x, y) {
+        const trail = document.createElement("div");
+        trail.className = "cursor-trail";
+        trail.style.left = x - 10 + "px";
+        trail.style.top = y - 10 + "px";
+        document.body.appendChild(trail);
+
+        setTimeout(() => trail.remove(), 250);
+      }*/
+      /* CURSOR */
+
+      document.addEventListener("DOMContentLoaded", setupImageFader);
+      function setupImageFader() {
+        const faders = document.querySelectorAll(".image-fader");
+
+        faders.forEach((fader) => {
+          const images = fader.getElementsByTagName("img");
+          let currentIndex = 0;
+
+          setInterval(() => {
+            images[currentIndex].style.opacity = "0";
+            currentIndex = (currentIndex + 1) % images.length;
+            images[currentIndex].style.opacity = "1";
+          }, 3000); // Changes every 3 seconds
+        });
+      }
       document.addEventListener("DOMContentLoaded", function () {
         const buttons = document.querySelectorAll(".level-btn");
         const scroller = document.querySelector(".scroller");
