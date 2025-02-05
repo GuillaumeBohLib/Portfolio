@@ -57,7 +57,7 @@
         scroll-snap-align: center;
         flex: 0 0 100vw;
         width: 100vw;
-        height: 100vh;
+        height: 69vh;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -102,6 +102,56 @@
         object-fit: cover;
         border-radius: 10px;
       }
+
+      /* Add navigation styles */
+      .nav-levels {
+        position: fixed;
+        right: 30px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        z-index: 20;
+      }
+
+      .level-btn {
+        width: 50px;
+        height: 50px;
+        border-radius: 8px;
+        background: #222222; /* Same as intro */
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border: none;
+
+        display: flex;
+        margin-left: auto;
+        justify-content: center;
+        align-items: center;
+      }
+
+      /* Make the second button slightly longer */
+      .level-btn:nth-child(2) {
+        width: 70px;
+        height: 70px;
+      }
+
+      /* Make the last button slightly longer */
+      .level-btn:last-child {
+        width: 90px;
+        height: 90px;
+      }
+
+      /* Active state */
+      .level-btn.active {
+        background: #444444;
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      }
+
+      /* Hover effect */
+      .level-btn:hover {
+        transform: scale(1.1);
+      }
     </style>
   </head>
   <body>
@@ -121,38 +171,93 @@
       <section class="section">
         <h1>Section 1</h1>
         <img src="images/rabbit1.png" alt="Rabbit" />
-        <p>Lorem ipsum dolor sit amet.</p>
+        <p>
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.<br />
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.
+        </p>
       </section>
       <section class="section">
         <h1>Section 2</h1>
         <img src="images/rabbit1.png" alt="Rabbit" />
-        <p>Consectetur adipiscing elit.</p>
+        <p>
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.<br />
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.
+        </p>
       </section>
       <section class="section">
         <h1>Section 3</h1>
         <img src="images/rabbit1.png" alt="Rabbit" />
-        <p>Sed do eiusmod tempor incididunt.</p>
+        <p>
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.<br />
+          Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
+          dolor sit amet.
+        </p>
       </section>
     </div>
 
-    <div class="footer">
-        <div class="footer-item">
-            <p>Email:</p>
-            <p>your.email@example.com</p>
-        </div>
-        <div class="footer-item">
-            <p>LinkedIn:</p>
-            <p>linkedin.com/in/yourprofile</p>
-        </div>
-        <div class="footer-item">
-            <img src="images/rabbit1.png" alt= "Rabbit" />
-        </div>
+    <div class="nav-levels">
+      <button class="level-btn active" data-section="main"></button>
+      <button class="level-btn" data-section="videos"></button>
+      <button class="level-btn" data-section="about"></button>
     </div>
 
     <script>
       document.addEventListener("DOMContentLoaded", function () {
+        const buttons = document.querySelectorAll(".level-btn");
         const scroller = document.querySelector(".scroller");
         const sections = document.querySelectorAll(".section");
+
+        // Store original content
+        const originalImages = Array.from(sections).map(
+          (section) => section.querySelector("img").outerHTML
+        );
+
+        buttons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // Remove active class from all buttons
+            buttons.forEach((btn) => btn.classList.remove("active"));
+            // Add active class to clicked button
+            button.classList.add("active");
+
+            const section = button.dataset.section;
+
+            switch (section) {
+              case "main":
+                scroller.style.display = "flex";
+                // Restore original images
+                sections.forEach((section, index) => {
+                  const videoElement = section.querySelector("video");
+                  if (videoElement) {
+                    videoElement.outerHTML = originalImages[index];
+                  }
+                });
+                break;
+
+              case "about":
+                scroller.style.display = "none";
+                break;
+
+              case "videos":
+                scroller.style.display = "flex";
+                // Replace images with videos
+                sections.forEach((section, index) => {
+                  const imgElement = section.querySelector("img");
+                  if (imgElement) {
+                    imgElement.outerHTML = `<video src="videos/TestSwitch.mp4" controls 
+                                width="600" height="400" 
+                                style="border-radius: 20px; object-fit: cover;">
+                            </video>`;
+                  }
+                });
+                break;
+            }
+          });
+        });
 
         if (!scroller) {
           console.error("Scroller element not found!");
@@ -204,6 +309,42 @@
 
         // Update visibility on load
         updateSectionVisibility();
+      });
+
+      /* BUTTONS SECTION */
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const buttons = document.querySelectorAll(".level-btn");
+        const scroller = document.querySelector(".scroller");
+
+        buttons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // Remove active class from all buttons
+            buttons.forEach((btn) => btn.classList.remove("active"));
+            // Add active class to clicked button
+            button.classList.add("active");
+
+            // Handle section switching
+            const section = button.dataset.section;
+
+            const targetSection = button.dataset.section;
+
+            switch (section) {
+              case "main":
+                scroller.style.display = "flex";
+                // Add any other main view specific logic
+                break;
+              case "about":
+                scroller.style.display = "none";
+                // Add your about section display logic
+                break;
+              case "videos":
+                scroller.style.display = "flex";
+                // Add your video switching logic
+                break;
+            }
+          });
+        });
       });
     </script>
   </body>
