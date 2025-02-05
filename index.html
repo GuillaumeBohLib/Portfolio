@@ -5,56 +5,118 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
     <!-- <link rel="stylesheet" href="styles.css"> -->
-     <!-- SHIFT ALT F for format -->
-     <style>
-        html, body {
-          margin: 0;
-          padding: 0;
-          overflow: hidden;
-          height: 100%;
-        }
-        body {
-          font-family: Arial, sans-serif;
-          background: #fff;
-        }
-        .scroller {
-          height: 100vh;
-          display: flex;
-          overflow-x: auto;
-          scroll-snap-type: x mandatory;
-          -webkit-overflow-scrolling: touch;
-          scrollbar-width: none;
-          scroll-behavior: smooth;
-        }
-        .scroller::-webkit-scrollbar {
-          display: none;
-        }
-        .section {
-          scroll-snap-align: center;
-          flex: 0 0 100vw;
-          width: 100vw;
-          height: 100vh;
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          text-align: center;
-          padding: 2rem;
-          box-sizing: border-box;
-          opacity: 0; /* Start nearly transparent */
-          transition: opacity 0.5s ease; /* Smooth transition for opacity */
-        }
-        .section img {
-          width: 80%;
-          max-width: 600px;
-          height: auto;
-        }
-        .section.visible {
-          opacity: 1; /* Fully visible */
-        }
-      </style>
+    <!-- SHIFT ALT F for format -->
+    <style>
+      html,
+      body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+      }
+      .intro {
+        width: 100%;
+        background: #222222; /* Raisin black */
+        display: flex;
+        flex: 0 0 200px;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      .intro-image {
+        height: 150px; /* Smaller than the intro section */
+        width: 150px;
+        border-radius: 15px; /* Rounded corners */
+        object-fit: cover; /* This will maintain aspect ratio while covering the area */
+        margin-right: 20px;
+      }
+      .scroller {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        scroll-behavior: smooth;
+      }
+      .scroller::-webkit-scrollbar {
+        display: none;
+      }
+      .section {
+        scroll-snap-align: center;
+        flex: 0 0 100vw;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 2rem;
+        box-sizing: border-box;
+        opacity: 0; /* Start nearly transparent */
+        transition: opacity 0.5s ease; /* Smooth transition for opacity */
+      }
+      .section img {
+        width: 600px; /* Fixed width */
+        height: 400px; /* Fixed height */
+        object-fit: cover; /* This maintains aspect ratio while covering the area */
+        border-radius: 20px; /* Rounded corners */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: adds subtle shadow */
+      }
+      .section.visible {
+        opacity: 1; /* Fully visible */
+      }
+
+      /* FOOTER */
+      .footer {
+        width: 100%;
+        background: #222222; /* Same as intro */
+        display: flex;
+        flex: 0 0 200px; /* Fixed size, won't grow or shrink */
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .footer-item {
+        color: white;
+        text-align: center;
+      }
+
+      .footer-item img {
+        height: 50px;
+        width: 50px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    </style>
   </head>
   <body>
+    <div class="intro">
+      <img
+        src="images/rabbit1.png"
+        alt="Picture of myself"
+        class="intro-image"
+      />
+      <div style="color: white">
+        <h2 style="margin: 0">Guillaume, encore humain, est ici</h2>
+        <p style="margin: 5px 0">Description Description Description</p>
+      </div>
+    </div>
+
     <div class="scroller">
       <section class="section">
         <h1>Section 1</h1>
@@ -73,60 +135,76 @@
       </section>
     </div>
 
+    <div class="footer">
+        <div class="footer-item">
+            <p>Email:</p>
+            <p>your.email@example.com</p>
+        </div>
+        <div class="footer-item">
+            <p>LinkedIn:</p>
+            <p>linkedin.com/in/yourprofile</p>
+        </div>
+        <div class="footer-item">
+            <img src="images/rabbit1.png" alt= "Rabbit" />
+        </div>
+    </div>
+
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
-          const scroller = document.querySelector('.scroller');
-          const sections = document.querySelectorAll('.section');
-          
-          if (!scroller) {
-            console.error('Scroller element not found!');
-            return;
-          }
-  
-          // Initially show the first section
-          sections[0].classList.add('visible');
-  
-          function handleWheel(e) {
-            e.preventDefault();
-            const scrollAmount = e.deltaY;
-            scroller.scrollBy({
-              left: scrollAmount,
-              behavior: 'smooth'
-            });
-          }
-  
-          function updateSectionVisibility() {
-            const scrollLeft = scroller.scrollLeft;
-            const viewportWidth = window.innerWidth;
-  
-            sections.forEach((section, index) => {
-              // Calculate the section's position relative to the viewport
-              const sectionLeft = section.offsetLeft;
-              const sectionCenter = sectionLeft + (section.offsetWidth / 2);
-              const distanceFromCenter = Math.abs(scrollLeft + (viewportWidth / 2) - sectionCenter);
-              
-              // Calculate opacity based on distance from center
-              const maxDistance = viewportWidth;
-              const opacity = 1 - (distanceFromCenter / maxDistance);
-              
-              // Apply visibility class based on opacity threshold
-              if (opacity > 0.5) {
-                section.classList.add('visible');
-              } else {
-                section.classList.remove('visible');
-              }
-            });
-          }
-  
-          // Add scroll event listener for fade effect
-          scroller.addEventListener('scroll', updateSectionVisibility);
-          
-          // Add wheel event listener for horizontal scrolling
-          scroller.addEventListener('wheel', handleWheel, { passive: false });
-          
-          // Update visibility on load
-          updateSectionVisibility();
-        });
-      </script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const scroller = document.querySelector(".scroller");
+        const sections = document.querySelectorAll(".section");
+
+        if (!scroller) {
+          console.error("Scroller element not found!");
+          return;
+        }
+
+        // Initially show the first section
+        sections[0].classList.add("visible");
+
+        function handleWheel(e) {
+          e.preventDefault();
+          const scrollAmount = e.deltaY;
+          scroller.scrollBy({
+            left: scrollAmount,
+            behavior: "smooth",
+          });
+        }
+
+        function updateSectionVisibility() {
+          const scrollLeft = scroller.scrollLeft;
+          const viewportWidth = window.innerWidth;
+
+          sections.forEach((section, index) => {
+            // Calculate the section's position relative to the viewport
+            const sectionLeft = section.offsetLeft;
+            const sectionCenter = sectionLeft + section.offsetWidth / 2;
+            const distanceFromCenter = Math.abs(
+              scrollLeft + viewportWidth / 2 - sectionCenter
+            );
+
+            // Calculate opacity based on distance from center
+            const maxDistance = viewportWidth;
+            const opacity = 1 - distanceFromCenter / maxDistance;
+
+            // Apply visibility class based on opacity threshold
+            if (opacity > 0.5) {
+              section.classList.add("visible");
+            } else {
+              section.classList.remove("visible");
+            }
+          });
+        }
+
+        // Add scroll event listener for fade effect
+        scroller.addEventListener("scroll", updateSectionVisibility);
+
+        // Add wheel event listener for horizontal scrolling
+        scroller.addEventListener("wheel", handleWheel, { passive: false });
+
+        // Update visibility on load
+        updateSectionVisibility();
+      });
+    </script>
   </body>
 </html>
