@@ -210,6 +210,136 @@
           transform: scale(0.25);
         }
       }
+
+      /*
+      
+      ABOUT SECTION
+      
+      */
+
+      /* Rest of the styles remain the same */
+      .about-section {
+        display: none;
+        padding: 1rem;
+        gap: 2rem;
+        color: rgba(34, 34, 34);
+        max-width: 1200px;
+        margin: 0 auto;
+
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .about-content {
+        flex: 1;
+        padding: 1rem;
+      }
+
+      p {
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+
+      .vibrating-text {
+        display: inline-block;
+        color: rgba(34, 34, 34);
+        animation: vibrate 0.3s infinite;
+        font-weight: bold;
+      }
+
+      @keyframes vibrate {
+        0% {
+          transform: translate(0);
+        }
+        25% {
+          transform: translate(1px, 1px);
+        }
+        50% {
+          transform: translate(-1px, -1px);
+        }
+        75% {
+          transform: translate(-1px, 1px);
+        }
+        100% {
+          transform: translate(1px, -1px);
+        }
+      }
+
+      .about-images {
+        position: relative;
+        height: 400px;
+        width: 400px;
+
+        justify-content: center; /* Centers images inside */
+        align-items: center; /* Ensures images are vertically centered */
+        margin-left: auto; /* Pushes the image section to the right */
+      }
+
+      .about-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 75%;
+        height: 75%;
+        display: none;
+        transform-origin: center center; /* This ensures rotation happens from the center */
+        object-fit: cover; /* This ensures the image maintains its aspect ratio */
+        border-radius: 20px;
+      }
+
+      .about-image.active {
+        display: block;
+      }
+
+      .flick-animation {
+        animation: flick 1s infinite;
+      }
+
+      @keyframes flick {
+        0% {
+          transform: rotate(-5deg);
+        }
+        50% {
+          transform: rotate(5deg);
+        }
+        100% {
+          transform: rotate(-5deg);
+        }
+      }
+
+      /*
+      ABOUT CONTACT
+      */
+
+      .about-contact {
+        display: flex;
+        justify-content: center;
+        align-items: center; /* Ensures vertical alignment */
+        text-align: center;
+        margin-top: 0; /* Removed negative margin */
+        font-size: 1rem;
+        gap: 1rem;
+        transform: translateY(-50%);
+      }
+
+      .about-contact p {
+        color: rgba(34, 34, 34);
+        font-weight: bold;
+      }
+
+      .about-contact p:hover {
+        text-decoration: underline;
+      }
+
+      .clickable-text {
+        text-decoration: none;
+        color: rgba(34, 34, 34);
+        transition: text-decoration 0.2s ease;
+      }
+
+      .clickable-text:hover {
+        text-decoration: underline; /* Underline on hover */
+      }
     </style>
   </head>
   <body>
@@ -327,12 +457,94 @@
     </div>
     <div class="cursor"></div>
 
-    <div class="about-section" style="display: none">
-      <h1>About Us</h1>
-      <p>This is the About section content.</p>
+    <div class="about-section">
+      <div class="about-content">
+        <p>
+          Je suis un concepteur de jeux passionné avec une expertise en <br />
+          direction artistique et génération procédurale. Mon parcours englobe
+          <br />
+          la modélisation 3D, l'intégration et la programmation créative. <br />
+        </p>
+        <p>
+          Avec une solide formation en développement de jeux, je combine <br />
+          créativité et compétences techniques pour créer des expériences <br />
+          interactives uniques.
+        </p>
+      </div>
+
+      <div class="about-images">
+        <img
+          src="images/MyselfWithCuteRat1.jpg"
+          alt="Profile 1"
+          class="about-image active"
+        />
+        <img
+          src="images/MyselfWithCuteRat2.jpg"
+          alt="Profile 2"
+          class="about-image"
+        />
+      </div>
+
+      <div class="about-contact">
+        <p class="clickable-text" data-url="guillaumebrocoli@gmail.com">
+          Mon courriel
+        </p>
+        <span>|</span>
+        <p
+          class="clickable-text"
+          data-url="https://linkedin.com/in/guillaume-bohemier-liboiron"
+        >
+          Mon LinkedIn
+        </p>
+      </div>
     </div>
 
     <script>
+      /*
+      
+      
+      ABOUT SECTION
+      
+      
+      */
+
+      // Select all elements with the class .clickable-text
+      document.querySelectorAll(".clickable-text").forEach((element) => {
+        // Add an event listener to each element to listen for a click event
+
+        element.addEventListener("click", function () {
+          // Retrieve the value of the 'data-url' attribute
+          const url = this.getAttribute("data-url");
+
+          // Check if the URL is a valid email or a link and open it accordingly
+          if (url.includes("@")) {
+            // If the URL is an email address, open it in the default email client
+            window.location.href = `mailto:${url}`;
+          } else {
+            // If the URL is a regular link, open it in a new tab
+            window.open(url, "_blank");
+          }
+        });
+      });
+
+      function initializeImageSwitcher() {
+        const images = document.querySelectorAll(".about-image");
+        let currentIndex = 0;
+
+        function switchImage() {
+          images.forEach((img) =>
+            img.classList.remove("active", "flick-animation")
+          );
+          images[currentIndex].classList.add("active", "flick-animation");
+          currentIndex = (currentIndex + 1) % images.length;
+        }
+
+        // Start switching images every second
+        setInterval(switchImage, 1000);
+      }
+
+      document.addEventListener("DOMContentLoaded", initializeImageSwitcher);
+
       /* COLOUR */
       document.addEventListener("DOMContentLoaded", function () {
         const cursor = document.querySelector(".cursor");
