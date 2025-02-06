@@ -7,12 +7,14 @@
     <!-- <link rel="stylesheet" href="styles.css"> -->
     <!-- SHIFT ALT F for format -->
     <style>
+      @import url("https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap");
       html,
       * {
         user-select: none;
       }
       body {
-        font-family: Arial, sans-serif;
+        font-family: "Jost", serif;
+        font-optical-sizing: auto;
         background: #fff;
         display: flex;
         flex-direction: column;
@@ -29,14 +31,14 @@
         width: 100%;
         background: #222222; /* Raisin black */
         display: flex;
-        flex: 0 0 110px;
+        flex: 0 0 100px;
         align-items: center;
-        padding: 20px;
+        padding: 15px;
         box-sizing: border-box;
       }
       .intro-image {
-        height: 110px; /* Smaller than the intro section */
-        width: 110px;
+        height: 90px; /* Smaller than the intro section */
+        width: 90px;
         border-radius: 15px; /* Rounded corners */
         object-fit: cover; /* This will maintain aspect ratio while covering the area */
         margin-right: 20px;
@@ -65,7 +67,7 @@
         align-items: center;
         justify-content: center;
         text-align: center;
-        padding: 2rem;
+        padding-top: 5rem;
         padding-bottom: 0;
 
         box-sizing: border-box;
@@ -73,8 +75,8 @@
         transition: opacity 0.5s ease; /* Smooth transition for opacity */
       }
       .section img {
-        width: 600px; /* Fixed width */
-        height: 400px; /* Fixed height */
+        width: 550px; /* Fixed width */
+        height: 350px; /* Fixed height */
         object-fit: cover; /* This maintains aspect ratio while covering the area */
         border-radius: 20px; /* Rounded corners */
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: adds subtle shadow */
@@ -226,13 +228,17 @@
         max-width: 1200px;
         margin: 0 auto;
 
-        align-items: center;
-        justify-content: space-between;
+        flex-direction: column; /* Stack the content vertically */
+        align-items: center; /* Center the items horizontally */
+        justify-content: center;
+
+        transform: translateY(-2%);
       }
 
       .about-content {
         flex: 1;
         padding: 1rem;
+        margin-bottom: 7%;
       }
 
       p {
@@ -270,14 +276,15 @@
         height: 400px;
         width: 400px;
 
-        justify-content: center; /* Centers images inside */
-        align-items: center; /* Ensures images are vertically centered */
-        margin-left: auto; /* Pushes the image section to the right */
+        margin: auto; /* Pushes the image section to the right */
+        margin-top: -2%;
+        left: 7.5%;
       }
 
       .about-image {
         position: absolute;
         top: 0;
+        bottom: 5%;
         left: 0;
         width: 75%;
         height: 75%;
@@ -319,7 +326,7 @@
         margin-top: 0; /* Removed negative margin */
         font-size: 1rem;
         gap: 1rem;
-        transform: translateY(-50%);
+        transform: translateY(-100%);
       }
 
       .about-contact p {
@@ -340,6 +347,48 @@
       .clickable-text:hover {
         text-decoration: underline; /* Underline on hover */
       }
+
+      /*
+      ARROW 
+      */
+
+      .scroll-arrow {
+        position: fixed; /* Fix it to the left side of the page */
+        left: 12%; /* Adjust this value to move it more to the left or right */
+        top: 57%; /* Place it vertically in the center */
+        transform: translateY(
+          -50%
+        ); /* Center it exactly in the middle vertically */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: rgba(34, 34, 34);
+        font-weight: bold;
+        font-size: 1.2rem;
+        animation: pulse 1.5s infinite; /* Animation to make it pulse */
+      }
+
+      .scroll-arrow span:first-child {
+        font-size: 2rem; /* Larger size for the arrow */
+        margin-bottom: 5px; /* Space between the arrow and text */
+      }
+
+      .scroll-arrow:hover {
+        color: #333; /* Slightly change color on hover */
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: translateY(-50%) scale(1);
+        }
+        50% {
+          transform: translateY(-50%) scale(1.2);
+        }
+        100% {
+          transform: translateY(-50%) scale(1);
+        }
+      }
     </style>
   </head>
   <body>
@@ -359,6 +408,11 @@
     </div>
 
     <div class="scroller">
+      <div class="scroll-arrow">
+        <span>&gt;</span>
+        <span>scroll</span>
+      </div>
+
       <section class="section">
         <h1>Section 1</h1>
         <img src="images/rabbit1.png" alt="Rabbit" />
@@ -460,15 +514,26 @@
     <div class="about-section">
       <div class="about-content">
         <p>
-          Je suis un concepteur de jeux passionné avec une expertise en <br />
-          direction artistique et génération procédurale. Mon parcours englobe
+          Mes très chères salutations! <br />
+          Je me présente, humain, doté d'une ardente passion pour la création!
+          Mais aussi pour la neuroscience,
           <br />
-          la modélisation 3D, l'intégration et la programmation créative. <br />
+          la biologie, le béhaviorisme, le déterminisme, les biais cognitifs, le
+          féminisme, le genre et BEAUCOUP plus! <br />
         </p>
+
         <p>
-          Avec une solide formation en développement de jeux, je combine <br />
-          créativité et compétences techniques pour créer des expériences <br />
-          interactives uniques.
+          Par ailleurs, j'ai accumulé mon expérience grâce à plusieurs projets
+          personnels et certains concours — <br />
+          étant gagnant d'un trophée au secondaire et en ayant participé à
+          l'inter collégial de Valley Field.
+        </p>
+
+        <p>
+          Avec une formation en création de jeux qui date depuis mon plus jeune
+          âge; mais aussi avec ma motivation <br />
+          intarissable, j'aspire à apporter un souffle nouveau au monde du jeu
+          vidéo!<br />
         </p>
       </div>
 
