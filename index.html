@@ -28,7 +28,7 @@
         user-select: none;
       }
       .intro {
-        width: 100%;
+        width: 101%;
         background: #222222; /* Raisin black */
         display: flex;
         flex: 0 0 100px;
@@ -498,7 +498,6 @@
       }
 
       @media only screen and (max-width: 414px) {
-
         .intro {
           width: 105%;
         }
@@ -830,6 +829,14 @@
     </div>
 
     <script>
+      if (window.matchMedia("(max-width: 768px)").matches) {
+        // Find all video elements
+        const videos = document.querySelectorAll("video");
+        videos.forEach((video) => {
+          video.removeAttribute("autoplay");
+          video.setAttribute("controls", "");
+        });
+      }
       /*
       
       
