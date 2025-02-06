@@ -389,6 +389,22 @@
           transform: translateY(-50%) scale(1);
         }
       }
+
+      /*
+      
+      VIDEOS
+
+      */
+
+      /* Hide all videos by default */
+      .video-section {
+        display: none;
+      }
+
+      /* Optionally, adjust the video visibility with a class when it's active */
+      .video-section.active {
+        display: block;
+      }
     </style>
   </head>
   <body>
@@ -414,8 +430,18 @@
       </div>
 
       <section class="section">
-        <h1>Section 1</h1>
+        <h1>Tutoriel HackerZ — Unreal Engine</h1>
         <img src="images/rabbit1.png" alt="Rabbit" />
+        <video
+          class="video-section"
+          src="videos/TestSwitch.mp4"
+          autoplay
+          muted
+          loop
+          width="550"
+          height="350"
+          style="display: none; border-radius: 20px; object-fit: cover"
+        ></video>
         <p>
           Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum
           dolor sit amet.<br />
@@ -442,6 +468,16 @@
               transition: opacity 1s ease;
             "
           />
+          <video
+            class="video-section"
+            src="videos/TestSwitch.mp4"
+            autoplay
+            muted
+            loop
+            width="550"
+            height="350"
+            style="display: none; border-radius: 20px; object-fit: cover"
+          ></video>
         </div>
         <p style="text-align: justify; font-size: 18px">
           Voici, en vue du thème « Renaissance », un « runner » dans lequel
@@ -479,6 +515,16 @@
               transition: opacity 1s ease;
             "
           />
+          <video
+            class="video-section"
+            src="videos/VaisseauBlendShowcase.mp4"
+            autoplay
+            muted
+            loop
+            width="550"
+            height="350"
+            style="display: none; border-radius: 20px; object-fit: cover"
+          ></video>
         </div>
         <p style="text-align: justify; font-size: 18px">
           Voici un travail d'utilisation de « blocking » et sa <br />
@@ -682,6 +728,7 @@
       /* CURSOR */
 
       document.addEventListener("DOMContentLoaded", setupImageFader);
+
       function setupImageFader() {
         const faders = document.querySelectorAll(".image-fader");
 
@@ -689,10 +736,19 @@
           const images = fader.getElementsByTagName("img");
           let currentIndex = 0;
 
+          // Prevent image fading if video is being shown in the section
+          const video = fader.querySelector("video");
+          if (video && video.style.display === "block") {
+            return; // If a video is displayed, skip the image fading logic
+          }
+
           setInterval(() => {
-            images[currentIndex].style.opacity = "0";
-            currentIndex = (currentIndex + 1) % images.length;
-            images[currentIndex].style.opacity = "1";
+            // Only run the fader when no video is displayed
+            if (!video || video.style.display === "none") {
+              images[currentIndex].style.opacity = "0";
+              currentIndex = (currentIndex + 1) % images.length;
+              images[currentIndex].style.opacity = "1";
+            }
           }, 3000); // Changes every 3 seconds
         });
       }
@@ -739,20 +795,14 @@
         const sections = document.querySelectorAll(".section");
         const aboutSection = document.querySelector(".about-section");
 
-        // Store original content
+        // Store original content (images and videos)
         const originalContent = Array.from(sections).map((section) => ({
-          image: section.querySelector(".image-fader")
-            ? section.querySelector(".image-fader").outerHTML
-            : section.querySelector("img")
-            ? section.querySelector("img").outerHTML
-            : null,
-          video: `<video src="videos/TestSwitch.mp4" controls 
-            width="600" height="400" 
-            style="border-radius: 20px; object-fit: cover;">
-            </video>`,
+          image: section.querySelector("img"), // Store the actual image DOM element
+          video: section.querySelector("video"), // Store the actual video DOM element
+          videoSrc: section.querySelector("video")?.getAttribute("src") || "", // Store the video source if exists
         }));
 
-        buttons.forEach((button) => {
+        buttons.forEach((button, buttonIndex) => {
           button.addEventListener("click", () => {
             buttons.forEach((btn) => btn.classList.remove("active"));
             button.classList.add("active");
@@ -764,41 +814,69 @@
                 scroller.style.display = "flex";
                 aboutSection.style.display = "none";
                 sections.forEach((section, index) => {
-                  const contentContainer =
-                    section.querySelector(".image-fader") ||
-                    section.querySelector("video") ||
-                    section.querySelector("img");
-                  if (contentContainer && originalContent[index].image) {
-                    contentContainer.outerHTML = originalContent[index].image;
+                  // Show the image and hide the video
+                  if (originalContent[index].image) {
+                    originalContent[index].image.style.display = "block";
+                  }
+                  if (originalContent[index].video) {
+                    originalContent[index].video.style.display = "none";
+                  }
+
+                  // Reset image fader opacity to show images
+                  if (originalContent[index].image) {
+                    const images =
+                      originalContent[
+                        index
+                      ].image.parentElement.querySelectorAll("img");
+                    images.forEach((img) => (img.style.display = "block")); // Ensure all images are visible
+                    images.forEach((img) => (img.style.opacity = "1")); // Ensure opacity is set for images
                   }
                 });
-                // Reinitialize the image faders
-                setupImageFader();
-                break;
-
-              case "about":
-                scroller.style.display = "none";
-                aboutSection.style.display = "block";
-                // Clear fading intervals when switching away from images
-                fadeIntervals.forEach((interval) => clearInterval(interval));
-                fadeIntervals.clear();
                 break;
 
               case "videos":
                 scroller.style.display = "flex";
                 aboutSection.style.display = "none";
-                // Clear fading intervals when switching to videos
-                fadeIntervals.forEach((interval) => clearInterval(interval));
-                fadeIntervals.clear();
                 sections.forEach((section, index) => {
-                  const contentContainer =
-                    section.querySelector(".image-fader") ||
-                    section.querySelector("img") ||
-                    section.querySelector("video");
-                  if (contentContainer && originalContent[index].video) {
-                    contentContainer.outerHTML = originalContent[index].video;
+                  // Hide all images in fader, including second image
+                  const fader = section.querySelector(".image-fader");
+                  if (fader) {
+                    const images = fader.querySelectorAll("img");
+                    images.forEach((img) => (img.style.display = "none")); // Hide all images
+                  }
+
+                  // Hide the first image (in case it's outside the fader)
+                  const firstImage = section.querySelector("img");
+                  if (firstImage) {
+                    firstImage.style.display = "none"; // Hide first image outside the fader
+                  }
+
+                  // Check if the video already exists
+                  if (!originalContent[index].video) {
+                    const videoSrc = originalContent[index].videoSrc;
+                    const videoElement = document.createElement("video");
+                    videoElement.src = videoSrc;
+                    videoElement.autoplay = true;
+                    videoElement.muted = true;
+                    videoElement.loop = true;
+                    videoElement.width = 600;
+                    videoElement.height = 400;
+                    videoElement.style.borderRadius = "20px";
+                    videoElement.style.objectFit = "cover";
+
+                    // Add the video to the section
+                    section.appendChild(videoElement);
+                    originalContent[index].video = videoElement; // Store the video reference
+                  } else {
+                    // If the video element exists, just show it
+                    originalContent[index].video.style.display = "block"; // Show the video
                   }
                 });
+                break;
+
+              case "about":
+                scroller.style.display = "none";
+                aboutSection.style.display = "block";
                 break;
             }
           });
