@@ -69,6 +69,7 @@
         text-align: center;
         padding-top: 5rem;
         padding-bottom: 0;
+        font-size: 18px;
 
         box-sizing: border-box;
         opacity: 0; /* Start nearly transparent */
@@ -405,6 +406,199 @@
       .video-section.active {
         display: block;
       }
+
+      /*
+      MEDIAS
+      */
+
+      @media only screen and (max-width: 600px) {
+        .level-btn {
+          width: 25px;
+          height: 25px;
+          margin: auto;
+        }
+
+        /* Make the second button slightly longer */
+        .level-btn:nth-child(2) {
+          width: 35px;
+          height: 35px;
+        }
+
+        /* Make the last button slightly longer */
+        .level-btn:last-child {
+          width: 45px;
+          height: 45px;
+        }
+
+        .scroller {
+          width: 100%;
+        }
+
+        .section {
+          width: 100%;
+          margin: auto;
+        }
+
+        .image-fader {
+          position: relative;
+          width: 100%; /* Full width */
+          height: auto; /* Adjust to maintain aspect ratio */
+        }
+
+        .image-fader img {
+          top: 0;
+          left: 50%;
+          opacity: 0; /* Hide by default */
+          transition: opacity 1s ease;
+        }
+
+        .image-fader img:nth-child(2) {
+          /* Apply specific styles to the second image */
+          opacity: 0; /* Start hidden */
+          transition: opacity 1s ease;
+          transform: translateX(36%);
+        }
+
+        .video-section {
+          width: 70%; /* Ensure the video resizes to fit the screen */
+          height: auto; /* Allow the video to adjust its height based on width */
+          margin: 0 auto; /* Center the video */
+        }
+
+        .scroll-arrow {
+          font-size: 14px; /* Adjust the font size of the scroll arrow */
+        }
+
+        .section h1 {
+          font-size: 18px; /* Make the header smaller */
+        }
+
+        .section p {
+          font-size: 16px; /* Make the paragraph text smaller */
+        }
+
+        .section img {
+          width: 350px; /* Fixed width */
+          height: 275px; /* Fixed height */
+        }
+
+        .scroll-arrow {
+          left: 5%; /* Adjust this value to move it more to the left or right */
+          top: 53%;
+        }
+
+        .about-content {
+          font-size: 12px;
+        }
+
+        .about-images {
+          height: 300px;
+          width: 300px;
+        }
+      }
+
+      @media only screen and (max-width: 414px) {
+
+        .intro {
+          width: 105%;
+        }
+        /* Buttons */
+        .level-btn {
+          width: 20px; /* Smaller button width for small screens */
+          height: 20px;
+          margin: auto;
+        }
+
+        /* Make the second button slightly longer */
+        .level-btn:nth-child(2) {
+          width: 30px;
+          height: 30px;
+        }
+
+        /* Make the last button slightly longer */
+        .level-btn:last-child {
+          width: 40px;
+          height: 40px;
+        }
+
+        /* Scroller container */
+        .scroller {
+          width: 100%;
+        }
+
+        /* Section layout */
+        .section {
+          width: 100%;
+          margin: auto;
+        }
+
+        /* Image fader container */
+        .image-fader {
+          position: relative;
+          width: 100%; /* Full width */
+          height: auto; /* Adjust to maintain aspect ratio */
+        }
+
+        /* Styling the images inside the fader */
+        .image-fader img {
+          top: 0;
+          left: 50%;
+          opacity: 0; /* Hide by default */
+          transition: opacity 1s ease;
+        }
+
+        /* Styling for the second image */
+        .image-fader img:nth-child(2) {
+          opacity: 0; /* Start hidden */
+          transition: opacity 1s ease;
+          transform: translateX(19%);
+        }
+
+        /* Video styling */
+        .video-section {
+          width: 70%; /* Slightly smaller video */
+          height: auto; /* Ensure the height adjusts based on the width */
+          margin: 0 auto; /* Center the video */
+        }
+
+        /* Scroll arrow */
+        .scroll-arrow {
+          font-size: 12px; /* Smaller font for the scroll arrow */
+        }
+
+        /* Section h1 (header) */
+        .section h1 {
+          font-size: 16px; /* Smaller header for small screens */
+        }
+
+        /* Paragraph text inside sections */
+        .section p {
+          font-size: 12px; /* Smaller text for readability on small screens */
+        }
+
+        /* Image sizes for the section */
+        .section img {
+          width: 300px; /* Fixed width for small screens */
+          height: 225px; /* Adjust the height accordingly */
+        }
+
+        /* Scroll arrow adjustments */
+        .scroll-arrow {
+          left: 5%; /* Adjust this value for positioning */
+          top: 53%;
+        }
+
+        /* About content adjustments */
+        .about-content {
+          font-size: 12px; /* Smaller font size for about section */
+        }
+
+        /* About images */
+        .about-images {
+          height: 250px; /* Adjust the image size */
+          width: 250px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -459,7 +653,7 @@
             style="display: none; border-radius: 20px; object-fit: cover"
           ></video>
         </div>
-        <p style="text-align: justify; font-size: 18px">
+        <p style="text-align: justify">
           Voici mon concept d'environnement en raccord avec les thématiques
           <br />
           du musée et de la base spatiale — celui-ci faisant parti d'un niveau
@@ -504,7 +698,7 @@
             style="display: none; border-radius: 20px; object-fit: cover"
           ></video>
         </div>
-        <p style="text-align: justify; font-size: 18px">
+        <p style="text-align: justify">
           Voici, en vue du thème « Renaissance », un « runner » dans lequel
           <br />
           nous sommes dotés de la réincarnation afin de jouer deux héros <br />
@@ -551,7 +745,7 @@
             style="display: none; border-radius: 20px; object-fit: cover"
           ></video>
         </div>
-        <p style="text-align: justify; font-size: 18px">
+        <p style="text-align: justify">
           Voici un travail d'utilisation de « blocking » et sa <br />
           transformation en une version finale ainsi que la version <br />
           non éclairée
@@ -884,8 +1078,8 @@
                     videoElement.autoplay = true;
                     videoElement.muted = true;
                     videoElement.loop = true;
-                    videoElement.width = 600;
-                    videoElement.height = 400;
+                    videoElement.width = 550;
+                    videoElement.height = 350;
                     videoElement.style.borderRadius = "20px";
                     videoElement.style.objectFit = "cover";
 
