@@ -1040,24 +1040,37 @@
                 scroller.style.display = "flex";
                 aboutSection.style.display = "none";
                 sections.forEach((section, index) => {
-                  // Show the image and hide the video
-                  if (originalContent[index].image) {
-                    originalContent[index].image.style.display = "block";
+                  // Show all images and restore their styles
+                  const fader = section.querySelector(".image-fader");
+                  if (fader) {
+                    const images = fader.querySelectorAll("img");
+                    images.forEach((img, imgIndex) => {
+                      if (imgIndex === 0) {
+                        // First image - ensure it has no positioning that could be inherited from media queries
+                        img.style.position = "static"; // Reset position
+                        img.style.left = "auto"; // Clear any left offset
+                        img.style.transform = "none"; // Clear any transforms
+                        img.style.display = "block";
+                        img.style.opacity = "1";
+                        img.style.transform = "translateX(20%)";
+                      } else {
+                        // Second image - keep its absolute positioning
+                        img.style.display = "block";
+                        img.style.opacity = "0";
+                        img.style.transform = "none";
+                        img.style.transform = "translateX(20%)";
+                      }
+                    });
                   }
+
+                  // Hide video if it exists
                   if (originalContent[index].video) {
                     originalContent[index].video.style.display = "none";
                   }
-
-                  // Reset image fader opacity to show images
-                  if (originalContent[index].image) {
-                    const images =
-                      originalContent[
-                        index
-                      ].image.parentElement.querySelectorAll("img");
-                    images.forEach((img) => (img.style.display = "block")); // Ensure all images are visible
-                    images.forEach((img) => (img.style.opacity = "1")); // Ensure opacity is set for images
-                  }
                 });
+
+                // Restart the image fading
+                setupImageFader();
                 break;
 
               case "videos":
