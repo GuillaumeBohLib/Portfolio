@@ -1050,19 +1050,21 @@
                     const images = fader.querySelectorAll("img");
                     images.forEach((img, imgIndex) => {
                       if (imgIndex === 0) {
-                        // First image - ensure it has no positioning that could be inherited from media queries
-                        img.style.position = "static"; // Reset position
-                        img.style.left = "auto"; // Clear any left offset
-                        img.style.transform = "none"; // Clear any transforms
+                        // First image - center it using margin
+                        img.style.position = "static";
                         img.style.display = "block";
-                        img.style.opacity = "1";
-                        img.style.transform = "translateX(20%)";
-                      } else {
-                        // Second image - keep its absolute positioning
-                        img.style.display = "block";
-                        img.style.opacity = "0";
+                        img.style.margin = "0 auto"; // Center horizontally
+                        img.style.left = "auto";
                         img.style.transform = "none";
-                        img.style.transform = "translateX(20%)";
+                        img.style.opacity = "1";
+                      } else {
+                        // Second image - center it while maintaining absolute positioning
+                        img.style.position = "absolute";
+                        img.style.display = "block";
+                        img.style.left = "50%";
+                        img.style.transform = "translateX(-50%)"; // Center relative to container
+                        img.style.top = "0";
+                        img.style.opacity = "0";
                       }
                     });
                   }
