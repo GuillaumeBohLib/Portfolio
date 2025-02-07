@@ -28,13 +28,17 @@
         user-select: none;
       }
       .intro {
-        width: 101%;
-        background: #222222; /* Raisin black */
+        width: 100vw; /* Use viewport width instead of percentage */
+        background: #222222;
         display: flex;
         flex: 0 0 100px;
         align-items: center;
         padding: 15px;
         box-sizing: border-box;
+        margin: 0; /* Ensure no margins */
+        position: relative; /* Helps with width calculations */
+        left: 0;
+        right: 0;
       }
       .intro-image {
         height: 90px; /* Smaller than the intro section */
