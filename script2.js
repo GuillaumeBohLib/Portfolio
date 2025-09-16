@@ -298,7 +298,7 @@ class PortfolioManager {
                     "Mais aussi pour la génération procédurale, le behaviorisme, les biais cognitifs, la psychologie, et bien plus encore!",
                     "Je crée des jeux vidéo comme hobby depuis le secondaire, où j'ai remporté un concours de création de jeu vidéo. Plus tard, j'ai eu l'occasion de tester mes compétences lors du game jam <span style='color: #ff6b35;'>GMTK 2025</span>, où mon équipe et moi avons été classés 197e en créativité sur 9594 <span style='color: #ff6b35;'>(TOP 2%)</span> et 451e en arts <span style='color: #ff6b35;'>(TOP 4.7%)!</span>",
                     "<span style='color: #ff6b35;'>Les outils que j'utilise:</span>\n- Blender\n- Unreal\n- Unity\n- Godot\n- Substance Painter\n- Substance Designer\n- Aseprite",
-                    "<span style='color: #ff6b35;'>Mes compétences</span>\n- Art direction\n- Environment art\n- Game design\n- 3D modeling\n- Texture work\n- UVs\n- Pixel art",
+                    "<span style='color: #ff6b35;'>Mes compétences</span>\n- Direction artistique\n- Art d'environnements\n- Conception de jeux\n- Modelage 3D\n- Travail de textures\n- UVs\n- Art pixelisé",
                     "Étudiant en intégration multimédias au collège de Bois-de-Boulogne, 3e année",
                     '<a class="text-right linkedin-link" href="https://www.linkedin.com/in/guillaume-bohemier-liboiron/" target="_blank" rel="noopener noreferrer">LinkedIn</a>',
                     '<a href="mailto:guillaumebrocoli@gmail.com" class="text-right linkedin-link"">Email</a>'
