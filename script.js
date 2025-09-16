@@ -1,16 +1,849 @@
-// Sound Toggle Functionality
-let isSoundOn = true;
-const toggleSoundButton = document.getElementById('toggle-sound');
+// Portfolio Navigation and Content Management
+class PortfolioManager {
+    constructor() {
+        this.currentSection = 'menu';
+        this.currentContentIndex = 0;
+        this.contentData = {
+            works: {
+                title: "Art direction & design",
+    items: [], // Remove text items
+    projects: [
+        /*{
+            id: "veins",
+            name: "Veins",
+            thumbnail: "images/Veins_HeartFront.png",
+            content: {
+                sections: [
+                    {
+                        images: [
+                            "images/Veins_HeartFront.png",
+                            "images/Veins_HeartBack.png",
+                        ]
+                    },
+                    {
+                        image: "images/Veins_HeartTexture.png", 
+                        text: "Explications."
+                    },
+                    { 
+                        text: "Explications.",
+                        image: "images/Veins_HeartXray.png",
+                    }
+                ]
+            }
+        },*/
+        {
+            id: "rr",
+            name: "Rats'n'Rolls",
+            thumbnail: "images/RNR_1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/RNR_1.png",
+                        text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua, where both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook by creating the narrative, the theme, the environment art, the room and car models, the shaders and helping with the game design ideas."
+                    },
+                    {
+                        video: "videos/RNR_Trailer.mp4",
+                    },
+                    {
+                        text: "Our visual style revolved around the union of cartoon shapes for the global aesthetics of our levels and low-poly meshes for additional objects, the background, as well as the car. The game had to reinforce the miniaturised world from a rat's perspective, which I did by using more realistic high-scaled textures for floors and walls.<br><br> To build on the themes, I used a toon and an outline shader to finalize the funky touch. Evidently, to enact real scale, I modeled from scratch the entire laboratory background, which I kept grey to increase the sens of depth and distance, but also not to distract the attention of the players away from the gameplay.",
+                        image: "images/RNR_2.png"
+                    },
+                    {
+                        image: "images/RNR_4.png",
+                    },
+                    {
+                        image: "images/MoodBoard3.png",
+                        text: "Environment-wise, I looked for a direction which would not cognitively overload the players with smoother colours, having a minimal amount of objects that are not gameplay-driven and evoke a toy feeling. The use of mood boards for each developments was detrimental.<br><br>I Am Bread, Human Fall Flat, Goat Simulator and Overcooked."
+                    },
+                    {
+                        images: [
+                            "images/RNR_3.png",
+                            "images/RNRPunch.png",
+                        ]
+                    },
 
-// Toggle Sound On/Off
-toggleSoundButton.addEventListener('click', () => {
-    isSoundOn = !isSoundOn;
-    toggleSoundButton.textContent = isSoundOn ? 'Mute Sound' : 'Unmute Sound';
-    if (isSoundOn) {
-        // Add sound playing logic if needed (audio playback here)
-        console.log("Sound On");
-    } else {
-        // Add sound stopping logic if needed (audio pause here)
-        console.log("Sound Off");
+                    {
+                        image: "images/RNR_CarSide.png",
+                        text: "On a technical level, for this model, I also had to work on rigging, UVs and texturing. Most of the work was done in Blender, but I used Substance Painter for the textures."
+                    },
+                    {
+                        image: "images/RNR_Backside.png",
+                    },
+                    {
+                        text: "My inspirations for the creation of the vehicule came from vastly different sources. Firstly, I constructed the mesh from basic shapes to organize important details such as mechanic-driven elements like the shield from the rest.<br><br>Secondly, I looked at the shapes that tend to be exagerated on stylized models and applied my knowledge to the rat wheels (also visually prioritized) at the top, which are animated in game as feed-back to buttons being pressed.<br><br>Finally, I reimagined all of the car's parts based on our game's theme: a cheese grater as a shield, cheese as a hood ornament, hamster wheels as pedals and other elements like batteries, circuitry and a cage as storage.",
+                        image: "images/MoodBoard.png"
+                    },
+                    {
+                        images: [
+                            "images/RNR_Differences.png",
+                            "images/RNR_Canons.png",
+                            "images/RNR_GantsDeBoxe.png",
+                        ]
+                    },
+                    {
+                        text: "As I explained above, I modeled the entire background scene to emphasize our micro world/levels. The models were not shaped in a stylized way — where you would generally observe exagerated proportions, curves and holes/cuts — because these details would not have been translated as well as elements that are in the field of view of players; I separated my workflow for my needs.",
+                        image: "images/RNR_Room.png"
+                    },
+                    {
+                        images: [
+                            "images/RNR_BGModel1.png",
+                            "images/RNR_BGModel2.png",
+                            "images/RNR_BGModel3.png",
+                            "images/RNR_BGModel4.png",
+                            "images/RNR_BGModel5.png",
+                            "images/RNR_BGModel6.png",
+                            "images/RNR_BGModel7.png",
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: "UnrealFactory",
+            name: "Unreal factory environment", 
+            thumbnail: "images/NiveauUnreal2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/NiveauUnreal2.png",
+                        text: "This project revolved around the design and art of a level for a classic platformer. My level had planetary base as a theme, which I translated to a space factory.<br><br> Under this project, I had to make use of as little as possible of 3D space for as much gameplay as possible. Moreover, I also integrated 3D models that I placed to supplement the design and added light effects to render the scene more pleasingly."
+                    },
+                    {
+                        text: "When an area is encumbered, reading the level as a player may be difficult. By design, I had to overcome this problem by driving the eyes towards light sources, make use of lines to drive the player's path to the next places and use visual cues such as brighter objects to imply objects of interest to reach as a goal.<br><br>In addition, I used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion. Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame by filling the roof with complex pipe patterns and falling electric wires. Fortunately, this allowed me to introduce light beams.",
+                        image: "images/NiveauUnreal1.png",
+                    },
+                    {
+                        video: "videos/UnrealNiveauContent.mp4"
+                    }
+                ]
+            }
+        },
+        {
+            id: "4X2",
+            name: "4X2", 
+            thumbnail: "images/4X2_thumb.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/4X2_thumb.png",
+                        text: "4X2 is a Godot GMTK 2025 game made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>I occupied the role of artist, made all the sprites, as well as the cover, and made the environment art for the first 4 levels.<br><br>In addition, I helped design and program the game's mechanics."
+                    },
+                    {
+                        video: "videos/4X2_Trailer.mp4",
+                    },
+                    {
+                        image: "images/4X2_Background.png",
+                    },
+                    {
+                        
+                        text: "Since we focused on music as the main theme, I explored the synthesizer and iterated multiple times to respect the effect of playing through an instrument's screen. <br><br>To translate this impression into the game itself, I chose to use elements such as musical notes, having a battery as a character and headphones as level endings, overall bridging the gaps.",
+                        image: "images/ButtonLVL.png"
+                    },
+
+                    {
+                        images: [
+                            "images/FullscreenBackgroundV2.png",
+                            "images/FullscreenBackgroundV3.png",
+                            "images/FullscreenBackgroundV4.png",
+                            "images/FullscreenBackgroundV7.png"
+                        ],
+                        imageClass: "image-medium"
+                    },
+                    {
+                        images: [
+                            "images/4X2Persos1.png",
+                            "images/4X2Persos2.png",
+                            "images/4X2Persos3.png",
+                            "images/4X2Persos4.png",
+                            "images/4X2Full2.png",
+                            "images/4X2Full1.png",
+                        ]
+                    },
+                    {
+                        images: [
+                            "images/4X2Full5.png",
+                            "images/4X2Full6.png",
+                            "images/4X2Full7.png",
+                            "images/4X2Full8.png",
+                            "images/4X2Full4.png",
+                            "images/4X2Full3.png",
+                        ]
+                    },
+                    {
+                        images: [
+                            "images/Case_Capacites.png",
+                            "images/Icon_Jump.png",
+                            "images/Icon_Dash.png",
+                            "images/Icon_Gravite.png",
+                            "images/Icon_RotateRoom.png",
+                        ]
+                    },
+                    {
+                        image: "images/GMTK.png",
+                        text: '<a class="text-right linkedin-link" href="https://golo0m.itch.io/4x2" target="_blank" rel="noopener noreferrer">4X2 on itch</a> <br> N.197 on 9594 in creativity<br> N.451 on 9594 in art',
+                    },
+                ]
+            }
+        },
+                {
+            id: "ToonTextureWork",
+            name: "3D Mechanical toon texture work", 
+            thumbnail: "images/project3_thumb.jpg",
+            content: {
+                sections: [
+                    {
+                        image: "images/project3_main.jpg"
+                    },
+                    {
+                        image: "images/project3_detail.jpg",
+                        text: "Implementation details for Project 3. Discussion of workflow, tools used, and creative challenges overcome."
+                    }
+                ]
+            }
+        },
+                {
+            id: "ScifiComputer",
+            name: "3D sci-fi computer", 
+            thumbnail: "images/ScifiComputer2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/ScifiComputer2.png",
+                        text: "As a personal project, I wanted to test my modeling skills by introducing more detailed shapes to a regular computer.<br><br> I used Blender.",
+                    },
+                    {
+                        images: [
+                            "images/ScifiComputer1.png",
+                            "images/ScifiComputer3.png",
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: "CyberpunkPixel",
+            name: "Cyberpunk pixel art", 
+            thumbnail: "images/Cyber_UI2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/Cyber_UI2.png",
+                        text: "This work involves using a limited color palette and producing a result that portrays a Cyberpunk universe."
+                    },
+                    {
+                        images: [
+                            "images/Cyber_Card2.png",
+                            "images/Cyber_TurnsUI2.png",
+                            "images/Cyber_RoomsUI2.png"
+                        ]
+                    },
+                    {
+                        images:[
+                        "images/Cyber_Redraw.png",
+                        "images/Cyber_Piger.png",
+                        "images/Cyber_Cursor.png",
+                        "images/Cyber_CursorAttack.png",
+                        "images/Cyber_LuckIcon.png"
+                        ]
+                    }
+                ]
+            }
+        },
+                {
+            id: "Spaceship",
+            name: "3D Spaceship blocking", 
+            thumbnail: "images/Vaisseau_thumb2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/vaisseau_light.png",
+                        text: "For a 3D blocking exam, this is the result of a 2-step blocking attempt at creating a spaceship.<br><br> I used Blender.",
+                    },
+                    {
+                        video: "videos/VaisseauVideo.mp4",
+                    },
+                    {
+                        images:[
+                        "images/Vaisseau1.png",
+                        "images/Vaisseau2.png",
+                        "images/Vaisseau3.png"
+                        ]
+                    },
+                ]
+            }
+        },
+                {
+            id: "3DChar",
+            name: "3D character and armour", 
+            thumbnail: "images/3DCharArmourFace.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/3DCharArmourFace.png",
+                        text: "This work relates to abstract shapes modeling and semi-realism sculpting. I focused on armour motifs, the face mask and the face sculpting.<br><br> I used Blender."
+                    },
+                     {
+                        image: "images/3DCharArmourFace.png",
+                     }
+                ]
+            }
+        }
+    ]
+},
+            about: {
+                title: "About Me",
+                items: [
+                    "My dear greetings, I am Guillaume! (ovo)",
+                    "I'm a human being with a burning passion for <span style='color: #ff6b35;'>creation</span> and all types of art including <span style='color: #ff6b35;'>drawing</span>, <span style='color: #ff6b35;'>writing</span>, <span style='color: #ff6b35;'>board game making</span>, <span style='color: #ff6b35;'>3D modeling</span>, <span style='color: #ff6b35;'>design</span> and simply thinking!",
+                    "But also for procedural generation, behaviorism, cognitive biases, psychology, and much more!",
+                    "I have been making video games as a hobby since highschool, at which I won a video game creation contest. Later on, I got the opportunity to test my skills in a game jam for <span style='color: #ff6b35;'>GMTK 2025</span>, where my team and I were placed 197th in creativity on 9594 <span style='color: #ff6b35;'>(TOP 2%)</span> and 451st in artwork <span style='color: #ff6b35;'>(TOP 4.7%)!</span>",
+                    "<span style='color: #ff6b35;'>Tools I use:</span>\n- Blender\n- Unreal\n- Unity\n- Godot\n- Substance Painter\n- Substance Designer\n- Aseprite",
+                    "<span style='color: #ff6b35;'>Skills</span>\n- Art direction\n- Environment art\n- Game design\n- 3D modeling\n- Texture work\n- UVs\n- Pixel art",
+                    "Multimedia integration student at Bois-de-Boulogne, 3rd year",
+                    '<a class="text-right linkedin-link" href="https://www.linkedin.com/in/guillaume-bohemier-liboiron/" target="_blank" rel="noopener noreferrer">LinkedIn</a>',
+                    '<a href="mailto:guillaumebrocoli@gmail.com" class="text-right linkedin-link"">Email</a>'
+                ],
+                images: [
+                    'images/MyselfWithCuteRat1.jpg',
+                    'images/MyselfWithCuteRat2.jpg'
+                ]
+            },
+            menu: {
+                title: 'Showcase',
+                items: [
+                    "3D view of models plus buttons to switch to texture or edges modes",
+                ]
+            }
+        };
+        
+        this.init();
     }
+
+    
+
+    init() {
+        this.bindEvents();
+        this.updateContent();
+        this.updateActiveNavButton(this.currentSection);
+        this.setupFixedHeightContainer();
+        this.animateSubtitle();
+        this.setupCustomCursor();
+    }
+
+    bindEvents() {
+        // Navigation buttons
+        const navButtons = document.querySelectorAll('.nav-btn');
+        navButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const section = e.target.dataset.section;
+                this.switchSection(section);
+            });
+        });
+        
+        // Page indicators
+        const indicators = document.querySelectorAll('.indicator');
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                this.currentContentIndex = index;
+                this.updateContent();
+                this.updateIndicators();
+            });
+        });
+
+        // Window resize for maintaining fixed dimensions
+        window.addEventListener('resize', () => {
+            this.setupFixedHeightContainer();
+        });
+    }
+
+    switchSection(section) {
+        this.currentSection = section;
+        this.currentContentIndex = 0;
+        this.updateContent();
+        this.updateIndicators();
+        this.updateActiveNavButton(section);
+    }
+
+    navigateContent(direction) {
+        const maxIndex = this.contentData[this.currentSection].items.length - 1;
+        this.currentContentIndex += direction;
+        
+        if (this.currentContentIndex < 0) {
+            this.currentContentIndex = maxIndex;
+        } else if (this.currentContentIndex > maxIndex) {
+            this.currentContentIndex = 0;
+        }
+        
+        this.updateContent();
+        this.updateIndicators();
+    }
+
+    selectProject(projectId) {
+    const project = this.contentData.works.projects.find(p => p.id === projectId);
+    if (!project) return;
+
+    const displayElement = document.getElementById('content-display');
+    
+    let contentHTML = `
+        <div class="project-content">
+            <div class="project-header">
+                <button class="back-btn" onclick="portfolioManager.showProjectGrid()">← Back to Projects</button>
+                <h3 class="project-title">${project.name}</h3>
+            </div>
+            <div class="project-sections">
+                ${project.content.sections.map((section, index) => {
+                    // Check if it's a video
+                    if (section.video && !section.text) {
+                        return `
+                            <div class="project-section">
+                                <div class="video-container">
+                                    <video class="project-video" controls>
+                                        <source src="${section.video}" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                </div>
+                            </div>
+                        `;
+                    }
+
+                    // Check if it's video + text
+                    if (section.video && section.text) {
+                        const textFirst = Object.keys(section)[0] === 'text';
+                        return `
+                            <div class="project-section">
+                                <div class="section-content ${textFirst ? 'text-first' : ''}">
+                                    <video class="project-video-small" controls>
+                                        <source src="${section.video}" type="video/mp4">
+                                        Your browser does not support the video tag.
+                                    </video>
+                                    <div class="project-text">
+                                        ${section.text}
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    }
+                    
+                    // Check if it's multiple images
+                    if (section.images && section.images.length > 0) {
+                        return `
+                            <div class="project-section">
+                                <div class="multi-image-container">
+                                    ${section.images.map(imageSrc => `
+                                        <img src="${imageSrc}" class="multi-image" alt="${project.name}">
+                                    `).join('')}
+                                </div>
+                            </div>
+                        `;
+                    }
+                    
+                    // Check if it's text only
+                    if (section.text && !section.image) {
+                        return `
+                            <div class="project-section">
+                                <div class="text-only-container">
+                                    ${section.text}
+                                </div>
+                            </div>
+                        `;
+                    }
+                    
+                    // Check if it's a solo image
+                    const isSoloImage = section.image && !section.text;
+                    
+                    if (isSoloImage) {
+                        return `
+                            <div class="project-section">
+                                <div class="solo-image-container">
+                                    <img src="${section.image}" class="solo-image" alt="${project.name}">
+                                </div>
+                            </div>
+                        `;
+                    }
+                    
+                    // Regular image + text layout
+                    const textFirst = Object.keys(section)[0] === 'text';
+                    
+                    return `
+                        <div class="project-section">
+                            <div class="section-content ${textFirst ? 'text-first' : ''}">
+                                <img src="${section.image}" class="project-image" alt="${project.name}">
+                                <div class="project-text">
+                                    ${section.text}
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('')}
+            </div>
+        </div>
+    `;
+    
+    displayElement.innerHTML = contentHTML;
+}
+
+animateSubtitle() {
+    const subtitle = document.querySelector('.subtitle');
+    const text = subtitle.textContent;
+    subtitle.innerHTML = '';
+    
+    [...text].forEach((letter, index) => {
+        const span = document.createElement('span');
+        span.textContent = letter;
+        span.style.animationDelay = `${index * 0.1}s`;
+        
+        // Check if current character is a space
+        if (letter === ' ') {
+            span.style.marginRight = '2px'; // Extra spacing for word gaps
+            span.style.width = '0.5em'; // Make the space visible
+        } else {
+            span.style.marginRight = '2px'; // Normal letter spacing
+        }
+        
+        subtitle.appendChild(span);
+    });
+}
+showProjectGrid() {
+    const displayElement = document.getElementById('content-display');
+    const projects = this.contentData.works.projects;
+    
+    let contentHTML = `
+        <div class="projects-grid">
+            ${projects.map(project => `
+                <button class="project-btn" onclick="portfolioManager.selectProject('${project.id}')">
+                    <img src="${project.thumbnail}" class="project-thumbnail" alt="${project.name}">
+                    <span class="project-name">${project.name}</span>
+                </button>
+            `).join('')}
+        </div>
+    `;
+    
+    displayElement.innerHTML = contentHTML;
+}
+
+    updateContent() {
+    const titleElement = document.getElementById('section-title');
+    const displayElement = document.getElementById('content-display');
+    
+    const currentData = this.contentData[this.currentSection];
+
+    titleElement.textContent = currentData.title;
+
+    // Special handling for works section
+    if (this.currentSection === 'works') {
+        this.showProjectGrid();
+        return;
+    }
+
+    // Show ALL items together with proper scrolling for other sections
+    let contentHTML = `
+        <div class="scrollable-content">
+            ${currentData.items.map(item => `<p class="content-item">${item.replace(/\n/g, '<br>')}</p>`).join('')}
+        </div>
+    `;
+    
+    // Special case for About section add image rotator
+    if (this.currentSection === 'about' && currentData.images) {
+        contentHTML += `
+            <div class="about-image-area">
+                <img src="${currentData.images[0]}" class="about-image active">
+                <img src="${currentData.images[1]}" class="about-image">
+            </div>
+        `;
+    }
+
+    displayElement.innerHTML = contentHTML;
+
+    if (this.currentSection === 'about' && currentData.images) {
+        this.startImageRotation();
+    }
+
+    // Reset scroll position to top when content changes
+    displayElement.scrollTop = 0;
+}
+
+    updateIndicators() {
+        const indicators = document.querySelectorAll('.indicator');
+        indicators.forEach((indicator, index) => {
+            indicator.classList.toggle('active', index === this.currentContentIndex);
+        });
+    }
+
+    updateActiveNavButton(section) {
+        const navButtons = document.querySelectorAll('.nav-btn');
+        navButtons.forEach(btn => {
+            if (btn.dataset.section === section) {
+                btn.classList.add('active');   // this is the new selected
+            } else {
+                btn.classList.remove('active'); // all others are unselected
+            }
+        });
+    }
+
+    setupFixedHeightContainer() {
+        const displayScreen = document.querySelector('.display-screen');
+        const contentDisplay = document.getElementById('content-display');
+        
+        if (displayScreen && contentDisplay) {
+            // Ensure the display screen maintains its height
+            const containerHeight = displayScreen.offsetHeight;
+            contentDisplay.style.maxHeight = `${containerHeight - 10}px`; // 10px for padding
+        }
+    }
+
+    // Method to prepare for Three.js integration
+    prepareThreeJSContainer() {
+        const displayScreen = document.querySelector('.display-screen');
+        displayScreen.setAttribute('id', 'threejs-container');
+        return displayScreen;
+    }
+
+    // Method to handle content switching for 3D scenes
+    switch3DContent(sceneType) {
+        const container = this.prepareThreeJSContainer();
+        // This will be used when Three.js is integrated
+        console.log(`Preparing to load 3D scene: ${sceneType}`);
+        return container;
+    }
+
+    startImageRotation() {
+        const images = document.querySelectorAll('.about-image');
+        let index = 0;
+
+        if (images.length === 0) return;
+
+        // first image visible
+        images[index].classList.add('active');
+
+        // sync image switching with the CSS animation
+        images.forEach(img => {
+            img.addEventListener('animationiteration', () => {
+                // hide current image
+                images[index].classList.remove('active');
+                // next image
+                index = (index + 1) % images.length;
+                images[index].classList.add('active');
+            });
+        });
+    }
+
+    // Add this method to your PortfolioManager class
+setupCustomCursor() {
+    const cursor = document.getElementById('customCursor');
+    let lastTrailTime = 0;
+    const trailDelay = 50;
+    const gridSize = 16;
+    
+    document.addEventListener('mousemove', (e) => {
+        // Snap cursor to grid
+        const snappedX = Math.round(e.clientX / gridSize) * gridSize;
+        const snappedY = Math.round(e.clientY / gridSize) * gridSize;
+        
+        cursor.style.left = snappedX + 'px';
+        cursor.style.top = snappedY + 'px';
+        
+        // Create shadow trail
+        const currentTime = Date.now();
+        if (currentTime - lastTrailTime > trailDelay) {
+            this.createCursorShadow(snappedX, snappedY, this.getCursorState(cursor));
+            lastTrailTime = currentTime;
+        }
+        
+        // Check if hovering over a work button - PRIORITY CHECK
+        let elementBelow = document.elementFromPoint(e.clientX, e.clientY);
+        const isOnWorkButton = elementBelow && (
+            elementBelow.classList.contains('project-btn') || 
+            elementBelow.closest('.project-btn') ||  // Fixed: added dot for class selector
+            elementBelow.parentElement?.classList.contains('project-btn')
+        );
+        
+        // Reset all cursor states first
+        cursor.classList.remove('light', 'work-hover');
+        
+        if (isOnWorkButton) {
+            // PRIORITY: Work button hover
+            cursor.classList.add('work-hover');
+        } else {
+            // Regular color detection only if not on work button
+            let isDark = false;
+            let currentElement = elementBelow;
+            
+            while (currentElement && !isDark) {
+                const bgColor = window.getComputedStyle(currentElement).backgroundColor;
+                
+                if (bgColor && bgColor !== 'rgba(0, 0, 0, 0)' && bgColor !== 'transparent') {
+                    isDark = this.isDarkColor(bgColor);
+                    break;
+                }
+                
+                currentElement = currentElement.parentElement;
+            }
+            
+            if (isDark) {
+                cursor.classList.add('light');
+            }
+        }
+    });
+}
+
+getCursorState(cursor) {
+    if (cursor.classList.contains('work-hover')) return 'work-hover';
+    if (cursor.classList.contains('light')) return 'light';
+    return 'default';
+}
+
+isDarkColor(color) {
+    // Default to false (use black cursor) - prioritizes black
+    if (!color || color === 'transparent' || color === 'rgba(0, 0, 0, 0)') {
+        return false; // Use black cursor as default
+    }
+    
+    // Handle rgb(), rgba() colors
+    if (color.includes('rgb')) {
+        const rgb = color.match(/\d+/g);
+        if (rgb) {
+            const r = parseInt(rgb[0]);
+            const g = parseInt(rgb[1]);
+            const b = parseInt(rgb[2]);
+            
+            // Check if it's specifically the dark colors that need white cursor
+            const isDark21181B = (r >= 15 && r <= 45) && (g >= 10 && g <= 40) && (b >= 15 && b <= 45);
+            const isVeryDark = (r < 60 && g < 60 && b < 60); // Very dark colors
+            
+            return isDark21181B || isVeryDark;
+        }
+    }
+    
+    // Only switch to white cursor for these specific dark colors
+    return color.includes('#21181B') || color.includes('#1a1a1a') || color.includes('#333') || color.includes('#000');
+}
+
+createCursorShadow(x, y, state) {
+    const shadow = document.createElement('div');
+    shadow.className = `cursor-shadow ${state === 'light' ? 'light' : ''} ${state === 'work-hover' ? 'work-hover' : ''}`;
+    shadow.style.left = x + 'px';
+    shadow.style.top = y + 'px';
+    
+    document.body.appendChild(shadow);
+    
+    setTimeout(() => {
+        if (shadow.parentNode) {
+            shadow.parentNode.removeChild(shadow);
+        }
+    }, 300);
+}
+
+setupCustomCursor() {
+    const cursor = document.getElementById('customCursor');
+    let lastTrailTime = 0;
+    const trailDelay = 50; // Slower trail for grid movement
+    const gridSize = 32; // Grid snap size in pixels
+    
+    document.addEventListener('mousemove', (e) => {
+        // Snap cursor to grid
+        const snappedX = Math.round(e.clientX / gridSize) * gridSize;
+        const snappedY = Math.round(e.clientY / gridSize) * gridSize;
+        
+        cursor.style.left = snappedX + 'px';
+        cursor.style.top = snappedY + 'px';
+        
+        // Create shadow trail less frequently for grid movement
+        const currentTime = Date.now();
+        if (currentTime - lastTrailTime > trailDelay) {
+            this.createCursorShadow(snappedX, snappedY, cursor.classList.contains('light'));
+            lastTrailTime = currentTime;
+        }
+        
+        // Use original mouse position for color detection (not snapped)
+        let elementBelow = document.elementFromPoint(e.clientX, e.clientY);
+        let isDark = false;
+        
+        // Check the element and its parents for background color
+        while (elementBelow && !isDark) {
+            const bgColor = window.getComputedStyle(elementBelow).backgroundColor;
+            
+            if (bgColor && bgColor !== 'rgba(0, 0, 0, 0)' && bgColor !== 'transparent') {
+                isDark = this.isDarkColor(bgColor);
+                break;
+            }
+            
+            elementBelow = elementBelow.parentElement;
+        }
+        
+        if (isDark) {
+            cursor.classList.add('light');
+        } else {
+            cursor.classList.remove('light');
+        }
+    });
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+document.addEventListener('DOMContentLoaded', function() {
+    const menuBtn = document.querySelector('.menu-btn');
+    menuBtn.classList.add('active');
 });
+
+// Initialize the portfolio when DOM is loaded
+document.addEventListener('DOMContentLoaded', () => {
+    window.portfolioManager = new PortfolioManager();
+
+});
+
+// Utility functions for future Three.js integration
+const ThreeJSUtils = {
+    // Container setup for Three.js scenes
+    setupContainer(containerId = 'content-display') {
+        const container = document.getElementById(containerId);
+        container.style.background = '#000';
+        return container;
+    },
+    
+    // Responsive canvas sizing
+    getCanvasSize(container) {
+        const rect = container.getBoundingClientRect();
+        return {
+            width: rect.width,
+            height: rect.height
+        };
+    },
+    
+    // Scene transition helpers
+    fadeTransition(fromElement, toElement, duration = 500) {
+        fromElement.style.transition = `opacity ${duration}ms ease`;
+        fromElement.style.opacity = '0';
+        
+        setTimeout(() => {
+            fromElement.style.display = 'none';
+            toElement.style.display = 'block';
+            toElement.style.opacity = '0';
+            toElement.style.transition = `opacity ${duration}ms ease`;
+            
+            setTimeout(() => {
+                toElement.style.opacity = '1';
+            }, 50);
+        }, duration);
+    }
+};
