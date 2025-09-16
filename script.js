@@ -196,7 +196,7 @@ class PortfolioManager {
                     },
                     {
                         image: "images/project3_detail.jpg",
-                        text: "Implementation details for Project 3. Discussion of workflow, tools used, and creative challenges overcome."
+                        text: "Explications."
                     }
                 ]
             }
@@ -239,7 +239,7 @@ class PortfolioManager {
                     },
                     {
                         images:[
-                        "images/Cyber_Redraw.png",
+                        "images/Cyber_ReDraw.png",
                         "images/Cyber_Piger.png",
                         "images/Cyber_Cursor.png",
                         "images/Cyber_CursorAttack.png",
@@ -256,7 +256,7 @@ class PortfolioManager {
             content: {
                 sections: [
                     {
-                        image: "images/vaisseau_light.png",
+                        image: "images/Vaisseau_light.png",
                         text: "For a 3D blocking exam, this is the result of a 2-step blocking attempt at creating a spaceship.<br><br> I used Blender.",
                     },
                     {
