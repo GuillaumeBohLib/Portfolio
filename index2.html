@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guillaume Bohémier-Liboiron - Portfolio</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <div class="container">
+        <!-- Left Navigation Section -->
+        <div class="nav-section">
+            <div class="nav-curve">
+                <button class="nav-btn works-btn" data-section="works">OEUVRES</button>
+                <button class="nav-btn about-btn" data-section="about">À PROPOS</button>
+                <button class="nav-btn menu-btn" data-section="menu">MENU</button>
+            </div>
+        </div>
+
+        <!-- Vertical Divider -->
+        <div class="divider-section">
+            <div class="divider-line main-line"></div>
+            <div class="divider-line second-line"></div>
+            <div class="divider-line shadow-line"></div>
+            <div class="divider-controls">
+                <!--<div class="control-dot"></div>
+                <div class="control-dot"></div>
+                <div class="control-slider"></div> -->
+            </div>
+        </div>
+
+        <!-- Right Side (header + content stacked vertically) -->
+        <div class="content-wrapper">
+            <!-- Header block -->
+            <div class="header-info">
+                <h1 class="name">Guillaume Bohémier Liboiron</h1>
+                <p class="subtitle">Direction artistique, art de niveaux/d'environments et modelage 3D</p>
+                <p class="passion">
+                    La <span class="highlight">conception</span> et <span class="highlight">direction artistique</span> de jeux vidéo
+                </p>
+            </div>
+
+            <!-- Main content block -->
+            <div class="content-section">
+                <div class="main-content">
+                    <div class="content-header">
+                        <h2 id="section-title">S'il vous plaît, cliquer sur un bouton</h2>
+                    </div>
+                    
+                    <!-- Display Screen -->
+                    <div class="display-screen">
+                        <div id="content-display" class="content-display">
+                            <!-- Content will be dynamically loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>

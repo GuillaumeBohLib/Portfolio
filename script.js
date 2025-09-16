@@ -81,7 +81,7 @@ class PortfolioManager {
                         ]
                     },
                     {
-                        text: "As I explained above, I modeled the entire background scene to emphasize our micro world/levels. The models were not shaped in a stylized way — where you would generally observe exagerated proportions, curves and holes/cuts — because these details would not have been translated as well as elements that are in the field of view of players; I separated my workflow for my needs.",
+                        text: "As I explained above, I modeled the entire background scene to emphasize our micro world/levels. However, he models were not shaped in a stylized way — where you would generally observe exagerated proportions, curves and holes/cuts — because these details would not have been translated as well as elements that are in the field of view of players; I separated my workflow for my needs.",
                         image: "images/RNR_Room.png"
                     },
                     {
@@ -100,7 +100,7 @@ class PortfolioManager {
         },
         {
             id: "UnrealFactory",
-            name: "Unreal factory environment", 
+            name: "Unreal planetary factory environment", 
             thumbnail: "images/NiveauUnreal2.png",
             content: {
                 sections: [
@@ -109,7 +109,7 @@ class PortfolioManager {
                         text: "This project revolved around the design and art of a level for a classic platformer. My level had planetary base as a theme, which I translated to a space factory.<br><br> Under this project, I had to make use of as little as possible of 3D space for as much gameplay as possible. Moreover, I also integrated 3D models that I placed to supplement the design and added light effects to render the scene more pleasingly."
                     },
                     {
-                        text: "When an area is encumbered, reading the level as a player may be difficult. By design, I had to overcome this problem by driving the eyes towards light sources, make use of lines to drive the player's path to the next places and use visual cues such as brighter objects to imply objects of interest to reach as a goal.<br><br>In addition, I used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion. Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame by filling the roof with complex pipe patterns and falling electric wires. Fortunately, this allowed me to introduce light beams.",
+                        text: "When an area is encumbered, reading the level as a player may be difficult. By design, I had to overcome this problem by driving the eyes towards light sources, make use of imaginary lines with objects in the scene to drive the player's path to the next places and use visual cues such as brighter objects to imply objects of interest to reach as a goal.<br><br>In addition, I used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion. Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame by filling the roof with complex pipe patterns and falling electric wires. Fortunately, this allowed me to introduce light beams for the lighting.",
                         image: "images/NiveauUnreal1.png",
                     },
                     {
@@ -126,7 +126,7 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/4X2_thumb.png",
-                        text: "4X2 is a Godot GMTK 2025 game made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>I occupied the role of artist, made all the sprites, as well as the cover, and made the environment art for the first 4 levels.<br><br>In addition, I helped design and program the game's mechanics."
+                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>I occupied the role of artist, made all the sprites, as well as the cover, and made the environment art for the first 4 levels.<br><br>In addition, I helped design and program the game's mechanics."
                     },
                     {
                         video: "videos/4X2_Trailer.mp4",
@@ -136,7 +136,7 @@ class PortfolioManager {
                     },
                     {
                         
-                        text: "Since we focused on music as the main theme, I explored the synthesizer and iterated multiple times to respect the effect of playing through an instrument's screen. <br><br>To translate this impression into the game itself, I chose to use elements such as musical notes, having a battery as a character and headphones as level endings, overall bridging the gaps.",
+                        text: "Since we focused on music as the main theme, I explored the synthesizer and iterated my sprites multiple times to better respect the effect of playing through an instrument's screen. <br><br>To translate this impression into the game itself, I chose to use elements such as musical notes, having a battery as a character and headphones as level endings, overall bridging the gaps.",
                         image: "images/ButtonLVL.png"
                     },
 
@@ -296,7 +296,7 @@ class PortfolioManager {
                     "My dear greetings, I am Guillaume! (ovo)",
                     "I'm a human being with a burning passion for <span style='color: #ff6b35;'>creation</span> and all types of art including <span style='color: #ff6b35;'>drawing</span>, <span style='color: #ff6b35;'>writing</span>, <span style='color: #ff6b35;'>board game making</span>, <span style='color: #ff6b35;'>3D modeling</span>, <span style='color: #ff6b35;'>design</span> and simply thinking!",
                     "But also for procedural generation, behaviorism, cognitive biases, psychology, and much more!",
-                    "I have been making video games as a hobby since highschool, at which I won a video game creation contest. Later on, I got the opportunity to test my skills in a game jam for <span style='color: #ff6b35;'>GMTK 2025</span>, where my team and I were placed 197th in creativity on 9594 <span style='color: #ff6b35;'>(TOP 2%)</span> and 451st in artwork <span style='color: #ff6b35;'>(TOP 4.7%)!</span>",
+                    "I have been making video games as a hobby since high school, at which I won a video game creation contest. Later on, I got the opportunity to test my skills in a game jam for <span style='color: #ff6b35;'>GMTK 2025</span>, where my team and I were placed 197th in creativity on 9594 <span style='color: #ff6b35;'>(TOP 2%)</span> and 451st in artwork <span style='color: #ff6b35;'>(TOP 4.7%)!</span>",
                     "<span style='color: #ff6b35;'>Tools I use:</span>\n- Blender\n- Unreal\n- Unity\n- Godot\n- Substance Painter\n- Substance Designer\n- Aseprite",
                     "<span style='color: #ff6b35;'>Skills</span>\n- Art direction\n- Environment art\n- Game design\n- 3D modeling\n- Texture work\n- UVs\n- Pixel art",
                     "Multimedia integration student at Bois-de-Boulogne, 3rd year",
@@ -311,7 +311,8 @@ class PortfolioManager {
             menu: {
                 title: 'Showcase',
                 items: [
-                    "3D view of models plus buttons to switch to texture or edges modes",
+                    "Coming soon",
+                    '<a href="index2.html" class="linkedin-link">Version française du site internet</a>'
                 ]
             }
         };
@@ -632,7 +633,7 @@ setupCustomCursor() {
     const cursor = document.getElementById('customCursor');
     let lastTrailTime = 0;
     const trailDelay = 50;
-    const gridSize = 16;
+    const gridSize = 8;
     
     document.addEventListener('mousemove', (e) => {
         // Snap cursor to grid
@@ -733,58 +734,7 @@ createCursorShadow(x, y, state) {
     }, 300);
 }
 
-setupCustomCursor() {
-    const cursor = document.getElementById('customCursor');
-    let lastTrailTime = 0;
-    const trailDelay = 50; // Slower trail for grid movement
-    const gridSize = 32; // Grid snap size in pixels
-    
-    document.addEventListener('mousemove', (e) => {
-        // Snap cursor to grid
-        const snappedX = Math.round(e.clientX / gridSize) * gridSize;
-        const snappedY = Math.round(e.clientY / gridSize) * gridSize;
-        
-        cursor.style.left = snappedX + 'px';
-        cursor.style.top = snappedY + 'px';
-        
-        // Create shadow trail less frequently for grid movement
-        const currentTime = Date.now();
-        if (currentTime - lastTrailTime > trailDelay) {
-            this.createCursorShadow(snappedX, snappedY, cursor.classList.contains('light'));
-            lastTrailTime = currentTime;
-        }
-        
-        // Use original mouse position for color detection (not snapped)
-        let elementBelow = document.elementFromPoint(e.clientX, e.clientY);
-        let isDark = false;
-        
-        // Check the element and its parents for background color
-        while (elementBelow && !isDark) {
-            const bgColor = window.getComputedStyle(elementBelow).backgroundColor;
-            
-            if (bgColor && bgColor !== 'rgba(0, 0, 0, 0)' && bgColor !== 'transparent') {
-                isDark = this.isDarkColor(bgColor);
-                break;
-            }
-            
-            elementBelow = elementBelow.parentElement;
-        }
-        
-        if (isDark) {
-            cursor.classList.add('light');
-        } else {
-            cursor.classList.remove('light');
-        }
-    });
 }
-}
-
-
-
-
-
-
-
 
 
 
