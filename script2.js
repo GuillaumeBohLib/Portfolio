@@ -312,6 +312,7 @@ class PortfolioManager {
                 title: 'Vitrine',
                 items: [
                     "À venir",
+                    '<a href="Documents/GuillaumeBohemierLiboironCV.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
                     '<a href="index.html" class="linkedin-link">English version of the website</a>'
                 ]
             }
