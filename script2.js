@@ -201,6 +201,25 @@ class PortfolioManager {
                 ]
             }
         },
+                                {
+            id: "Bateau",
+            name: "Bateau 3D", 
+            thumbnail: "images/Boat1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/Boat4.png",
+                        text: "Dans le cadre d'un projet personnel, je souhaitais travailler sur une plus grande pièce.<br><br>12 232 triangles<br><br> J'ai utilisé Blender.",
+                    },
+                    {
+                        images: [
+                            "images/Boat3.png",
+                            "images/Boat2.png",
+                        ]
+                    }
+                ]
+            }
+        },
                 {
             id: "ScifiComputer",
             name: "Ordinateur sci-fi 3D", 
@@ -220,7 +239,7 @@ class PortfolioManager {
                 ]
             }
         },
-        {
+        /*{
             id: "CyberpunkPixel",
             name: "Art pixelisé cyberpunk", 
             thumbnail: "images/Cyber_UI2.png",
@@ -248,7 +267,7 @@ class PortfolioManager {
                     }
                 ]
             }
-        },
+        },*/
                 {
             id: "Spaceship",
             name: "« Blocking » d'un vaisseau spatial", 
