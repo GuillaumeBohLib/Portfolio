@@ -331,7 +331,7 @@ class PortfolioManager {
                 title: 'Showcase',
                 items: [
                     "Coming soon",
-                    '<a href="Documents/GuillaumeBohemierLiboironCV.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
+                    '<a href="Documents/Guillaume Bohemier Liboiron CV - ENGLISH.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
                     '<a href="index2.html" class="linkedin-link">Version française du site internet</a>'
                 ]
             }
