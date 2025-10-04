@@ -40,7 +40,7 @@ class PortfolioManager {
                     {
                         image: "images/RNR_1.png",
                         text: "Rats et roulades est un jeu coopératif chaotique à 2 joueurs (couch co-op) de course d'obstacles, réalisé sous Unreal avec mes coéquipiers Éloi Jutras et William Bourdua.<br><br> Les deux joueurs contrôlent chacun un côté de la voiture : les roues de gauche et les roues de droite, de manière similaire au déplacement d'un char d'assaut.<br><br> Dans ce projet, j'ai participé à :<br>- La narration<br>- Le thème<br>- L'art de l'environnement<br>- Les modèles de la salle et de la voiture<br>- L'intégration des shaders<br>- Les idées de game design"
-},
+                    },
                     {
                         video: "videos/RNR_Trailer.mp4",
                     },
@@ -185,7 +185,28 @@ class PortfolioManager {
                 ]
             }
         },
-                                {
+                {
+            id: "ModelesStylises",
+            name: "Pack de modèles 3D stylisés", 
+            thumbnail: "images/StylizedAssetPack_Full_V1.png",
+            content: {
+                sections: [
+                    {
+                        images: [
+                            "images/StylizedAssetPack_Boxes_3.png",
+                            "images/StylizedAssetPack_Boxes_1.png",
+                            "images/StylizedAssetPack_Boxes_2.png",
+                            "images/StylizedAssetPack_Arcade_1.png",
+                            "images/StylizedAssetPack_Arcade_2.png",
+                            "images/StylizedAssetPack_Corner_1.png",
+                            "images/StylizedAssetPack_Corner_2.png",
+                            "images/StylizedAssetPack_Full_V1.png"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
             id: "StylizedTextureWork",
             name: "Travail de texture stylisée", 
             thumbnail: "images/StylizedTexture2.png",

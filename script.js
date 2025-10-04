@@ -185,6 +185,27 @@ class PortfolioManager {
                 ]
             }
         },
+        {
+            id: "StylizedModels",
+            name: "3D stylized models pack", 
+            thumbnail: "images/StylizedAssetPack_Full_V1.png",
+            content: {
+                sections: [
+                    {
+                        images: [
+                            "images/StylizedAssetPack_Boxes_3.png",
+                            "images/StylizedAssetPack_Boxes_1.png",
+                            "images/StylizedAssetPack_Boxes_2.png",
+                            "images/StylizedAssetPack_Arcade_1.png",
+                            "images/StylizedAssetPack_Arcade_2.png",
+                            "images/StylizedAssetPack_Corner_1.png",
+                            "images/StylizedAssetPack_Corner_2.png",
+                            "images/StylizedAssetPack_Full_V1.png"
+                        ]
+                    }
+                ]
+            }
+        },
                 {
             id: "StylizedTextureWork",
             name: "Stylized texture work", 
