@@ -39,13 +39,13 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/RNR_1.png",
-                        text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua, where both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook by creating the narrative, the theme, the environment art, the room and car models, the shaders and helping with the game design ideas."
+                        text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua.<br><br> Both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook with:<br>- The narrative<br>- The theme<br>- The environment art<br>- The room and car models<br>- integrating the shaders<br>- Helping with the game design ideas"
                     },
                     {
                         video: "videos/RNR_Trailer.mp4",
                     },
                     {
-                        text: "Our visual style revolved around the union of cartoon shapes for the global aesthetics of our levels and low-poly meshes for additional objects, the background, as well as the car. The game had to reinforce the miniaturised world from a rat's perspective, which I did by using more realistic high-scaled textures for floors and walls.<br><br> To build on the themes, I used a toon and an outline shader to finalize the funky touch. Evidently, to enact real scale, I modeled from scratch the entire laboratory background, which I kept grey to increase the sens of depth and distance, but also not to distract the attention of the players away from the gameplay.",
+                        text: "Our visual style revolved around:<br>- Cartoon shapes<br>- Low-poly meshes<br><br> The game had to reinforce the miniaturised world from a rat's perspective, which I did by:<br>- Using more realistic high-scaled textures for floors and walls.<br><br> To build on the themes, I used:<br>- A toon shader<br>- An outline shader<br><br> Evidently, to enact real scale, I modeled from scratch the entire laboratory background, which I kept grey:<br>- To increase the sens of depth and distance<br>- Not to distract the attention of the players away from the gameplay.",
                         image: "images/RNR_2.png"
                     },
                     {
@@ -53,7 +53,7 @@ class PortfolioManager {
                     },
                     {
                         image: "images/MoodBoard3.png",
-                        text: "Environment-wise, I looked for a direction which would not cognitively overload the players with smoother colours, having a minimal amount of objects that are not gameplay-driven and evoke a toy feeling. The use of mood boards for each developments was detrimental.<br><br>I Am Bread, Human Fall Flat, Goat Simulator and Overcooked."
+                        text: "Environment-wise, I looked for a direction which would not cognitively overload the players with:<br>- Smoother colours<br>- Minimal amount of objects that are not gameplay-driven<br>- Evoke a toy feeling.<br><br>I Am Bread, Human Fall Flat, Goat Simulator and Overcooked."
                     },
                     {
                         images: [
@@ -64,13 +64,13 @@ class PortfolioManager {
 
                     {
                         image: "images/RNR_CarSide.png",
-                        text: "On a technical level, for this model, I also had to work on rigging, UVs and texturing. Most of the work was done in Blender, but I used Substance Painter for the textures."
+                        text: "On a technical level, for this model, I also had to work on:<br>- Rigging<br>- UVs<br>- Texturing<br><br> Most of the work was done in Blender, but I used Substance Painter for the textures."
                     },
                     {
                         image: "images/RNR_Backside.png",
                     },
                     {
-                        text: "My inspirations for the creation of the vehicule came from vastly different sources. Firstly, I constructed the mesh from basic shapes to organize important details such as mechanic-driven elements like the shield from the rest.<br><br>Secondly, I looked at the shapes that tend to be exagerated on stylized models and applied my knowledge to the rat wheels (also visually prioritized) at the top, which are animated in game as feed-back to buttons being pressed.<br><br>Finally, I reimagined all of the car's parts based on our game's theme: a cheese grater as a shield, cheese as a hood ornament, hamster wheels as pedals and other elements like batteries, circuitry and a cage as storage.",
+                        text: "For the vehicle, firstly, I:<br>- Constructed the mesh from basic shapes<br> to organize important details from the rest such as:<br>- Mechanic-driven elements (the shield).<br><br>Secondly, I:<br>- Analyzed stylized model exaggerations<br>- Applied this to the rat wheels (visually prioritized), which are animated as feedback when buttons are pressed <br><br>Finally, I reimagined all of the car's parts based on our game's theme:<br>- A cheese grater as a shield<br>- Cheese as a hood ornament<br>- Hamster wheels as pedals <br>- Other elements: batteries, circuitry and a cage as storage.",
                         image: "images/MoodBoard.png"
                     },
                     {
@@ -81,7 +81,7 @@ class PortfolioManager {
                         ]
                     },
                     {
-                        text: "As I explained above, I modeled the entire background scene to emphasize our micro world/levels. However, he models were not shaped in a stylized way — where you would generally observe exagerated proportions, curves and holes/cuts — because these details would not have been translated as well as elements that are in the field of view of players; I separated my workflow for my needs.",
+                        text: "- Modeled the entire background scene to emphasize the micro world/levels<br>- Adjusted workflow to fit these specific needs<br>- Did not stylize background models (no exaggerated proportions, curves, or cuts) because:<br>- These details wouldn't translate well in areas outside the player's field of view",
                         image: "images/RNR_Room.png"
                     },
                     {
@@ -106,10 +106,10 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/NiveauUnreal2.png",
-                        text: "This project revolved around the design and art of a level for a classic platformer. My level had planetary base as a theme, which I translated to a space factory.<br><br> Under this project, I had to make use of as little as possible of 3D space for as much gameplay as possible. Moreover, I also integrated 3D models that I placed to supplement the design and added light effects to render the scene more pleasingly."
+                        text: "This project revolved around the design and art of a level for a classic platformer.<br><br>Theme:<br>- Planetary base.<br><br> Under this project, I had to:<br>- Make use of as little as possible of 3D space for as much gameplay as possible<br>- Integrated 3D models<br>- Added light effects to render the scene more pleasingly."
                     },
                     {
-                        text: "When an area is encumbered, reading the level as a player may be difficult. By design, I had to overcome this problem by driving the eyes towards light sources, make use of imaginary lines with objects in the scene to drive the player's path to the next places and use visual cues such as brighter objects to imply objects of interest to reach as a goal.<br><br>In addition, I used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion. Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame by filling the roof with complex pipe patterns and falling electric wires. Fortunately, this allowed me to introduce light beams for the lighting.",
+                        text: "When an area is encumbered, reading the level as a player may be difficult.<br><br> By design, I had to overcome this problem by:<br>- Driving the eyes towards light sources<br>- Make use of imaginary lines with objects in the scene to drive the player's path<br>- Use visual cues such as brighter objects to imply objects of interest<br>- Used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion.<br><br> Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame with:<br>- Complex pipe patterns for the roof<br>- Falling electric wires.<br><br>Fortunately, this allowed me to introduce light beams for the lighting.",
                         image: "images/NiveauUnreal1.png",
                     },
                     {
@@ -126,7 +126,7 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/4X2_thumb.png",
-                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>I occupied the role of artist, made all the sprites, as well as the cover, and made the environment art for the first 4 levels.<br><br>In addition, I helped design and program the game's mechanics."
+                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Role:<br>Artist<br><br>Jobs:<br>- All the sprites<br>- The cover<br>- Environment art for the first 4 levels.<br><br>In addition, I helped design and program the game's mechanics."
                     },
                     {
                         video: "videos/4X2_Trailer.mp4",
@@ -136,7 +136,7 @@ class PortfolioManager {
                     },
                     {
                         
-                        text: "Since we focused on music as the main theme, I explored the synthesizer and iterated my sprites multiple times to better respect the effect of playing through an instrument's screen. <br><br>To translate this impression into the game itself, I chose to use elements such as musical notes, having a battery as a character and headphones as level endings, overall bridging the gaps.",
+                        text: "Since we focused on music as the main theme, I explored the synthesizer and<br><br>- Iterated my sprites multiple times to better respect the effect of playing through an instrument's screen. <br>- Used elements such as musical notes<br>- Having a battery as a character<br>- Headphones as level endings<br>- A plug as an exit button",
                         image: "images/ButtonLVL.png"
                     },
 
@@ -186,17 +186,20 @@ class PortfolioManager {
             }
         },
                 {
-            id: "ToonTextureWork",
-            name: "3D Mechanical toon texture work", 
-            thumbnail: "images/project3_thumb.jpg",
+            id: "StylizedTextureWork",
+            name: "Stylized texture work", 
+            thumbnail: "images/StylizedTexture2.png",
             content: {
                 sections: [
-                    {
-                        image: "images/project3_main.jpg"
+                                        {
+                        image: "images/StylizedTexture1.png",
+                        text: "Made with a 3D model given by our teacher.<br><br>I used Substance Painter."
                     },
                     {
-                        image: "images/project3_detail.jpg",
-                        text: "Explications."
+                        image: "images/StylizedTexture3.png"
+                    },
+                                        {
+                        image: "images/StylizedTexture2.png"
                     }
                 ]
             }
@@ -299,7 +302,7 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/3DCharArmourFace.png",
-                        text: "This work relates to abstract shapes modeling and semi-realism sculpting. I focused on armour motifs, the face mask and the face sculpting.<br><br> I used Blender."
+                        text: "This work relates to<br>- Abstract shapes modeling<br>- Semi-realism sculpting.<br><br>I focused on armour motifs, the face mask and the face sculpt.<br><br> I used Blender."
                     },
                      {
                         image: "images/3DCharArmourFace.png",

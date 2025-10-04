@@ -39,13 +39,13 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/RNR_1.png",
-                        text: "Rats et roulades est un jeu de course d'obstacles coopératif chaotique à 2 joueurs réalisé dans Unreal avec mes coéquipiers Éloi Jutras et William Bourdua, où les deux joueurs contrôlent 1 côté de la voiture : les roues de gauches et les roues de droites, de manière similaire aux mouvements d'un char d'assaut.<br><br> Dans ce projet, j'ai participé en créant le récit, le thème, l'art de l'environnement, les modèles de la pièce d'arrière-plan et de la voiture, les shaders et en aidant aux idées de conception du jeu."
-                    },
+                        text: "Rats et roulades est un jeu coopératif chaotique à 2 joueurs (couch co-op) de course d'obstacles, réalisé sous Unreal avec mes coéquipiers Éloi Jutras et William Bourdua.<br><br> Les deux joueurs contrôlent chacun un côté de la voiture : les roues de gauche et les roues de droite, de manière similaire au déplacement d'un char d'assaut.<br><br> Dans ce projet, j'ai participé à :<br>- La narration<br>- Le thème<br>- L'art de l'environnement<br>- Les modèles de la salle et de la voiture<br>- L'intégration des shaders<br>- Les idées de game design"
+},
                     {
                         video: "videos/RNR_Trailer.mp4",
                     },
                     {
-                        text: "Notre style visuel gravitait autour de l'association de formes cartoon pour l'esthétique globale de nos niveaux et de « mesh » « low-poly » pour les objets supplémentaires, l'arrière-plan et la voiture. Le jeu devait renforcer le monde miniaturisé du point de vue d'un rat, ce que j'ai fait en utilisant des textures réalistes à grande échelle pour les sols et les murs.<br><br> Pour développer les thèmes, j'ai utilisé un « toon shader » et un « outline shader » pour finaliser la touche « funky ». Évidemment, pour reproduire un effet de taille réduite, j'ai modélisé de toutes pièces l'arrière-plan du laboratoire, que j'ai conservé en gris pour accentuer la sensation de profondeur et de distance, mais aussi pour ne pas distraire les joueurs de leur « gameplay ».",
+                       text: "Notre style visuel gravitait autour de :<br>- Des formes cartoon<br>- Des meshes low-poly<br><br> Le jeu devait renforcer le monde miniaturisé vu depuis la perspective d'un rat, ce que j'ai fait en :<br>- Utilisant des textures réalistes à grande échelle pour les sols et les murs.<br><br> Pour soutenir les thèmes, j'ai utilisé :<br>- Un toon shader<br>- Un outline shader<br><br> Évidemment, pour donner une vraie échelle, j'ai modélisé de zéro tout le décor du laboratoire, que j'ai gardé gris :<br>- Pour accentuer le sens de profondeur et de distance<br>- Pour ne pas distraire l'attention des joueurs du gameplay.",
                         image: "images/RNR_2.png"
                     },
                     {
@@ -53,7 +53,7 @@ class PortfolioManager {
                     },
                     {
                         image: "images/MoodBoard3.png",
-                        text: "Concernant l'environnement, j'ai imaginé une direction qui ne surchargerait pas les joueurs avec des couleurs plus douces, en minimisant les objets non liés au gameplay et évoquer une sensation de jouet. L'utilisation de « mood boards » pour chaque développement était primordiale.<br><br>I Am Bread, Human Fall Flat, Goat Simulator et Overcooked."
+                        text: "Concernant l'environnement, j'ai cherché une direction qui ne surcharge pas cognitivement les joueurs, en adoptant :<br>- Des couleurs plus douces<br>- Un nombre minimal d'objets non liés au gameplay<br>- Une ambiance évoquant un jouet.<br><br>Références : I Am Bread, Human Fall Flat, Goat Simulator et Overcooked."
                     },
                     {
                         images: [
@@ -64,13 +64,13 @@ class PortfolioManager {
 
                     {
                         image: "images/RNR_CarSide.png",
-                        text: "Sur le plan technique, pour ce modèle, j'ai également dû travailler sur le rigging, les UVs et les textures. La majeure partie du travail a été réalisée dans Blender, mais j'ai utilisé Substance Painter pour les textures."
+                        text: "Sur le plan technique, pour ce modèle, j'ai aussi dû travailler sur :<br>- Le rigging<br>- Les UVs<br>- Le texturing<br><br>La majorité du travail a été faite dans Blender, mais j'ai utilisé Substance Painter pour les textures."
                     },
                     {
                         image: "images/RNR_Backside.png",
                     },
                     {
-                        text: "Mes références pour la création du véhicule sont venues de sources très diverses. Tout d'abord, j'ai construit le « mesh » à partir de formes basiques pour séparer les détails importants, comme les éléments de mécanique en jeu comme le bouclier. Ensuite, j'ai étudié les formes qui ont tendance à être exagérées sur les modèles stylisés et j'ai appliqué mes connaissances aux roues des rats (également visuellement prioritaires) en haut, animées dans le jeu en tant que « feed-back » des boutons enfoncés. Enfin, j'ai réimaginé toutes les pièces de la voiture en m'inspirant du thème du jeu: une râpe à fromage en guise de bouclier, du fromage en guise d'ornement de capot, des roues de hamster en guise de pédales et d'autres éléments comme des batteries, des circuits et une cage pour le rangement.",
+                        text: "Pour le véhicule, dans un premier temps, j'ai :<br>- Construit le mesh à partir de formes basiques pour isoler les détails importants des autres, comme :<br>- Les éléments à mécanique (le bouclier).<br><br>Ensuite, j'ai :<br>- Analysé les exagérations typiques des modèles stylisés<br>- Appliqué ce principe aux roues des rats (visuellement priorisées), qui sont animées dans le jeu pour donner un retour visuel lors des appuis sur les boutons.<br><br>Enfin, j'ai réimaginé toutes les pièces de la voiture selon le thème du jeu :<br>- Une râpe à fromage en guise de bouclier<br>- Du fromage en ornement de capot<br>- Des roues de hamster en tant que pédales<br>- D'autres éléments : batteries, circuits et une cage pour le rangement.",
                         image: "images/MoodBoard.png"
                     },
                     {
@@ -81,7 +81,7 @@ class PortfolioManager {
                         ]
                     },
                     {
-                        text: "Comme je l'ai expliqué plus haut, j'ai modélisé l'intégralité de l'arrière-plan pour mettre en valeur notre micro-monde et nos niveaux. Cependant, les modèles n'ont pas été façonnés de manière stylisée — où on observe généralement des proportions exagérées, des courbes et des trous/coupures — , car ces détails n'auraient pas été aussi bien restitués que les éléments visibles par les joueurs; j'ai séparé mon flux de travail en fonction de mes besoins.",
+                        text: "- J'ai modélisé l'intégralité de l'arrière-plan pour mettre en valeur notre micro-monde et nos niveaux<br>- J'ai adapté mon flux de travail à ces besoins spécifiques<br>- Je n'ai pas stylisé les modèles d'arrière-plan (pas de proportions exagérées, courbes ou découpes), car :<br>- Ces détails ne se seraient pas bien traduits dans les zones hors du champ de vision des joueurs",
                         image: "images/RNR_Room.png"
                     },
                     {
@@ -106,10 +106,10 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/NiveauUnreal2.png",
-                        text: "Ce projet gravitait autour de la conception et de l'art d'un niveau pour un jeu de plateforme classique. Mon niveau avait pour thème une base planétaire, que j'ai transposée en une usine spatiale.<br><br>Dans le cadre de ce projet, je devais utiliser le moins d'espace 3D possible pour maximiser le « gameplay ». De plus, j'ai intégré des modèles 3D que j'ai placés pour compléter la conception et ajouté des effets de lumière pour un rendu plus agréable de la scène."
+                        text: "Ce projet gravitait autour de la conception et de l'art d'un niveau pour un jeu de plateforme classique.<br><br>Thème:<br>- Base planétaire<br><br> Dans le cadre de ce projet, je devais:<br>- Utiliser le moins d'espace 3D possible pour maximiser le « gameplay »<br>- Intégrer des modèles 3D<br>- Ajouter des effets de lumière pour un rendu plus agréable de la scène."
                     },
                     {
-                        text: "Lorsqu'une zone est encombrée, la lecture du niveau peut s'avérer difficile pour le joueur. J'ai donc dû contourner ce problème en orientant le regard vers des sources lumineuses, en utilisant des lignes imaginaires entre les objets de la scène pour guider le joueur vers les prochains points et en utilisant des repères visuels, tels que des objets plus lumineux, pour suggérer des points focaux. De plus, j'ai utilisé la répétition pour créer un langage avec des chemins similaires avec des tuyaux et des plateformes, afin de réduire la confusion. Des modèles tels que des machines, des tuyaux et des murs métalliques renforçaient le décor, mais l'environnement manquait de cette sensation de claustrophobie, que j'ai surmontée en remplissant le toit de motifs de tuyaux complexes et de fils électriques perchés. Heureusement, cela m'a permis d'introduire des faisceaux lumineux à l'éclairage.",
+                        text: "Lorsqu'une zone est encombrée, la lecture du niveau peut s'avérer difficile pour le joueur.<br><br> J'ai donc dû contourner ce problème en:<br>- Orientant le regard vers des sources lumineuses<br>- Utilisant des lignes imaginaires entre les objets de la scène pour guider le joueur<br>- Utilisant des repères visuels pour suggérer des points focaux.<br>- Utilisant la répétition pour créer un langage avec des chemins similaires avec des tuyaux et des plateformes, afin de réduire la confusion.<br><br> Des modèles tels que des machines, des tuyaux et des murs métalliques renforçaient le décor, mais l'environnement manquait de cette sensation de claustrophobie, que j'ai surmontée avec:<br>- Motifs de tuyaux complexes pour le toit<br>- Fils électriques perchés.<br><br> Heureusement, cela m'a permis d'introduire des faisceaux lumineux à l'éclairage.",
                         image: "images/NiveauUnreal1.png",
                     },
                     {
@@ -126,7 +126,7 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/4X2_thumb.png",
-                        text: "4X2 est un jeu Godot pour le GMTK 2025 réalisé en 5 jours avec mes coéquipiers Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>J'ai occupé le rôle d'artiste, réalisé tous les sprites, ainsi que la couverture, et réalisé l'art de l'environnement pour les 4 premiers niveaux.<br><br>De plus, j'ai aidé à concevoir et programmer les mécaniques du jeu."
+                        text: "4X2 est un jeu Godot pour le GMTK 2025 réalisé en 5 jours avec mes coéquipiers Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Rôle:<br>Artiste<br><br>Jobs:<br>- Tous les sprites<br>- La couverture<br>- L'art des l'environnements pour les 4 premiers niveaux.<br><br>De plus, j'ai aidé à concevoir et programmer les mécaniques du jeu."
                     },
                     {
                         video: "videos/4X2_Trailer.mp4",
@@ -136,7 +136,7 @@ class PortfolioManager {
                     },
                     {
                         
-                        text: "Comme nous nous sommes concentrés sur la musique comme thème principal, j'ai exploré le synthétiseur et itéré plusieurs fois mes « sprites » pour mieux respecter l'effet de jouer à travers l'écran d'un instrument. <br><br>Pour traduire cette impression dans le jeu lui-même, j'ai choisi d'utiliser des éléments tels que des notes de musique, avoir une batterie comme personnage et des écouteurs comme fins de niveau, comblant ainsi globalement les lacunes.",
+                        text: "Comme nous nous sommes concentrés sur la musique comme thème principal, j'ai exploré le synthétiseur et<br><br>- Itéré plusieurs fois mes « sprites » pour mieux respecter l'effet de jouer à travers l'écran d'un instrument. <br>- Utiliser des éléments tels que des notes de musique<br>- Avoir une batterie comme personnage<br>- Des écouteurs comme fins de niveaux<br>- Une prise comme bouton de sortie",
                         image: "images/ButtonLVL.png"
                     },
 
@@ -185,19 +185,22 @@ class PortfolioManager {
                 ]
             }
         },
-                {
-            id: "ToonTextureWork",
-            name: "Travail de texture « toon » 3D mécanique", 
-            thumbnail: "images/project3_thumb.jpg",
+                                {
+            id: "StylizedTextureWork",
+            name: "Travail de texture stylisée", 
+            thumbnail: "images/StylizedTexture2.png",
             content: {
                 sections: [
-                    {
-                        image: "images/project3_main.jpg"
+                                        {
+                        image: "images/StylizedTexture1.png",
+                        text: "À partir d'un modèle 3D octroyé par notre professeur.<br><br>J'ai utilisé Substance Painter."
                     },
                     {
-                        image: "images/project3_detail.jpg",
-                        text: "Explications."
-                    }
+                        image: "images/StylizedTexture3.png"
+                    },
+                                        {
+                        image: "images/StylizedTexture2.png"
+                    },
                 ]
             }
         },
@@ -299,7 +302,7 @@ class PortfolioManager {
                 sections: [
                     {
                         image: "images/3DCharArmourFace.png",
-                        text: "Ce travail porte sur la modélisation de formes abstraites et la sculpture semi-réaliste. Je me suis concentré sur les motifs d'armure, le masque et la sculpture du visage.<br><br> J'ai utilisé Blender."
+                        text: "Ce travail porte sur<br>- Modélisation de formes abstraites<br>- Sculpture semi-réaliste.<br><br>Je me suis concentré sur les motifs d'armure, le masque et la sculpture du visage.<br><br> J'ai utilisé Blender."
                     },
                      {
                         image: "images/3DCharArmourFace.png",
