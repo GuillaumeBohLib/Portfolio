@@ -8,29 +8,47 @@ class PortfolioManager {
                 title: "Direction artistique et conception",
     items: [], // Remove text items
     projects: [
-        /*{
+        {
             id: "veins",
-            name: "Veins",
-            thumbnail: "images/Veins_HeartFront.png",
+            name: "Veines",
+            thumbnail: "images/VeinsTextureRealistic1.png",
             content: {
                 sections: [
                     {
+                        image: "images/VeinsTextureRealistic1.png", 
+                        text: "Texture réaliste pour la plupart des surfaces organiques dans notre jeu."
+                    },
+                    {
                         images: [
-                            "images/Veins_HeartFront.png",
-                            "images/Veins_HeartBack.png",
+                            "images/VeinsTextureRealistic1.png",
+                            "images/VeinsTextureRealistic2.png"
                         ]
                     },
                     {
-                        image: "images/Veins_HeartTexture.png", 
-                        text: "Explications."
+                        image: "images/VeinsTextureStylized2.png", 
+                        text: "Texture stylisée pour les objets organiques des environnements."
                     },
-                    { 
-                        text: "Explications.",
-                        image: "images/Veins_HeartXray.png",
-                    }
+                    {
+                        images: [
+                            "images/VeinsTextureStylized2.png",
+                            "images/VeinsTextureStylized1.png",
+                            "images/VeinsTextureStylized3.png"
+                        ]
+                    },/*
+                    {
+                        image: "images/Veins_HeartBack.png", 
+                        text: "Low poly heart demonstrating the stylistic direction"
+                    },
+                    {
+                        images: [
+                            "images/Veins_HeartFront.png",
+                            "images/Veins_HeartXray.png",
+                            "images/Veins_HeartTexture.png"
+                        ]
+                    }*/
                 ]
             }
-        },*/
+        },
         {
             id: "rr",
             name: "Rats et roulades",
