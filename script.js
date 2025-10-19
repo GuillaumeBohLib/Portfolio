@@ -3,10 +3,499 @@ class PortfolioManager {
     constructor() {
         this.currentSection = 'menu';
         this.currentContentIndex = 0;
+        this.currentCategory = null; // Track which category is selected
+
+
+
+
+this.contentData = {
+            works: {
+                title: "Art direction & design",
+                items: [],
+                // Organize projects by category
+                categories: {
+                    '3dart': {
+                        name: '3D Art',
+                        projects: [
+                            {
+            id: "veins",
+            name: "Veins",
+            thumbnail: "images/VeinsTextureRealistic1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/VeinsTextureRealistic1.png", 
+                        text: "Realistic texture for most organic surfaces in our game."
+                    },
+                    {
+                        images: [
+                            "images/VeinsTextureRealistic1.png",
+                            "images/VeinsTextureRealistic2.png"
+                        ]
+                    },
+                    {
+                        image: "images/VeinsTextureStylized2.png", 
+                        text: "Stylized texture for organic environment objects."
+                    },
+                    {
+                        images: [
+                            "images/VeinsTextureStylized2.png",
+                            "images/VeinsTextureStylized1.png",
+                            "images/VeinsTextureStylized3.png"
+                        ]
+                    },
+                    {
+                        image: "images/Veins_HeartBack.png", 
+                        text: "Low poly heart demonstrating the stylistic direction"
+                    },
+                    {
+                        images: [
+                            "images/Veins_HeartFront.png",
+                            "images/Veins_HeartXray.png",
+                            "images/Veins_HeartTexture.png"
+                        ]
+                    }
+                ]
+            }
+        },
+
+
+{
+            id: "rr",
+            name: "Rats'n'Rolls",
+            thumbnail: "images/RNR_1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/RNR_1.png",
+                        text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua.<br><br> Both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook with:<br>- The narrative<br>- The theme<br>- The environment art<br>- The room and car models<br>- integrating the shaders<br>- Helping with the game design ideas"
+                    },
+                    {
+                        video: "videos/RNR_Trailer.mp4",
+                    },
+                    {
+                        text: "Our visual style revolved around:<br>- Cartoon shapes<br>- Low-poly meshes<br><br> The game had to reinforce the miniaturised world from a rat's perspective, which I did by:<br>- Using more realistic high-scaled textures for floors and walls.<br><br> To build on the themes, I used:<br>- A toon shader<br>- An outline shader<br><br> Evidently, to enact real scale, I modeled from scratch the entire laboratory background, which I kept grey:<br>- To increase the sens of depth and distance<br>- Not to distract the attention of the players away from the gameplay.",
+                        image: "images/RNR_2.png"
+                    },
+                    {
+                        image: "images/RNR_4.png",
+                    },
+                    {
+                        image: "images/MoodBoard3.png",
+                        text: "Environment-wise, I looked for a direction which would not cognitively overload the players with:<br>- Smoother colours<br>- Minimal amount of objects that are not gameplay-driven<br>- Evoke a toy feeling.<br><br>I Am Bread, Human Fall Flat, Goat Simulator and Overcooked."
+                    },
+                    {
+                        images: [
+                            "images/RNR_3.png",
+                            "images/RNRPunch.png",
+                        ]
+                    },
+
+                    {
+                        image: "images/RNR_CarSide.png",
+                        text: "On a technical level, for this model, I also had to work on:<br>- Rigging<br>- UVs<br>- Texturing<br><br> Most of the work was done in Blender, but I used Substance Painter for the textures."
+                    },
+                    {
+                        image: "images/RNR_Backside.png",
+                    },
+                    {
+                        text: "For the vehicle, firstly, I:<br>- Constructed the mesh from basic shapes<br> to organize important details from the rest such as:<br>- Mechanic-driven elements (the shield).<br><br>Secondly, I:<br>- Analyzed stylized model exaggerations<br>- Applied this to the rat wheels (visually prioritized), which are animated as feedback when buttons are pressed <br><br>Finally, I reimagined all of the car's parts based on our game's theme:<br>- A cheese grater as a shield<br>- Cheese as a hood ornament<br>- Hamster wheels as pedals <br>- Other elements: batteries, circuitry and a cage as storage.",
+                        image: "images/MoodBoard.png"
+                    },
+                    {
+                        images: [
+                            "images/RNR_Differences.png",
+                            "images/RNR_Canons.png",
+                            "images/RNR_GantsDeBoxe.png",
+                        ]
+                    },
+                    {
+                        text: "- Modeled the entire background scene to emphasize the micro world/levels<br>- Adjusted workflow to fit these specific needs<br>- Did not stylize background models (no exaggerated proportions, curves, or cuts) because:<br>- These details wouldn't translate well in areas outside the player's field of view",
+                        image: "images/RNR_Room.png"
+                    },
+                    {
+                        images: [
+                            "images/RNR_BGModel1.png",
+                            "images/RNR_BGModel2.png",
+                            "images/RNR_BGModel3.png",
+                            "images/RNR_BGModel4.png",
+                            "images/RNR_BGModel5.png",
+                            "images/RNR_BGModel6.png",
+                            "images/RNR_BGModel7.png",
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
+            id: "StylizedModels",
+            name: "3D stylized models pack", 
+            thumbnail: "images/StylizedAssetPack_Full_V1.png",
+            content: {
+                sections: [
+                    {
+                        images: [
+                            "images/StylizedAssetPack_Boxes_3.png",
+                            "images/StylizedAssetPack_Boxes_1.png",
+                            "images/StylizedAssetPack_Boxes_2.png",
+                            "images/StylizedAssetPack_Arcade_1.png",
+                            "images/StylizedAssetPack_Arcade_2.png",
+                            "images/StylizedAssetPack_Corner_1.png",
+                            "images/StylizedAssetPack_Corner_2.png",
+                            "images/StylizedAssetPack_Full_V1.png"
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
+            id: "UnrealFactory",
+            name: "Unreal planetary factory environment", 
+            thumbnail: "images/NiveauUnreal2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/NiveauUnreal2.png",
+                        text: "This project revolved around the design and art of a level for a classic platformer.<br><br>Theme:<br>- Planetary base.<br><br> Under this project, I had to:<br>- Make use of as little as possible of 3D space for as much gameplay as possible<br>- Integrated 3D models<br>- Added light effects to render the scene more pleasingly."
+                    },
+                    {
+                        text: "When an area is encumbered, reading the level as a player may be difficult.<br><br> By design, I had to overcome this problem by:<br>- Driving the eyes towards light sources<br>- Make use of imaginary lines with objects in the scene to drive the player's path<br>- Use visual cues such as brighter objects to imply objects of interest<br>- Used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion.<br><br> Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame with:<br>- Complex pipe patterns for the roof<br>- Falling electric wires.<br><br>Fortunately, this allowed me to introduce light beams for the lighting.",
+                        image: "images/NiveauUnreal1.png",
+                    },
+                    {
+                        video: "videos/UnrealNiveauContent.mp4"
+                    }
+                ]
+            }
+        },
+
+{
+            id: "StylizedTextureWork",
+            name: "Stylized texture work", 
+            thumbnail: "images/StylizedTexture2.png",
+            content: {
+                sections: [
+                                        {
+                        image: "images/StylizedTexture1.png",
+                        text: "Made with a 3D model given by our teacher.<br><br>I used Substance Painter."
+                    },
+                    {
+                        image: "images/StylizedTexture3.png"
+                    },
+                                        {
+                        image: "images/StylizedTexture2.png"
+                    }
+                ]
+            }
+        },
+                        {
+            id: "Boat",
+            name: "3D boat", 
+            thumbnail: "images/Boat1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/Boat4.png",
+                        text: "As a personal project, I wanted to work on a bigger piece.<br><br>12 232 triangles<br><br> I used Blender.",
+                    },
+                    {
+                        images: [
+                            "images/Boat3.png",
+                            "images/Boat2.png",
+                        ]
+                    }
+                ]
+            }
+        },
+                {
+            id: "ScifiComputer",
+            name: "3D sci-fi computer", 
+            thumbnail: "images/ScifiComputer2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/ScifiComputer2.png",
+                        text: "As a personal project, I wanted to test my modeling skills by introducing more detailed shapes to a regular computer.<br><br> I used Blender.",
+                    },
+                    {
+                        images: [
+                            "images/ScifiComputer1.png",
+                            "images/ScifiComputer3.png",
+                        ]
+                    }
+                ]
+            }
+        },
+        
+
+{
+            id: "Spaceship",
+            name: "3D Spaceship blocking", 
+            thumbnail: "images/Vaisseau_thumb2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/Vaisseau_light.png",
+                        text: "For a 3D blocking exam, this is the result of a 2-step blocking attempt at creating a spaceship.<br><br> I used Blender.",
+                    },
+                    {
+                        video: "videos/VaisseauVideo.mp4",
+                    },
+                    {
+                        images:[
+                        "images/Vaisseau1.png",
+                        "images/Vaisseau2.png",
+                        "images/Vaisseau3.png"
+                        ]
+                    },
+                ]
+            }
+        },
+
+                            // Add more 3D art projects here
+                        ]
+                    },
+                    'gamedesign': {
+                        name: 'Game Design',
+                        projects: [
+                        
+
+        {
+            id: "rr",
+            name: "Rats'n'Rolls",
+            thumbnail: "images/RNR_1.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/RNR_1.png",
+                        text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua.<br><br> Both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook with:<br>- The narrative<br>- The theme<br>- The environment art<br>- The room and car models<br>- integrating the shaders<br>- Helping with the game design ideas"
+                    },
+                    {
+                        video: "videos/RNR_Trailer.mp4",
+                    },
+                    {
+                        text: "Our visual style revolved around:<br>- Cartoon shapes<br>- Low-poly meshes<br><br> The game had to reinforce the miniaturised world from a rat's perspective, which I did by:<br>- Using more realistic high-scaled textures for floors and walls.<br><br> To build on the themes, I used:<br>- A toon shader<br>- An outline shader<br><br> Evidently, to enact real scale, I modeled from scratch the entire laboratory background, which I kept grey:<br>- To increase the sens of depth and distance<br>- Not to distract the attention of the players away from the gameplay.",
+                        image: "images/RNR_2.png"
+                    },
+                    {
+                        image: "images/RNR_4.png",
+                    },
+                    {
+                        image: "images/MoodBoard3.png",
+                        text: "Environment-wise, I looked for a direction which would not cognitively overload the players with:<br>- Smoother colours<br>- Minimal amount of objects that are not gameplay-driven<br>- Evoke a toy feeling.<br><br>I Am Bread, Human Fall Flat, Goat Simulator and Overcooked."
+                    },
+                    {
+                        images: [
+                            "images/RNR_3.png",
+                            "images/RNRPunch.png",
+                        ]
+                    },
+
+                ]
+            }
+        },
+        {
+                                
+            id: "4X2",
+            name: "4X2", 
+            thumbnail: "images/4X2_thumb.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/4X2_thumb.png",
+                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Roles:<br>Artist<br>Programmer<br><br>Jobs:<br>- All the sprites<br>- The cover<br>- Environment art for the first 4 levels.<br>- Helped design and program the game's mechanics."
+                    },
+                    {
+                        video: "videos/4X2_Trailer.mp4",
+                    },
+                    {
+                        image: "images/4X2_Background.png",
+                    },
+                    {
+                        
+                        text: "Since we focused on music as the main theme, I explored the synthesizer and<br><br>- Iterated my sprites multiple times to better respect the effect of playing through an instrument's screen. <br>- Used elements such as musical notes<br>- Having a battery as a character<br>- Headphones as level endings<br>- A plug as an exit button",
+                        image: "images/ButtonLVL.png"
+                    },
+
+                    {
+                        images: [
+                            //"images/FullscreenBackgroundV2.png",
+                            "images/FullscreenBackgroundV3.png",
+                            //"images/FullscreenBackgroundV4.png",
+                            "images/FullscreenBackgroundV7.png"
+                        ],
+                        imageClass: "image-medium"
+                    },
+                    {
+                        images: [
+                            "images/4X2Persos1.png",
+                            "images/4X2Persos2.png",
+                            "images/4X2Persos3.png",
+                            "images/4X2Persos4.png",
+                            "images/4X2Full2.png",
+                            "images/4X2Full1.png",
+                        ]
+                    },
+                    {
+                        images: [
+                            "images/4X2Full5.png",
+                            "images/4X2Full6.png",
+                            "images/4X2Full7.png",
+                            "images/4X2Full8.png",
+                            "images/4X2Full4.png",
+                            "images/4X2Full3.png",
+                        ]
+                    },
+                    {
+                        images: [
+                            "images/Case_Capacites.png",
+                            "images/Icon_Jump.png",
+                            "images/Icon_Dash.png",
+                            "images/Icon_Gravite.png",
+                            "images/Icon_RotateRoom.png",
+                        ]
+                    },
+                    {
+                        image: "images/GMTK.png",
+                        text: '<a class="text-right linkedin-link" href="https://golo0m.itch.io/4x2" target="_blank" rel="noopener noreferrer">4X2 on itch</a> <br> N.197 on 9594 in creativity<br> N.451 on 9594 in art',
+                    },
+                ]
+            }
+        },
+
+        {
+            id: "UnityGenDeckbuilder",
+            name: "Unity Dungeon Deckbuilder", 
+            thumbnail: "images/DungeonShowcase.png",
+            content: {
+                sections: [
+                    {
+                        video: "videos/DungeonGenShowcase.mp4"
+                    },
+                    {
+                        video: "videos/CardSystemShowcase.mp4"
+                    },
+
+
+                    // PIXEL SECTION
+                    {
+                        image: "images/Cyber_UI2.png",
+                        text: "This work involves using a limited color palette and producing a result that portrays a Cyberpunk universe."
+                    },
+                    {
+                        images: [
+                            "images/Cyber_Card2.png",
+                            "images/Cyber_TurnsUI2.png",
+                            "images/Cyber_RoomsUI2.png"
+                        ]
+                    },
+                    {
+                        images:[
+                        "images/Cyber_ReDraw.png",
+                        "images/Cyber_Piger.png",
+                        "images/Cyber_Cursor.png",
+                        "images/Cyber_CursorAttack.png",
+                        "images/Cyber_LuckIcon.png"
+                        ]
+                    }
+                ]
+            }
+        },
+
+        
+{
+            id: "UnrealFactory",
+            name: "Unreal planetary factory environment", 
+            thumbnail: "images/NiveauUnreal2.png",
+            content: {
+                sections: [
+                    {
+                        image: "images/NiveauUnreal2.png",
+                        text: "This project revolved around the design and art of a level for a classic platformer.<br><br>Theme:<br>- Planetary base.<br><br> Under this project, I had to:<br>- Make use of as little as possible of 3D space for as much gameplay as possible<br>- Integrated 3D models<br>- Added light effects to render the scene more pleasingly."
+                    },
+                    {
+                        text: "When an area is encumbered, reading the level as a player may be difficult.<br><br> By design, I had to overcome this problem by:<br>- Driving the eyes towards light sources<br>- Make use of imaginary lines with objects in the scene to drive the player's path<br>- Use visual cues such as brighter objects to imply objects of interest<br>- Used repetition to create a language with similar paths with pipes and plaftorms to reduce confusion.<br><br> Models such as machinery, pipes and metal walls reinforced the setting, but the environment missed its claustrophobic feeling, which I overcame with:<br>- Complex pipe patterns for the roof<br>- Falling electric wires.<br><br>Fortunately, this allowed me to introduce light beams for the lighting.",
+                        image: "images/NiveauUnreal1.png",
+                    },
+                    {
+                        video: "videos/UnrealNiveauContent.mp4"
+                    }
+                ]
+            }
+        },
+
+                            // Add more game design projects here
+                        ]
+                    }
+                }
+            },
+            // Your other sections (about, menu) remain unchanged
+            about: {
+                title: "About Me",
+                items: [
+                    "My dear greetings, I am Guillaume! (ovo)",
+                    "I'm a human being with a burning passion for <span style='color: #ff6b35;'>creation</span> and all types of art including <span style='color: #ff6b35;'>drawing</span>, <span style='color: #ff6b35;'>writing</span>, <span style='color: #ff6b35;'>board game making</span>, <span style='color: #ff6b35;'>3D modeling</span>, <span style='color: #ff6b35;'>design</span> and simply thinking!",
+                    "But also for procedural generation, behaviorism, cognitive biases, psychology, and much more!",
+                    "I have been making video games as a hobby since high school, at which I won a video game creation contest. Later on, I got the opportunity to test my skills in a game jam for <span style='color: #ff6b35;'>GMTK 2025</span>, where my team and I were placed 197th in creativity on 9594 <span style='color: #ff6b35;'>(TOP 2%)</span> and 451st in artwork <span style='color: #ff6b35;'>(TOP 4.7%)!</span>",
+                    "<span style='color: #ff6b35;'>Tools I use:</span>\n- Blender\n- Unreal\n- Unity\n- Substance Painter\n- Substance Designer",
+                    "<span style='color: #ff6b35;'>Skills</span>\n- Art direction\n- Environment art\n- Game design\n- 3D modeling\n- Texture work\n- UVs",
+                    "Multimedia integration student at Bois-de-Boulogne, 3rd year",
+                    '<a class="text-right linkedin-link" href="https://www.linkedin.com/in/guillaume-bohemier-liboiron/" target="_blank" rel="noopener noreferrer">LinkedIn</a>',
+                    '<a href="mailto:guillaumebrocoli@gmail.com" class="text-right linkedin-link"">Email</a>'
+                ],
+                images: [
+                    'images/MyselfWithCuteRat1.jpg',
+                    'images/MyselfWithCuteRat2.jpg'
+                ]
+            },
+            menu: {
+                title: 'Showcase',
+                items: [
+                    "Coming soon",
+                    '<a href="Documents/Guillaume Bohemier Liboiron CV - ENGLISH.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
+                    '<a href="index2.html" class="linkedin-link">Version française du site internet</a>'
+                ]
+            }
+        };
+        
+        this.init();
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
         this.contentData = {
             works: {
                 title: "Art direction & design",
     items: [], // Remove text items
+
+    categories: {
+                '3dart': {
+                    name: '3D Art',
+
     projects: [
         {
             id: "veins",
@@ -45,10 +534,12 @@ class PortfolioManager {
                             "images/Veins_HeartXray.png",
                             "images/Veins_HeartTexture.png"
                         ]
-                    }*/
+                    }
                 ]
             }
-        },
+        },*/
+/*
+        
         {
             id: "rr",
             name: "Rats'n'Rolls",
@@ -310,7 +801,7 @@ class PortfolioManager {
                 ]
             }
         },*/
-                {
+                /*{
             id: "Spaceship",
             name: "3D Spaceship blocking", 
             thumbnail: "images/Vaisseau_thumb2.png",
@@ -348,7 +839,7 @@ class PortfolioManager {
                      }
                 ]
             }
-        }*/
+        }*//*
     ]
 },
             about: {
@@ -380,7 +871,7 @@ class PortfolioManager {
         };
         
         this.init();
-    }
+    }*/
 
     
 
@@ -422,6 +913,7 @@ class PortfolioManager {
     switchSection(section) {
         this.currentSection = section;
         this.currentContentIndex = 0;
+        this.currentCategory = null;
         this.updateContent();
         this.updateIndicators();
         this.updateActiveNavButton(section);
@@ -441,8 +933,48 @@ class PortfolioManager {
         this.updateIndicators();
     }
 
+    // Show category selection (Game Design / 3D Art)
+    showCategorySelection() {
+        const displayElement = document.getElementById('content-display');
+        const categories = this.contentData.works.categories;
+        
+        let contentHTML = `
+            <div class="category-selection">
+                ${Object.entries(categories).map(([key, category]) => `
+                    <button class="category-btn" onclick="portfolioManager.selectCategory('${key}')">
+                        <span class="category-name">${category.name}</span>
+                    </button>
+                `).join('')}
+            </div>
+        `;
+        
+        displayElement.innerHTML = contentHTML;
+    }
+
+    // Select a category and show its projects
+    selectCategory(categoryKey) {
+        this.currentCategory = categoryKey;
+        this.showProjectGrid();
+    }
+
     selectProject(projectId) {
-    const project = this.contentData.works.projects.find(p => p.id === projectId);
+        // Find project across all categories if currentCategory is not set
+        let project = null;
+        
+        if (this.currentCategory) {
+            const category = this.contentData.works.categories[this.currentCategory];
+            project = category.projects.find(p => p.id === projectId);
+        } else {
+            // Search all categories
+            for (const [key, category] of Object.entries(this.contentData.works.categories)) {
+                project = category.projects.find(p => p.id === projectId);
+                if (project) {
+                    this.currentCategory = key;
+                    break;
+                }
+            }
+        }
+    
     if (!project) return;
 
     const displayElement = document.getElementById('content-display');
@@ -567,22 +1099,38 @@ animateSubtitle() {
     });
 }
 showProjectGrid() {
-    const displayElement = document.getElementById('content-display');
-    const projects = this.contentData.works.projects;
-    
-    let contentHTML = `
-        <div class="projects-grid">
-            ${projects.map(project => `
-                <button class="project-btn" onclick="portfolioManager.selectProject('${project.id}')">
-                    <img src="${project.thumbnail}" class="project-thumbnail" alt="${project.name}">
-                    <span class="project-name">${project.name}</span>
-                </button>
-            `).join('')}
-        </div>
-    `;
-    
-    displayElement.innerHTML = contentHTML;
-}
+        const displayElement = document.getElementById('content-display');
+        const category = this.contentData.works.categories[this.currentCategory];
+        
+        if (!category) {
+            this.showCategorySelection();
+            return;
+        }
+
+        const projects = category.projects;
+        
+        let contentHTML = `
+            <div class="project-header-navigation">
+                <button class="back-btn" onclick="portfolioManager.backToCategories()">← Back to Categories</button>
+                <h3 class="category-title">${category.name}</h3>
+            </div>
+            <div class="projects-grid">
+                ${projects.map(project => `
+                    <button class="project-btn" onclick="portfolioManager.selectProject('${project.id}')">
+                        <img src="${project.thumbnail}" class="project-thumbnail" alt="${project.name}">
+                        <span class="project-name">${project.name}</span>
+                    </button>
+                `).join('')}
+            </div>
+        `;
+        
+        displayElement.innerHTML = contentHTML;
+    }
+
+    backToCategories() {
+        this.currentCategory = null;
+        this.showCategorySelection();
+    }
 
     updateContent() {
     const titleElement = document.getElementById('section-title');
@@ -592,12 +1140,11 @@ showProjectGrid() {
 
     titleElement.textContent = currentData.title;
 
-    // Special handling for works section
-    if (this.currentSection === 'works') {
-        this.showProjectGrid();
-        return;
-    }
-
+        // Special handling for works section - show categories first
+        if (this.currentSection === 'works') {
+            this.showCategorySelection();
+            return;
+        }
     // Show ALL items together with proper scrolling for other sections
     let contentHTML = `
         <div class="scrollable-content">
