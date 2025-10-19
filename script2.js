@@ -332,7 +332,7 @@ class PortfolioManager {
                     },
                 ]
             }
-        },
+        },/*
                 {
             id: "3DChar",
             name: "Personnage 3D et armure", 
@@ -348,7 +348,7 @@ class PortfolioManager {
                      }
                 ]
             }
-        }
+        }*/
     ]
 },
             about: {
