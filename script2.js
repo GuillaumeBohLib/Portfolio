@@ -296,7 +296,7 @@ this.contentData = {
         },
         {
             id: "4X2",
-            name: "4X2", 
+            name: "4X2 — GameJam", 
             thumbnail: "images/4X2_thumb.png",
             content: {
                 sections: [
@@ -455,7 +455,7 @@ this.contentData = {
             menu: {
                 title: 'Vitrine',
                 items: [
-                    "À venir",
+                    '<a href="Documents/Guillaume Bohemier Liboiron CV V4.pdf" target="_blank" class="linkedin-link">CV détaillé (PDF)</a>',
                     '<a href="Documents/Guillaume Bohemier Liboiron CV.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
                     '<a href="index.html" class="linkedin-link">English version of the website</a>'
                 ]
