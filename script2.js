@@ -370,6 +370,10 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        image: "images/DungeonShowcase.png",
+                        text: "Ce prototype a été fait dans Unity, C#.<br><br> J'ai créée un système de cartes en utilisant les objets scriptables, et j'ai utilisé les énumérateurs pour leurs effets.<br><br> Mon générateur de donjon utilise une liste de pièces (3 pour le test), et choisit aléatoirement parmi celle-ci; si quelconque pièce ou collision bloquent les prochaines générations, les pièces invalides sont retirées."
+                    },
+                    {
                         video: "videos/DungeonGenShowcase.mp4"
                     },
                     {

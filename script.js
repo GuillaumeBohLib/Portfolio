@@ -372,6 +372,10 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        image: "images/DungeonShowcase.png",
+                        text: "This prototype was realised entirely in Unity, C#.<br><br> I created a card system using scriptable objects and I used enums for their effects.<br><br> My dungeon generator uses a pool of rooms (currently 3), and randomly chooses from it; if any room or collision obstruct the next generations, invalid rooms are removed from the pool."
+                    },
+                    {
                         video: "videos/DungeonGenShowcase.mp4"
                     },
                     {
@@ -455,7 +459,7 @@ this.contentData = {
                 items: [
                     "Coming soon",
                     '<a href="Documents/Guillaume Bohemier Liboiron CV - ENGLISH.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
-                    '<a href="index2.html" class="linkedin-link">Version française du site internet</a>'
+                    '<a href="FR.html" class="linkedin-link">Version française du site internet</a>'
                 ]
             }
         };
