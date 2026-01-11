@@ -24,6 +24,9 @@ this.contentData = {
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally"
                     },
+                                        {
+                        video: "videos/Veins_Trailer_CompressedV2.mp4",
+                    },
                                         {//explications 
                         image: "images/VeinsMoodBoard.png", 
                         text: "Nous cherchions un style rétro-horreur dans le but de mettre l'emphase sur notre pilier thématique, qui est le « body horror » tout en ayant la capacité d'intégrer beaucoup d'éléments sans avoir une perte d'optimisation."
@@ -309,6 +312,9 @@ this.contentData = {
                     {//explications 
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally"
+                    },
+                                        {
+                        video: "videos/Veins_Trailer_CompressedV2.mp4",
                     },
                 
                     {//explications 

@@ -27,6 +27,9 @@ this.contentData = {
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
                     },
+                    {
+                        video: "videos/Veins_Trailer_CompressedV2.mp4",
+                    },
                                         {//explications 
                         image: "images/VeinsMoodBoard.png", 
                         text: "We were looking for a retro-horror style to emphasize our thematic pillar, which is « body horror », while having the ability to integrate many elements without a loss of optimization."
@@ -311,7 +314,9 @@ this.contentData = {
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
                     },
-                
+                                        {
+                        video: "videos/Veins_Trailer_CompressedV2.mp4",
+                    },
                     {//explications 
                         image: "images/VeinsExpli01.png", 
                         text: "In this project, I helped create the original ideas for our concept phase, in which I concretized the world, style and gameplay fundementals:<br><br>- Environments (thematically in organs)<br>- Player (6DoF, from this idea of being a parasite)<br>- Blood system (fighting mechanic)<br><br>I also contributed by making the entire level art, except for the waterfalls."
