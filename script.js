@@ -20,12 +20,24 @@ this.contentData = {
                             {
             id: "veins",
             name: "Veins",
-            thumbnail: "images/VeinsTextureRealistic1.png",
+            thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {//explications niveaux
+                        image: "images/VeinsExpli02.png", 
+                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
+                    },
+                                        {//explications 
+                        image: "images/VeinsMoodBoard.png", 
+                        text: "We were looking for a retro-horror style to emphasize our thematic pillar, which is « body horror », while having the ability to integrate many elements without a loss of optimization."
+                    },
+                                        {//explications 
+                        image: "images/VeinsTwoPager.png", 
+                        text: "Here is our Two-Pager made entirely by Éloi Jutras"
+                    },
                     {
                         image: "images/VeinsTextureRealistic1.png", 
-                        text: "Realistic texture for most organic surfaces in our game."
+                        text: "Realistic texture for most organic surfaces in our game.<br><br>- Made in Substance Designer."
                     },
                     {
                         images: [
@@ -45,16 +57,29 @@ this.contentData = {
                         ]
                     },
                     {
-                        image: "images/Veins_HeartBack.png", 
-                        text: "Low poly heart demonstrating the stylistic direction"
+                        image: "images/VeinsDestructStates.png", 
+                        text: "On a technical level, I worked on destruct states, then their ABP in Unreal.<br><br>This included:<br><br>- Rigging<br>- Animations<br>- Animation blueprints<br>- Modeling<br>- Texturing"
+                    },
+                    {
+                        image: "images/VeinsBeforeAfterMonsterBomb.png", 
+                        text: "Throughout this project, I had to modify multiple objects to better align with our artistic direction.<br><br>Above is an example of a monster, which was changed to one that looks closer to a fish, giving it a more organic and familiar shape."
+                    },
+                    {//explications niveaux
+                        image: "images/VeinsExpli01.png", 
+                        text: "In this project, I also contributed by making the entire level art, except for the waterfalls."
                     },
                     {
                         images: [
-                            "images/Veins_HeartFront.png",
-                            "images/Veins_HeartXray.png",
-                            "images/Veins_HeartTexture.png"
+                            "images/VeinsEnvi08.png",
+                            "images/VeinsEnvi07.png",
+                            "images/VeinsEnvi01.png",
+                            "images/VeinsEnvi02.png",
+                            "images/VeinsEnvi03.png",
+                            "images/VeinsEnvi04.png",
+                            "images/VeinsEnvi05.png",
+                            "images/VeinsEnvi06.png"
                         ]
-                    }
+                    },
                 ]
             }
         },
@@ -229,8 +254,23 @@ this.contentData = {
             }
         },
         
+        {
+            id: "Character",
+            name: "Stylized character", 
+            thumbnail: "images/StylizedChar3.png",
+            content: {
+                sections: [
+                    {
+                        images:[
+                        "images/StylizedChar3.png",
+                        "images/StylizedChar4.png"
+                        ]
+                    },
+                ]
+            }
+        },
 
-{
+        {
             id: "Spaceship",
             name: "3D Spaceship blocking", 
             thumbnail: "images/Vaisseau_thumb2.png",
@@ -254,14 +294,51 @@ this.contentData = {
             }
         },
 
-                            // Add more 3D art projects here
+                            
                         ]
                     },
-                    'gamedesign': {
+                    'gamedesign': { // Game design space
                         name: 'Game Design',
                         projects: [
                         
-
+{
+            id: "veins",
+            name: "Veines",
+            thumbnail: "images/VeinsExpli02.png",
+            content: {
+                sections: [
+                    {//explications 
+                        image: "images/VeinsExpli02.png", 
+                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
+                    },
+                
+                    {//explications 
+                        image: "images/VeinsExpli01.png", 
+                        text: "In this project, I helped create the original ideas for our concept phase, in which I concretized the world, style and gameplay fundementals:<br><br>- Environments (thematically in organs)<br>- Player (6DoF, from this idea of being a parasite)<br>- Blood system (fighting mechanic)<br><br>I also contributed by making the entire level art, except for the waterfalls."
+                    },
+                    {//explications 
+                        image: "images/VeinsMoodBoard.png", 
+                        text: "We were looking for a retro-horror style to emphasize our thematic pillar, which is « body horror », while having the ability to integrate many elements without a loss of optimization."
+                    },
+                    {//explications 
+                        image: "images/VeinsTwoPager.png", 
+                        text: "Here is our Two-Pager made entirely by Éloi Jutras"
+                    },
+                    {
+                        images: [
+                            "images/VeinsEnvi08.png",
+                            "images/VeinsEnvi07.png",
+                            "images/VeinsEnvi01.png",
+                            "images/VeinsEnvi02.png",
+                            "images/VeinsEnvi03.png",
+                            "images/VeinsEnvi04.png",
+                            "images/VeinsEnvi05.png",
+                            "images/VeinsEnvi06.png"
+                        ]
+                    }
+                ]
+            }
+        },
         {
             id: "rr",
             name: "Rats'n'Rolls",

@@ -17,12 +17,24 @@ this.contentData = {
                             {
             id: "veins",
             name: "Veines",
-            thumbnail: "images/VeinsTextureRealistic1.png",
+            thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {//explications niveaux
+                        image: "images/VeinsExpli02.png", 
+                        text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally"
+                    },
+                                        {//explications 
+                        image: "images/VeinsMoodBoard.png", 
+                        text: "Nous cherchions un style rétro-horreur dans le but de mettre l'emphase sur notre pilier thématique, qui est le « body horror » tout en ayant la capacité d'intégrer beaucoup d'éléments sans avoir une perte d'optimisation."
+                    },
+                                        {//explications 
+                        image: "images/VeinsTwoPager.png", 
+                        text: "Voici notre « Two-Pager » créé entièrement par Éloi Jutras"
+                    },
                     {
                         image: "images/VeinsTextureRealistic1.png", 
-                        text: "Texture réaliste pour la plupart des surfaces organiques dans notre jeu."
+                        text: "Texture réaliste pour la plupart des surfaces organiques dans notre jeu.<br><br>- Faite dans Substance Designer."
                     },
                     {
                         images: [
@@ -42,14 +54,27 @@ this.contentData = {
                         ]
                     },
                     {
-                        image: "images/Veins_HeartBack.png", 
-                        text: "Low poly heart demonstrating the stylistic direction"
+                        image: "images/VeinsDestructStates.png", 
+                        text: "Sur le plan technique, j'ai travaillé sur les états de destruction, puis leurs ABP dans Unreal.<br><br>Ce travaille contient:<br><br>- Rigging<br>- Animations<br>- Blueprints d'animations<br>- Modélisation<br>- Textures"
+                    },
+                    {
+                        image: "images/VeinsBeforeAfterMonsterBomb.png", 
+                        text: "Tout au long de ce projet, j'ai dû modifier plusieurs objets pour mieux correspondre à notre direction artistique.<br><br>Ci-dessus se trouve un exemple de monstre, qui a été transformé en un objet ressemblant davantage à un poisson, lui donnant une forme plus organique et familière."
+                    },
+                    {//explications niveaux
+                        image: "images/VeinsExpli01.png", 
+                        text: "Dans ce projet, j'ai également contribué en réalisant l'intégralité du level art, à l'exception des cascades."
                     },
                     {
                         images: [
-                            "images/Veins_HeartFront.png",
-                            "images/Veins_HeartXray.png",
-                            "images/Veins_HeartTexture.png"
+                            "images/VeinsEnvi08.png",
+                            "images/VeinsEnvi07.png",
+                            "images/VeinsEnvi01.png",
+                            "images/VeinsEnvi02.png",
+                            "images/VeinsEnvi03.png",
+                            "images/VeinsEnvi04.png",
+                            "images/VeinsEnvi05.png",
+                            "images/VeinsEnvi06.png"
                         ]
                     }
                 ]
@@ -225,9 +250,23 @@ this.contentData = {
                 ]
             }
         },
-        
+        {
+                    id: "Character",
+            name: "Stylized character", 
+            thumbnail: "images/StylizedChar3.png",
+            content: {
+                sections: [
+                    {
+                        images:[
+                        "images/StylizedChar3.png",
+                        "images/StylizedChar4.png"
+                        ]
+                    },
+                ]
+            }
+        },
 
-{
+        {
             id: "Spaceship",
             name: "« Blocking » d'un vaisseau spatial", 
             thumbnail: "images/Vaisseau_thumb2.png",
@@ -251,7 +290,7 @@ this.contentData = {
             }
         },
 
-                            // Add more 3D art projects here
+                            
                         ]
                     },
                     'gamedesign': {
@@ -261,6 +300,44 @@ this.contentData = {
 
                             // GAME DESIGN SECTION
 
+                            {
+            id: "veins",
+            name: "Veines",
+            thumbnail: "images/VeinsExpli02.png",
+            content: {
+                sections: [
+                    {//explications 
+                        image: "images/VeinsExpli02.png", 
+                        text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally"
+                    },
+                
+                    {//explications 
+                        image: "images/VeinsExpli01.png", 
+                        text: "Dans ce projet, j'ai contribué à la création des idées originales pour notre phase de conception, au cours de laquelle j'ai concrétisé l'univers, le style et les fondamentaux du gameplay :<br><br>- Environnements (thématiquement inspirés des organes)<br>- Joueur (6 DoF, issu de l'idée d'un parasite)<br>- Système sanguin (mécanique de combat)<br><br>J'ai également réalisé l'intégralité des graphismes des niveaux, à l'exception des cascades."
+                    },
+                    {//explications 
+                        image: "images/VeinsMoodBoard.png", 
+                        text: "Nous cherchions un style rétro-horreur dans le but de mettre l'emphase sur notre pilier thématique, qui est le « body horror » tout en ayant la capacité d'intégrer beaucoup d'éléments sans avoir une perte d'optimisation."
+                    },
+                    {//explications 
+                        image: "images/VeinsTwoPager.png", 
+                        text: "Voici notre « Two-Pager » créé entièrement par Éloi Jutras"
+                    },
+                    {
+                        images: [
+                            "images/VeinsEnvi08.png",
+                            "images/VeinsEnvi07.png",
+                            "images/VeinsEnvi01.png",
+                            "images/VeinsEnvi02.png",
+                            "images/VeinsEnvi03.png",
+                            "images/VeinsEnvi04.png",
+                            "images/VeinsEnvi05.png",
+                            "images/VeinsEnvi06.png"
+                        ]
+                    }
+                ]
+            }
+        },
         {
             id: "rr",
             name: "Rats et roulades",
@@ -428,7 +505,7 @@ this.contentData = {
             }
         },
 
-                            // Add more game design projects here
+                            
                         ]
                     }
                 }
