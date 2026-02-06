@@ -25,7 +25,8 @@ this.contentData = {
                 sections: [
                     {//explications niveaux
                         image: "images/VeinsExpli02.png", 
-                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
+                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
+                        text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veins on itch</a>'
                     },
                     {
                         video: "videos/Veins_Trailer_CompressedV2.mp4",
@@ -330,7 +331,8 @@ this.contentData = {
                 sections: [
                     {//explications 
                         image: "images/VeinsExpli02.png", 
-                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally"
+                        text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
+                        text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veins on itch</a>'
                     },
                                         {
                         video: "videos/Veins_Trailer_CompressedV2.mp4",
@@ -405,10 +407,14 @@ this.contentData = {
                 sections: [
                     {
                         image: "images/4X2_thumb.png",
-                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Roles:<br>Artist<br>Programmer<br><br>Jobs:<br>- All the sprites<br>- The cover<br>- Environment art for the first 4 levels.<br>- Helped design and program the game's mechanics."
+                        text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Roles:<br>Artist<br>Programmer<br><br>Jobs:<br>- All the sprites<br>- The cover<br>- Environment art for the first 4 levels.<br>- Helped design and program the game's mechanics.",
                     },
                     {
                         video: "videos/4X2_Trailer.mp4",
+                    },
+                    {
+                        image: "images/GMTK.png",
+                        text: '<a class="text-right linkedin-link" href="https://golo0m.itch.io/4x2" target="_blank" rel="noopener noreferrer">4X2 on itch</a> <br> N.197 on 9594 in creativity<br> N.451 on 9594 in art'
                     },
                     {
                         image: "images/4X2_Background.png",
@@ -456,11 +462,7 @@ this.contentData = {
                             "images/Icon_Gravite.png",
                             "images/Icon_RotateRoom.png",
                         ]
-                    },
-                    {
-                        image: "images/GMTK.png",
-                        text: '<a class="text-right linkedin-link" href="https://golo0m.itch.io/4x2" target="_blank" rel="noopener noreferrer">4X2 on itch</a> <br> N.197 on 9594 in creativity<br> N.451 on 9594 in art',
-                    },
+                    }
                 ]
             }
         },
