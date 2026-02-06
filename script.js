@@ -157,6 +157,24 @@ this.contentData = {
         },
 
         {
+            id: "Dragon",
+            name: "3D dragon sculpt", 
+            thumbnail: "images/Dragon_Icon.png",
+            content: {
+                sections: [
+                    {
+                        images: [
+                            "images/Dragon_01.png",
+                            "images/Dragon_02.png",
+                            "images/Dragon_03.png",
+                            "images/Dragon_04.png"
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
             id: "StylizedModels",
             name: "3D stylized models pack", 
             thumbnail: "images/StylizedAssetPack_Full_V1.png",
@@ -174,6 +192,22 @@ this.contentData = {
                             "images/StylizedAssetPack_Full_V1.png"
                         ]
                     }
+                ]
+            }
+        },
+
+        {
+            id: "Character",
+            name: "Stylized character", 
+            thumbnail: "images/StylizedChar3.png",
+            content: {
+                sections: [
+                    {
+                        images:[
+                        "images/StylizedChar3.png",
+                        "images/StylizedChar4.png"
+                        ]
+                    },
                 ]
             }
         },
@@ -253,22 +287,6 @@ this.contentData = {
                             "images/ScifiComputer3.png",
                         ]
                     }
-                ]
-            }
-        },
-        
-        {
-            id: "Character",
-            name: "Stylized character", 
-            thumbnail: "images/StylizedChar3.png",
-            content: {
-                sections: [
-                    {
-                        images:[
-                        "images/StylizedChar3.png",
-                        "images/StylizedChar4.png"
-                        ]
-                    },
                 ]
             }
         },
