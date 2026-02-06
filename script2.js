@@ -558,7 +558,6 @@ this.contentData = {
                 title: 'Vitrine',
                 items: [
                     '<a href="Documents/Guillaume Bohemier Liboiron CV V4.pdf" target="_blank" class="linkedin-link">CV détaillé (PDF)</a>',
-                    '<a href="Documents/Guillaume Bohemier Liboiron CV.pdf" target="_blank" class="linkedin-link">CV (PDF)</a>',
                     '<a href="index.html" class="linkedin-link">English version of the website</a>'
                 ]
             }
