@@ -26,6 +26,8 @@ this.contentData = {
                     {//explications niveaux
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
+                    },
+                    {//explications niveaux
                         text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veins on itch</a>'
                     },
                     {
@@ -325,16 +327,18 @@ this.contentData = {
                         
 {
             id: "veins",
-            name: "Veines",
+            name: "Veins",
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
                     {//explications 
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
+                    },
+                    {//explications 
                         text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veins on itch</a>'
                     },
-                                        {
+                    {
                         video: "videos/Veins_Trailer_CompressedV2.mp4",
                     },
                     {//explications 

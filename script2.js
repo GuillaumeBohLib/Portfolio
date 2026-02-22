@@ -23,6 +23,8 @@ this.contentData = {
                     {//explications niveaux
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally",
+                    },
+                    {
                         text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veines sur itch</a>'
                     },
                                         {
@@ -332,6 +334,8 @@ this.contentData = {
                     {//explications 
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally",
+                    },
+                    {//explications 
                         text: '<a class="text-right linkedin-link" href="https://pompano74.itch.io/veines" target="_blank" rel="noopener noreferrer">Veines sur itch</a>'
                     },
                                         {
