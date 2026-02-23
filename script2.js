@@ -20,6 +20,9 @@ this.contentData = {
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, session d'automne (projet agile) — Unreal/Blender/Substance Designer"
+                    },
                     {//explications niveaux
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally",
@@ -64,6 +67,9 @@ this.contentData = {
                         text: "Sur le plan technique, j'ai travaillé sur les états de destruction, puis leurs ABP dans Unreal.<br><br>Ce travaille contient:<br><br>- Rigging<br>- Animations<br>- Blueprints d'animations<br>- Modélisation<br>- Textures"
                     },
                     {
+                        video: "videos/VeinsAnimationsEnnemis.mp4",
+                    },
+                    {
                         image: "images/VeinsBeforeAfterMonsterBomb.png", 
                         text: "Tout au long de ce projet, j'ai dû modifier plusieurs objets pour mieux correspondre à notre direction artistique.<br><br>Ci-dessus se trouve un exemple de monstre, qui a été transformé en un objet ressemblant davantage à un poisson, lui donnant une forme plus organique et familière."
                     },
@@ -94,6 +100,9 @@ this.contentData = {
             thumbnail: "images/RNR_1.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, session d'hiver (jeu vidéo II) — Unreal/Blender/Substance Painter"
+                    },
                     {
                         image: "images/RNR_1.png",
                         text: "Rats et roulades est un jeu coopératif chaotique à 2 joueurs (couch co-op) de course d'obstacles, réalisé sous Unreal avec mes coéquipiers Éloi Jutras et William Bourdua.<br><br> Les deux joueurs contrôlent chacun un côté de la voiture : les roues de gauche et les roues de droite, de manière similaire au déplacement d'un char d'assaut.<br><br> Dans ce projet, j'ai participé à :<br>- La narration<br>- Le thème<br>- L'art de l'environnement<br>- Les modèles de la salle et de la voiture<br>- L'intégration des shaders<br>- Les idées de game design"
@@ -158,10 +167,13 @@ this.contentData = {
 
         {
             id: "Dragon",
-            name: "3D dragon sculpt", 
+            name: "3D dragon sculpture", 
             thumbnail: "images/Dragon_Icon.png",
             content: {
                 sections: [
+                    {
+                        text: "2026, session d'hiver (simulation de stage) — Blender"
+                    },
                     {
                         images: [
                             "images/Dragon_01.png",
@@ -181,15 +193,18 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, été — Blender"
+                    },
+                    {
                         images: [
+                            "images/StylizedAssetPack_Full_V1.png",
                             "images/StylizedAssetPack_Boxes_3.png",
                             "images/StylizedAssetPack_Boxes_1.png",
                             "images/StylizedAssetPack_Boxes_2.png",
                             "images/StylizedAssetPack_Arcade_1.png",
                             "images/StylizedAssetPack_Arcade_2.png",
                             "images/StylizedAssetPack_Corner_1.png",
-                            "images/StylizedAssetPack_Corner_2.png",
-                            "images/StylizedAssetPack_Full_V1.png"
+                            "images/StylizedAssetPack_Corner_2.png"
                         ]
                     }
                 ]
@@ -198,10 +213,13 @@ this.contentData = {
 
         {
                     id: "Character",
-            name: "Stylized character", 
+            name: "Personnage stylisé", 
             thumbnail: "images/StylizedChar3.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, été — Blender"
+                    },
                     {
                         images:[
                         "images/StylizedChar3.png",
@@ -218,6 +236,9 @@ this.contentData = {
             thumbnail: "images/NiveauUnreal2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, session d'automne — Unreal"
+                    },
                     {
                         image: "images/NiveauUnreal2.png",
                         text: "Ce projet gravitait autour de la conception et de l'art d'un niveau pour un jeu de plateforme classique.<br><br>Thème:<br>- Base planétaire<br><br> Dans le cadre de ce projet, je devais:<br>- Utiliser le moins d'espace 3D possible pour maximiser le « gameplay »<br>- Intégrer des modèles 3D<br>- Ajouter des effets de lumière pour un rendu plus agréable de la scène."
@@ -239,6 +260,9 @@ this.contentData = {
             thumbnail: "images/StylizedTexture2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, session d'hiver — Substance Painter"
+                    },
                                         {
                         image: "images/StylizedTexture1.png",
                         text: "À partir d'un modèle 3D octroyé par notre professeur.<br><br>J'ai utilisé Substance Painter."
@@ -259,6 +283,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, été — Blender"
+                    },
+                    {
                         image: "images/Boat4.png",
                         text: "Dans le cadre d'un projet personnel, je souhaitais travailler sur une plus grande pièce.<br><br>12 232 triangles<br><br> J'ai utilisé Blender.",
                     },
@@ -278,6 +305,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, été — Blender"
+                    },
+                    {
                         image: "images/ScifiComputer2.png",
                         text: "Dans le cadre d'un projet personnel, je souhaitais tester mes compétences en modélisation en créant des formes plus détaillées sur un ordinateur classique.<br><br> J'ai utilisé Blender.",
                     },
@@ -291,12 +321,15 @@ this.contentData = {
             }
         },
 
-        {
+        /*{
             id: "Spaceship",
             name: "« Blocking » d'un vaisseau spatial", 
             thumbnail: "images/Vaisseau_thumb2.png",
             content: {
                 sections: [
+                    {
+                        text: "2023, session d'hiver — Blender"
+                    },
                     {
                         image: "images/Vaisseau_light.png",
                         text: "Pour un examen de « blocking » 3D, voici le résultat d'un test de blocage en 2 étapes pour créer un vaisseau spatial.<br><br> J'ai utilisé Blender.",
@@ -313,7 +346,7 @@ this.contentData = {
                     },
                 ]
             }
-        },
+        },*/
 
                             
                         ]
@@ -331,6 +364,9 @@ this.contentData = {
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, session d'automne (projet agile) — Unreal/Blender/Substance Designer"
+                    },
                     {//explications 
                         image: "images/VeinsExpli02.png", 
                         text: "Veines est un jeu FPS en zéro gravité où vous contrôlez un parasite qui doit se nourrir de ses proies pour rester en vie et envahir le corps d'un humain.<br><br>Je remercie mes coéquipiers qui ont rendu ce projet possible :<br>- Antoine Janelle (conception des niveaux et programmation système)<br>- Éloi Jutras (pathfinding 3D modulaire des ennemis et programmation système)<br>- William Bourdua (programmation du gameplay, conception des niveaux et effets visuels)<br>- Youssef Attia (programmation système et effets visuels)<br><br>Je remercie également notre équipe de conception sonore: Mika et Dally",
@@ -376,6 +412,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, session d'hiver (jeu vidéo II) — Unreal/Blender/Substance Painter"
+                    },
+                    {
                         image: "images/RNR_1.png",
                         text: "Rats et roulades est un jeu coopératif chaotique à 2 joueurs (couch co-op) de course d'obstacles, réalisé sous Unreal avec mes coéquipiers Éloi Jutras et William Bourdua.<br><br> Les deux joueurs contrôlent chacun un côté de la voiture : les roues de gauche et les roues de droite, de manière similaire au déplacement d'un char d'assaut.<br><br> Dans ce projet, j'ai participé à :<br>- La narration<br>- Le thème<br>- L'art de l'environnement<br>- Les modèles de la salle et de la voiture<br>- L'intégration des shaders<br>- Les idées de game design"
                     },
@@ -408,6 +447,9 @@ this.contentData = {
             thumbnail: "images/4X2_thumb.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, été — Godot/Aseprite"
+                    },
                     {
                         image: "images/4X2_thumb.png",
                         text: "4X2 est un jeu Godot pour le GMTK 2025 réalisé en 5 jours avec mes coéquipiers Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Rôle:<br>Artiste<br><br>Jobs:<br>- Tous les sprites<br>- La couverture<br>- L'art des l'environnements pour les 4 premiers niveaux.<br><br>De plus, j'ai aidé à concevoir et programmer les mécaniques du jeu."
@@ -478,6 +520,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, été — Unity"
+                    },
+                    {
                         image: "images/DungeonShowcase.png",
                         text: "Ce prototype a été fait dans Unity, C#.<br><br> J'ai créée un système de cartes en utilisant les objets scriptables, et j'ai utilisé les énumérateurs pour leurs effets.<br><br> Mon générateur de donjon utilise une liste de pièces (3 pour le test), et choisit aléatoirement parmi celle-ci; si quelconque pièce ou collision bloquent les prochaines générations, les pièces invalides sont retirées."
                     },
@@ -521,6 +566,9 @@ this.contentData = {
             thumbnail: "images/NiveauUnreal2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, session d'automne — Unreal"
+                    },
                     {
                         image: "images/NiveauUnreal2.png",
                         text: "Ce projet gravitait autour de la conception et de l'art d'un niveau pour un jeu de plateforme classique.<br><br>Thème:<br>- Base planétaire<br><br> Dans le cadre de ce projet, je devais:<br>- Utiliser le moins d'espace 3D possible pour maximiser le « gameplay »<br>- Intégrer des modèles 3D<br>- Ajouter des effets de lumière pour un rendu plus agréable de la scène."
@@ -1189,7 +1237,7 @@ showProjectGrid() {
         
         let contentHTML = `
             <div class="project-header-navigation">
-                <button class="back-btn" onclick="portfolioManager.backToCategories()">← Back to Categories</button>
+                <button class="back-btn" onclick="portfolioManager.backToCategories()">← Retour aux catégories</button>
                 <h3 class="category-title">${category.name}</h3>
             </div>
             <div class="projects-grid">

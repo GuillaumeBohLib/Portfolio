@@ -23,6 +23,9 @@ this.contentData = {
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, Autumn (agile project) — Unreal/Blender/Substance Designer"
+                    },
                     {//explications niveaux
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
@@ -67,6 +70,9 @@ this.contentData = {
                         text: "On a technical level, I worked on destruct states, then their ABP in Unreal.<br><br>This included:<br><br>- Rigging<br>- Animations<br>- Animation blueprints<br>- Modeling<br>- Texturing"
                     },
                     {
+                        video: "videos/VeinsAnimationsEnnemis.mp4",
+                    },
+                    {
                         image: "images/VeinsBeforeAfterMonsterBomb.png", 
                         text: "Throughout this project, I had to modify multiple objects to better align with our artistic direction.<br><br>Above is an example of a monster, which was changed to one that looks closer to a fish, giving it a more organic and familiar shape."
                     },
@@ -97,6 +103,9 @@ this.contentData = {
             thumbnail: "images/RNR_1.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, Winter (video game II) — Unreal/Blender/Substance Painter"
+                    },
                     {
                         image: "images/RNR_1.png",
                         text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua.<br><br> Both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook with:<br>- The narrative<br>- The theme<br>- The environment art<br>- The room and car models<br>- integrating the shaders<br>- Helping with the game design ideas"
@@ -166,6 +175,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2026, Winter (internship simulation) — Blender"
+                    },
+                    {
                         images: [
                             "images/Dragon_01.png",
                             "images/Dragon_02.png",
@@ -184,15 +196,18 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, Summer — Blender"
+                    },
+                    {
                         images: [
+                            "images/StylizedAssetPack_Full_V1.png",
                             "images/StylizedAssetPack_Boxes_3.png",
                             "images/StylizedAssetPack_Boxes_1.png",
                             "images/StylizedAssetPack_Boxes_2.png",
                             "images/StylizedAssetPack_Arcade_1.png",
                             "images/StylizedAssetPack_Arcade_2.png",
                             "images/StylizedAssetPack_Corner_1.png",
-                            "images/StylizedAssetPack_Corner_2.png",
-                            "images/StylizedAssetPack_Full_V1.png"
+                            "images/StylizedAssetPack_Corner_2.png"
                         ]
                     }
                 ]
@@ -205,6 +220,9 @@ this.contentData = {
             thumbnail: "images/StylizedChar3.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, Summer — Blender"
+                    },
                     {
                         images:[
                         "images/StylizedChar3.png",
@@ -221,6 +239,9 @@ this.contentData = {
             thumbnail: "images/NiveauUnreal2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, Autumn — Unreal"
+                    },
                     {
                         image: "images/NiveauUnreal2.png",
                         text: "This project revolved around the design and art of a level for a classic platformer.<br><br>Theme:<br>- Planetary base.<br><br> Under this project, I had to:<br>- Make use of as little as possible of 3D space for as much gameplay as possible<br>- Integrated 3D models<br>- Added light effects to render the scene more pleasingly."
@@ -242,6 +263,9 @@ this.contentData = {
             thumbnail: "images/StylizedTexture2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, Winter — Substance Painter"
+                    },
                                         {
                         image: "images/StylizedTexture1.png",
                         text: "Made with a 3D model given by our teacher.<br><br>I used Substance Painter."
@@ -262,6 +286,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, Summer — Blender"
+                    },
+                    {
                         image: "images/Boat4.png",
                         text: "As a personal project, I wanted to work on a bigger piece.<br><br>12 232 triangles<br><br> I used Blender.",
                     },
@@ -281,6 +308,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, Summer — Blender"
+                    },
+                    {
                         image: "images/ScifiComputer2.png",
                         text: "As a personal project, I wanted to test my modeling skills by introducing more detailed shapes to a regular computer.<br><br> I used Blender.",
                     },
@@ -294,12 +324,15 @@ this.contentData = {
             }
         },
 
-        {
+        /*{
             id: "Spaceship",
             name: "3D Spaceship blocking", 
             thumbnail: "images/Vaisseau_thumb2.png",
             content: {
                 sections: [
+                    {
+                        text: "2023, Winter — Blender"
+                    },
                     {
                         image: "images/Vaisseau_light.png",
                         text: "For a 3D blocking exam, this is the result of a 2-step blocking attempt at creating a spaceship.<br><br> I used Blender.",
@@ -316,7 +349,7 @@ this.contentData = {
                     },
                 ]
             }
-        },
+        },*/
 
                             
                         ]
@@ -331,6 +364,9 @@ this.contentData = {
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, Autumn (agile project) — Unreal/Blender/Substance Designer"
+                    },
                     {//explications 
                         image: "images/VeinsExpli02.png", 
                         text: "Veins is a zero-gravity FPS game where you control a parasite that must feed on its prey to stay alive and invade a human body.<br><br>I thank my teammates for making this project possible:<br>- Antoine Janelle (level design & systems programming)<br>- Éloi Jutras (modular enemy 3D pathfinding and systems programming)<br>- William Bourdua (gameplay programming & level design, VFX)<br>- Youssef Attia (Systems programming & VFX)<br><br>I also thank our sound design team: Mika & Dally",
@@ -375,6 +411,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, Winter (video game II) — Unreal/Blender/Substance Painter"
+                    },
+                    {
                         image: "images/RNR_1.png",
                         text: "Rats'n'Rolls is a 2-player chaotic couch co-op obstacle course game made in Unreal with my teammates Éloi Jutras and William Bourdua.<br><br> Both players control 1 side of the car: left wheels and right wheels, similarly to the movements of a tank.<br><br> In this project, I partook with:<br>- The narrative<br>- The theme<br>- The environment art<br>- The room and car models<br>- integrating the shaders<br>- Helping with the game design ideas"
                     },
@@ -409,6 +448,9 @@ this.contentData = {
             thumbnail: "images/4X2_thumb.png",
             content: {
                 sections: [
+                    {
+                        text: "2025, Summer — Godot/Aseprite"
+                    },
                     {
                         image: "images/4X2_thumb.png",
                         text: "4X2 is a Godot game for GMTK 2025 made in 5 days with my teammates Antoine Janelle, Éloi Jutras et Youssef Attia.<br><br>Roles:<br>Artist<br>Programmer<br><br>Jobs:<br>- All the sprites<br>- The cover<br>- Environment art for the first 4 levels.<br>- Helped design and program the game's mechanics.",
@@ -478,6 +520,9 @@ this.contentData = {
             content: {
                 sections: [
                     {
+                        text: "2025, Summer — Unity"
+                    },
+                    {
                         image: "images/DungeonShowcase.png",
                         text: "This prototype was realised entirely in Unity, C#.<br><br> I created a card system using scriptable objects and I used enums for their effects.<br><br> My dungeon generator uses a pool of rooms (currently 3), and randomly chooses from it; if any room or collision obstruct the next generations, invalid rooms are removed from the pool."
                     },
@@ -521,6 +566,9 @@ this.contentData = {
             thumbnail: "images/NiveauUnreal2.png",
             content: {
                 sections: [
+                    {
+                        text: "2024, Autumn — Unreal"
+                    },
                     {
                         image: "images/NiveauUnreal2.png",
                         text: "This project revolved around the design and art of a level for a classic platformer.<br><br>Theme:<br>- Planetary base.<br><br> Under this project, I had to:<br>- Make use of as little as possible of 3D space for as much gameplay as possible<br>- Integrated 3D models<br>- Added light effects to render the scene more pleasingly."
