@@ -175,6 +175,9 @@ this.contentData = {
                         text: "2026, session d'hiver (simulation de stage) — Blender"
                     },
                     {
+                        text: "Le dragon suivant est le modèle principal que l'on retrouve dans le niveau 3D généraliste de notre jeu sérieux.<br><br>Ce projet a été réalisé pour perfectionner mes compétences en modélisation de créatures, de formes organiques, de pinceaux personnalisés et de textures.",
+                    },
+                    {
                         images: [
                             "images/Dragon_01.png",
                             "images/Dragon_02.png",
@@ -194,6 +197,9 @@ this.contentData = {
                 sections: [
                     {
                         text: "2025, été — Blender"
+                    },
+                    {
+                        text: "Ce pack d'« assets » a été créé pour habiller un niveau d'un jeu dans le cadre d'un projet personnel se déroulant dans un vaisseau spatial semi-futuriste. La pièce en question est l'espace de diversissements.",
                     },
                     {
                         images: [
@@ -219,6 +225,9 @@ this.contentData = {
                 sections: [
                     {
                         text: "2025, été — Blender"
+                    },
+                    {
+                        text: "Ce personnage a été conçu pour avoir un style stylisé, inspiré des genres steampunk / savenger. Ce travail a été réalisé afin de me familiariser avec les proportions corporelles stylisées.",
                     },
                     {
                         images:[
@@ -263,9 +272,11 @@ this.contentData = {
                     {
                         text: "2024, session d'hiver — Substance Painter"
                     },
-                                        {
+                    {
+                        text: "Nous devions réaliser le « texturing » complet d'un modèle fourni par notre professeur. Personnellement, j'ai abordé ce projet en cherchant à sortir de la 3D grâce à des traits à l'encre et en imitant les jeux d'ombre et de lumière des bandes dessinées et des styles « toon »."
+                    },
+                    {
                         image: "images/StylizedTexture1.png",
-                        text: "À partir d'un modèle 3D octroyé par notre professeur.<br><br>J'ai utilisé Substance Painter."
                     },
                     {
                         image: "images/StylizedTexture3.png"
@@ -309,7 +320,7 @@ this.contentData = {
                     },
                     {
                         image: "images/ScifiComputer2.png",
-                        text: "Dans le cadre d'un projet personnel, je souhaitais tester mes compétences en modélisation en créant des formes plus détaillées sur un ordinateur classique.<br><br> J'ai utilisé Blender.",
+                        text: "J'ai utilisé Blender.",
                     },
                     {
                         images: [

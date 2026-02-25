@@ -178,6 +178,9 @@ this.contentData = {
                         text: "2026, Winter (internship simulation) — Blender"
                     },
                     {
+                        text: "The following dragon is the core model we find in our serious game's 3D generalist's level.<br><br>This project was made to elevate my modeling skills for creatures, organic forms, custom brushes and texture work.",
+                    },
+                    {
                         images: [
                             "images/Dragon_01.png",
                             "images/Dragon_02.png",
@@ -197,6 +200,9 @@ this.contentData = {
                 sections: [
                     {
                         text: "2025, Summer — Blender"
+                    },
+                    {
+                        text: "This asset pack was created in order to fill a game level for a personal project situated in a semi-futuristic spaceship. The room in question is the entertainment space.",
                     },
                     {
                         images: [
@@ -222,6 +228,9 @@ this.contentData = {
                 sections: [
                     {
                         text: "2025, Summer — Blender"
+                    },
+                    {
+                        text: "This character was modeled to have a stylized look and be represented by the steampunk / scavenger genres. This work was created in order to familiarize myself with stylized body proportions.",
                     },
                     {
                         images:[
@@ -266,9 +275,11 @@ this.contentData = {
                     {
                         text: "2024, Winter — Substance Painter"
                     },
-                                        {
-                        image: "images/StylizedTexture1.png",
-                        text: "Made with a 3D model given by our teacher.<br><br>I used Substance Painter."
+                    {
+                        text: "We were tasked to realize the complete texturing of a model given by our teacher. I personally approached the project with the idea of breaking out of the 3D by using ink lines and by imitating comic books / toon lights and shadows."
+                    },
+                    {
+                        image: "images/StylizedTexture1.png"
                     },
                     {
                         image: "images/StylizedTexture3.png"
@@ -312,7 +323,7 @@ this.contentData = {
                     },
                     {
                         image: "images/ScifiComputer2.png",
-                        text: "As a personal project, I wanted to test my modeling skills by introducing more detailed shapes to a regular computer.<br><br> I used Blender.",
+                        text: "I used Blender.",
                     },
                     {
                         images: [
