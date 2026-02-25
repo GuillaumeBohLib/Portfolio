@@ -16,7 +16,7 @@ this.contentData = {
                         projects: [
                             {
             id: "veins",
-            name: "Veines",
+            name: "Veines - jeu",
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
@@ -96,7 +96,7 @@ this.contentData = {
 
 {
             id: "rr",
-            name: "Rats et roulades",
+            name: "Rats et roulades - jeu",
             thumbnail: "images/RNR_1.png",
             content: {
                 sections: [
@@ -229,11 +229,14 @@ this.contentData = {
                     {
                         text: "Ce personnage a été conçu pour avoir un style stylisé, inspiré des genres steampunk / savenger. Ce travail a été réalisé afin de me familiariser avec les proportions corporelles stylisées.",
                     },
-                    {
+{
                         images:[
-                        "images/StylizedChar3.png",
-                        "images/StylizedChar4.png"
-                        ]
+                        "images/StylizedCharSheet.png"
+                        ],
+                    },
+                    {
+                        text: "Le modèle de base a été réalisé à la main, mais j'ai utilisé quelques images de référence pour lui donner les proportions correctes.",
+                        image: "images/StylizedCharBMSheet.png"
                     },
                 ]
             }
@@ -304,6 +307,31 @@ this.contentData = {
                         images: [
                             "images/Boat3.png",
                             "images/Boat2.png",
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            id: "Coupure",
+            name: "Coupure - Scène 3D interactive", 
+            thumbnail: "images/Coupure2.jpg",
+            content: {
+                sections: [
+                    {
+                        text: "2025, session d'hiver — Blender"
+                    },
+                    {
+                        image: "images/Coupure3.jpg"
+                    },
+
+                    {
+                        text: "Coupure est une installation interactive réalisée avec Charlotte Des Alliers, Jason Truong et Elsie Zeidan dans laquelle nous voulions évoquer les sentiments que procures le contraste, la nostalgie et le temps révolu. Afin de représenter la coupure, une lampe à la disposition de l'utilisateur peut être distendue, et lorsque la lumière n'est plus captée, la pièce laisse place à des vidéos nostalgiques qui laissent place à l'interprétation.<br><br> Je me suis occupé de la création d'une pièce qui allait être présentée sur 3 écrans à partir de modèles gratuits. <br><br> Ma pièce devait représenter le calme, la douceur et une solitude apaisante. Pour ce faire, j'ai:<br>- Accumulé des objets anciens pour simuler le temps d'avant<br>- Présenté des « post-it » en forme de sourire pour y ajouter un sentiment que cette pièce est habitée<br>- Ajouté des éléments comme un calendrier, un Tamagotchi, une télé et une bibliothèque pour ajouter à l'« environmental storytelling» <br><br> Puisque la pièce 3D était une extension du monde réel, j'ai dû utiliser des objets qui représentaient le matériel qu'on pourrait retrouver sur la table, puis j'ai placé les caméras dans la scène à la hauteur d'une personne assise pour améliorer l'immersion.",
+                    },
+                    {
+                        images: [
+                            "images/Coupure2.jpg",
+                            "images/Coupure1.jpg"
                         ]
                     }
                 ]

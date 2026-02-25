@@ -19,7 +19,7 @@ this.contentData = {
                         projects: [
                             {
             id: "veins",
-            name: "Veins",
+            name: "Veins - game",
             thumbnail: "images/VeinsExpli02.png",
             content: {
                 sections: [
@@ -99,7 +99,7 @@ this.contentData = {
 
 {
             id: "rr",
-            name: "Rats'n'Rolls",
+            name: "Rats'n'Rolls - game",
             thumbnail: "images/RNR_1.png",
             content: {
                 sections: [
@@ -234,10 +234,13 @@ this.contentData = {
                     },
                     {
                         images:[
-                        "images/StylizedChar3.png",
-                        "images/StylizedChar4.png"
-                        ]
+                        "images/StylizedCharSheet.png"
+                        ],
                     },
+                    {
+                        text: "The base mesh was hand crafted, but I used a few image references to install its correct proportions.",
+                        image: "images/StylizedCharBMSheet.png"
+                    },         
                 ]
             }
         },
@@ -307,6 +310,32 @@ this.contentData = {
                         images: [
                             "images/Boat3.png",
                             "images/Boat2.png",
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
+            id: "Coupure",
+            name: "Coupure - Interactive 3D scene", 
+            thumbnail: "images/Coupure2.jpg",
+            content: {
+                sections: [
+                    {
+                        text: "2025, Winter — Blender"
+                    },
+                    {
+                        image: "images/Coupure3.jpg"
+                    },
+
+                    {
+                        text: "Coupure is an interactive installation created with Charlotte Des Alliers, Jason Truong, and Elsie Zeidan in which we wanted to evoke the feelings of contrast, nostalgia, and bygone times. To represent the break, a lamp available to the user can be stretched, and when the light is no longer captured, the room gives its place to nostalgic videos that are open to interpretation.<br><br> I was responsible for creating a room that would be presented on three screens using free 3D assets.<br><br> My scene was intended to represent calm, gentleness, and a soothing solitude. To do this, I:<br>- Accumulated old objects to simulate the past<br>- Placed sticky notes to form a smiley-face to add a feeling that this room is inhabited<br>- Added elements like a calendar, a Tamagotchi, a TV and a bookcase to add to the environmental storytelling <br><br> Since the 3D room was an extension of the real world, I had to use objects that represented the equipment that one might find on the table, then I placed the cameras in the scene at the height of a seated person to improve immersion.",
+                    },
+                    {
+                        images: [
+                            "images/Coupure2.jpg",
+                            "images/Coupure1.jpg"
                         ]
                     }
                 ]
