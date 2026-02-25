@@ -355,10 +355,10 @@ this.contentData = {
                         ]
                     },
                     'gamedesign': { // Game design space
-                        name: 'Game Design',
+                        name: 'Other Projects',
                         projects: [
                         
-{
+/*{
             id: "veins",
             name: "Veins",
             thumbnail: "images/VeinsExpli02.png",
@@ -440,7 +440,7 @@ this.contentData = {
 
                 ]
             }
-        },
+        },*/
         {
                                 
             id: "4X2",
@@ -559,7 +559,7 @@ this.contentData = {
             }
         },
 
-        
+    /*    
 {
             id: "UnrealFactory",
             name: "Unreal planetary factory environment", 
@@ -582,7 +582,7 @@ this.contentData = {
                     }
                 ]
             }
-        },
+        },*/
 
                             // Add more game design projects here
                         ]

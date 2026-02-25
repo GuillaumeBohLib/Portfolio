@@ -352,13 +352,13 @@ this.contentData = {
                         ]
                     },
                     'gamedesign': {
-                        name: 'Conception de jeux',
+                        name: 'Autres Projets',
                         projects: [
                         
 
                             // GAME DESIGN SECTION
 
-                            {
+                            /*{
             id: "veins",
             name: "Veines",
             thumbnail: "images/VeinsExpli02.png",
@@ -440,7 +440,7 @@ this.contentData = {
                     }
                 ]
             }
-        },
+        },*/
         {
             id: "4X2",
             name: "4X2 — GameJam", 
@@ -559,7 +559,7 @@ this.contentData = {
             }
         },
 
-        
+     /*   
 {
             id: "UnrealFactory",
             name: "Environnement d'usine planétaire sur Unreal", 
@@ -582,7 +582,7 @@ this.contentData = {
                     }
                 ]
             }
-        },
+        },*/
 
                             
                         ]
