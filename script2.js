@@ -168,7 +168,7 @@ this.contentData = {
         {
             id: "Dragon",
             name: "3D dragon sculpture", 
-            thumbnail: "images/Dragon_Icon.png",
+            thumbnail: "images/Dragon_V03_5_Icon.png",
             content: {
                 sections: [
                     {
@@ -179,10 +179,11 @@ this.contentData = {
                     },
                     {
                         images: [
-                            "images/Dragon_01.png",
-                            "images/Dragon_02.png",
-                            "images/Dragon_03.png",
-                            "images/Dragon_04.png"
+                            "images/Dragon_V03_6.png",
+                            "images/Dragon_V03_1.png",
+                            "images/Dragon_V03_2.png",
+                            "images/Dragon_V03_3.png",
+                            "images/Dragon_V03_4.png"
                         ]
                     }
                 ]
