@@ -651,7 +651,9 @@ this.contentData = {
                 title: 'Vitrine',
                 items: [
                     '<a href="Documents/Guillaume Bohemier Liboiron CV V4.pdf" target="_blank" class="linkedin-link">CV détaillé (PDF)</a>',
-                    '<a href="index.html" class="linkedin-link">English version of the website</a>'
+                    '<a href="index.html" class="linkedin-link">English version of the website</a>',
+                    'Document de motivation pour le NAD — Baccalauréat en création 3D pour le jeu vidéo (Jeu vidéo)',
+                    '<video class="project-video" controls width="600"><source src="/videos/DocNADMotiv720p.mp4" type="video/webm" />'
                 ]
             }
         };
