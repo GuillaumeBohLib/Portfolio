@@ -652,7 +652,9 @@ this.contentData = {
                 title: 'Showcase',
                 items: [
                     '<a href="Documents/Guillaume Bohemier Liboiron CV V4 - EN.pdf" target="_blank" class="linkedin-link">Detailed CV (PDF)</a>',
-                    '<a href="FR.html" class="linkedin-link">Version française du site internet</a>'
+                    '<a href="FR.html" class="linkedin-link">Version française du site internet</a>',
+                    '<a href="videos/DocNADMotiv720p.mp4" target="_blank" class="linkedin-link">Motivation document for the NAD — Bachelor.s degree in 3D creation for video games (Video Games)</a>',
+                    '<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'
                 ]
             }
         };
