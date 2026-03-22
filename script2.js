@@ -185,7 +185,28 @@ this.contentData = {
                             "images/Dragon_V03_3.png",
                             "images/Dragon_V03_4.png"
                         ]
-                    }
+                    },
+                    {
+                        text: "J'ai également travaillé sur son « rig » complet.",
+                    },
+                    {
+                        images: [
+                            "images/Dragon_Rig_01.png"
+                        ]
+                    },
+                    {
+                        video: "videos/Dragon_Rig_03.mp4"
+                    },
+                    {
+                        text: "Enfin, pour garantir un « pipeline » d'animation correct, j'ai aussi effectué la retopologie de la tête, utilisé Z-Remesher pour le corps et effectué une troisième passe pour répartir correctement la densité des triangles autour des zones détaillées.",
+                    },
+                    {
+                        images: [
+                            "images/Dragon_Topo_01.png",
+                            "images/Dragon_Topo_02.png"
+                        ]
+                    },
+
                 ]
             }
         },
