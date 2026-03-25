@@ -175,10 +175,10 @@ this.contentData = {
             content: {
                 sections: [
                     {
-                        text: "2026, Winter (internship simulation) — Blender"
+                        text: "2026, Winter (internship) — Blender"
                     },
                     {
-                        text: "The following dragon is the core model we find in our serious game's 3D generalist's level.<br><br>This project was made to elevate my modeling skills for creatures, organic forms, custom brushes and texture work.",
+                        text: "The following dragon is the core model we find in our serious game's 3D generalist's level for Nexus Lab.<br><br>This project was made to elevate my modeling skills for creatures, organic forms, custom brushes and texture work.",
                     },
                     {
                         images: [
@@ -212,7 +212,31 @@ this.contentData = {
                 ]
             }
         },
-
+                {
+            id: "ArtistWorkbench",
+            name: "3D artist workbench", 
+            thumbnail: "images/ArtistWorkbench_01.png",
+            content: {
+                sections: [
+                    {
+                        text: "2026, Winter (internship) — Blender"
+                    },
+                    {
+                        text: "The following artist workbench is a missing model that needed to be modeled while respecting the art direction of a level in our serious game for Nexus Lab.<br><br>This project allowed me to develop my skills in hard-surface modeling, UVs, unwrapping and optimization for realistic/semi-realistic models.",
+                    },
+                    {
+                        images: [
+                            "images/ArtistWorkbench_01.png",
+                            "images/ArtistWorkbench_02.png",
+                            "images/ArtistWorkbench_03.png",
+                            "images/ArtistWorkbench_04.png",
+                            "images/ArtistWorkbench_05.png",
+                            "images/ArtistWorkbench_06.png"
+                        ]
+                    }
+                ]
+            }
+        },
         {
             id: "StylizedModels",
             name: "3D stylized models pack", 
@@ -362,7 +386,7 @@ this.contentData = {
                 ]
             }
         },
-                {
+                /*{
             id: "ScifiComputer",
             name: "3D sci-fi computer", 
             thumbnail: "images/ScifiComputer2.png",
@@ -383,7 +407,7 @@ this.contentData = {
                     }
                 ]
             }
-        },
+        },*/
 
         /*{
             id: "Spaceship",
@@ -675,7 +699,7 @@ this.contentData = {
                     '<a href="Documents/Guillaume Bohemier Liboiron CV V4 - EN.pdf" target="_blank" class="linkedin-link">Detailed CV (PDF)</a>',
                     '<a href="FR.html" class="linkedin-link">Version française du site internet</a>',
                     '<a href="videos/DocNADMotiv720p.mp4" target="_blank" class="linkedin-link">Motivation document for the NAD — Bachelor.s degree in 3D creation for video games (Video Games)</a>',
-                    '<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'
+                    //'<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'
                 ]
             }
         };
