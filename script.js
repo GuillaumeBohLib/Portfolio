@@ -238,6 +238,37 @@ this.contentData = {
             }
         },
         {
+            id: "Leviathan",
+            name: "3D sea creature", 
+            thumbnail: "images/Leviathan_03.png",
+            content: {
+                sections: [
+                    {
+                        text: "2026, Winter (internship) — Blender"
+                    },
+                    {
+                        text: "The following work consisted of modeling a creature by following the concept art of my fellow teammate Nour Wari for their 360° team project, Dôme.",
+                    },
+                    {
+                        text: "Based on the following, concept entirely made by Nour Wari.",
+                        image: "images/LeviathanRef.png"
+                    },  
+                    {
+                        images: [
+                            "images/Leviathan_04.png",
+                            "images/Leviathan_01.png",
+                            "images/Leviathan_02.png",
+                            "images/Leviathan_03.png",
+                            "images/Leviathan_05.png",
+                            "images/Leviathan_06.png",
+                            "images/Leviathan_07.png",
+                            "images/Leviathan_08.png"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
             id: "StylizedModels",
             name: "3D stylized models pack", 
             thumbnail: "images/StylizedAssetPack_Full_V1.png",
@@ -696,7 +727,7 @@ this.contentData = {
             menu: {
                 title: 'Showcase',
                 items: [
-                    '<a href="Documents/Guillaume Bohemier Liboiron CV V4 - EN.pdf" target="_blank" class="linkedin-link">Detailed CV (PDF)</a>',
+                    '<a href="Documents/Guillaume Bohemier Liboiron CV EN.pdf" target="_blank" class="linkedin-link">Detailed CV (PDF)</a>',
                     '<a href="FR.html" class="linkedin-link">Version française du site internet</a>',
                     '<a href="videos/DocNADMotiv720p.mp4" target="_blank" class="linkedin-link">Motivation document for the NAD — Bachelor.s degree in 3D creation for video games (Video Games)</a>',
                     //'<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'

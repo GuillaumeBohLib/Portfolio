@@ -238,6 +238,38 @@ this.contentData = {
         },
 
         {
+            id: "Leviathan",
+            name: "3D sea creature", 
+            thumbnail: "images/Leviathan_03.png",
+            content: {
+                sections: [
+                    {
+                        text: "2026, session d'hiver (stage) — Blender"
+                    },
+                    {
+                        text: "Le travail suivant consistait à modéliser une créature en suivant le concept art de mon coéquipier Nour Wari pour leur projet d'équipe 360°, Dôme.",
+                    },
+                    {
+                        text: "Basé sur ce qui suit, concept entièrement réalisé par Nour Wari.",
+                        image: "images/LeviathanRef.png"
+                    },  
+                    {
+                        images: [
+                            "images/Leviathan_04.png",
+                            "images/Leviathan_01.png",
+                            "images/Leviathan_02.png",
+                            "images/Leviathan_03.png",
+                            "images/Leviathan_05.png",
+                            "images/Leviathan_06.png",
+                            "images/Leviathan_07.png",
+                            "images/Leviathan_08.png"
+                        ]
+                    }
+                ]
+            }
+        },
+
+        {
             id: "ModelesStylises",
             name: "Pack de modèles 3D stylisés", 
             thumbnail: "images/StylizedAssetPack_Full_V1.png",
@@ -698,7 +730,7 @@ this.contentData = {
             menu: {
                 title: 'Vitrine',
                 items: [
-                    '<a href="Documents/Guillaume Bohemier Liboiron CV V4.pdf" target="_blank" class="linkedin-link">CV détaillé (PDF)</a>',
+                    '<a href="Documents/Guillaume Bohemier Liboiron CV.pdf" target="_blank" class="linkedin-link">CV détaillé (PDF)</a>',
                     '<a href="index.html" class="linkedin-link">English version of the website</a>',
                     '<a href="videos/DocNADMotiv720p.mp4" target="_blank" class="linkedin-link">Document de motivation pour le NAD — Baccalauréat en création 3D pour le jeu vidéo (Jeu vidéo)</a>',
                     //'<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'
