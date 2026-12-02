@@ -201,7 +201,7 @@ this.contentData = {
                         video: "videos/Dragon_Rig_03.mp4"
                     },
                     {
-                        text: "Animations made with myrig by: Mohamed Larbi Hamza",
+                        text: "Animations made by: Mohamed Larbi Hamza",
                     },
                                         {
                         video: "videos/Dragon_Anim_1.mp4"
