@@ -201,6 +201,15 @@ this.contentData = {
                         video: "videos/Dragon_Rig_03.mp4"
                     },
                     {
+                        text: "Animations made with myrig by: Mohamed Larbi Hamza",
+                    },
+                                        {
+                        video: "videos/Dragon_Anim_1.mp4"
+                    },
+                    {
+                        video: "videos/Dragon_Anim_2.mp4"
+                    },
+                    {
                         text: "Finally, to ensure a proper animation pipeline, I also did the retopology of the head, used Z-Remesher for the body, and did a 3rd pass to properly distribute triangle density around detailed areas.",
                     },
                     {

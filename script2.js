@@ -198,6 +198,15 @@ this.contentData = {
                         video: "videos/Dragon_Rig_03.mp4"
                     },
                     {
+                        text: "Animations faites à partir de mon rig par: Mohamed Larbi Hamza",
+                    },
+                                        {
+                        video: "videos/Dragon_Anim_1.mp4"
+                    },
+                    {
+                        video: "videos/Dragon_Anim_2.mp4"
+                    },
+                    {
                         text: "Enfin, pour garantir un « pipeline » d'animation correct, j'ai aussi effectué la retopologie de la tête, utilisé Z-Remesher pour le corps et effectué une troisième passe pour répartir correctement la densité des triangles autour des zones détaillées.",
                     },
                     {
