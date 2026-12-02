@@ -734,6 +734,7 @@ this.contentData = {
                     '<a href="index.html" class="linkedin-link">English version of the website</a>',
                     //'<a href="videos/DocNADMotiv720p.mp4" target="_blank" class="linkedin-link">Document de motivation pour le NAD — Baccalauréat en création 3D pour le jeu vidéo (Jeu vidéo)</a>',
                     //'<video class="project-video" controls width="600"><source src="videos/DocNADMotiv720p.mp4" type="video/webm" />'
+                
                 ]
             }
         };
