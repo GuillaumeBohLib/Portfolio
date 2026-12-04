@@ -330,7 +330,7 @@ this.contentData = {
             }
         },
 
-        {
+        /*{
             id: "UnrealFactory",
             name: "Unreal planetary factory environment", 
             thumbnail: "images/NiveauUnreal2.png",
@@ -352,7 +352,7 @@ this.contentData = {
                     }
                 ]
             }
-        },
+        },*/
 
 {
             id: "StylizedTextureWork",
@@ -378,7 +378,7 @@ this.contentData = {
                 ]
             }
         },
-                        {
+                        /*{
             id: "Boat",
             name: "3D boat", 
             thumbnail: "images/Boat1.png",
@@ -400,7 +400,7 @@ this.contentData = {
                 ]
             }
         },
-
+*/
         {
             id: "Coupure",
             name: "Coupure - Interactive 3D scene", 
